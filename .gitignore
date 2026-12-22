@@ -1,0 +1,14 @@
+/dist/
+**/node_modules/
+**/__pycache__/
+**/Local-Only/
+**/WBG-tests/
+**/WBG-output/
+*.zip
+*.sha256
+*.log
+*.xlsx
+.env
+.env.*
+.DS_Store
+Thumbs.db

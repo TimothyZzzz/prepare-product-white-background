@@ -1,0 +1,22 @@
+{
+  "sku": "42071203",
+  "profile": "recliner",
+  "product": "Black wingback recliner in its upright state with the one-piece footrest fully closed. Retain the rounded piped wings, segmented head cushion, center lumbar panel, padded arm tops, soft black fine-grained upholstery and short rounded black feet.",
+  "view": "WBG-Angle-Main",
+  "layout": "single",
+  "main": "../assets/examples/42071203/source/5.jpg",
+  "reference": "../assets/cameras/D011792/42040987/WBG-Angle-Main.png",
+  "details": [
+    {
+      "file": "../assets/examples/42071203/source/1.jpg",
+      "use": "front cushion shape, backrest panel seams and one recessed black cup holder at the front of each arm"
+    },
+    {
+      "file": "../assets/examples/42071203/source/13.jpg",
+      "use": "one gathered pocket low on the visible outer side, its size and attachment, and the backrest rake"
+    }
+  ],
+  "camera": "Use the camera in image 2 exactly. Turn the product to show its front face to the right and its pocketed side clearly on the left. The leftmost base edge, nearest vertical corner, and far right edge should line up at approximately 5%, 37%, and 95% across this square. Match the reference's TWO bottom edges together. The side slopes down to the right by about 22 degrees, the longer front edge rises to the right by only 6 degrees. Preserve the actual width, depth and height. Show a modest amount of the seat and both cup rims. The pocketed side occupies about a third of the projected base, with the front twice as wide.",
+  "preserve": "Keep both cup holders, the single elastic pocket, three visible rounded feet and the natural lean of the back. Remove the white handwritten sample tag. Do not use the brown finish, slim arms or metal runners of image 2.",
+  "confirmed": true
+}

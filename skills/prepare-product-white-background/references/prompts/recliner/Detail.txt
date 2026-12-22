@@ -1,0 +1,5 @@
+Create a 2 × 2 detail grid for the current recliner. Use the approved recliner detail example only for layout and close-up framing. Use four distinct, verified close-ups of this SKU. Keep the actual physical side and state of each part, its attachment, seams, finish, grain scale and direction. Match the approved product photos for colour and light.
+
+Choose the strongest real features of this model. Suitable subjects include backrest upholstery and stitching, an actual adjustment control or pocket, an arm detail or cup holder, and a footrest seam or base support. Use a different verified detail whenever an example feature is absent. Never add, mirror or relocate accessories. Keep hidden mechanisms out of view. Do not show a motion sequence or invent an intermediate position.
+
+Use four equally sized, subtly rounded tiles with clean white gutters on a white 1600 × 1600 px canvas. Crop each view proportionally. Keep the focal detail fully legible and preserve contact shadows within the product. No duplicate crops, text, icons, arrows, additional shadows or watermark. Deliver one opaque PNG.

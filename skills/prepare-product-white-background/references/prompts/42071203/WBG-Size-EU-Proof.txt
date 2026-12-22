@@ -1,0 +1,61 @@
+SKU 42071203  |  WBG-Size-EU  |  Review proof
+
+Create one metric dimension proof for the 42071203 wingback recliner. If the approved V2 layout is supplied, use it. Otherwise follow the proof layout below and the included 42051155 layout example. Treat the result as a new proof. Only change the annotations or layout features specified in the current request. Preserve the approved product structure and viewpoint. Output a single white square. Keep review status, the SKU number and all explanatory notes outside the artwork.
+
+INPUTS AND LIMITS
+• Use this SKU’s approved WBG-Angle-Main for the upright three-quarter drawing and its WBG-Side for the side with the storage pocket. Preserve the wingback shape, backrest panel seams, padded arms, two recessed cup holders, storage pocket, footrest and short round feet. Keep the product drawing on a separate layer from the measurements. Use neutral contours and white interiors. Omit photographic textures, highlights and shadows.
+• For this proof only, the opposite-side extended photograph 15.jpg may guide the travel of the backrest and footrest. Do not mirror the chair, remove the pocket or invent mechanical parts. Hold final release until a same-side fully reclined view or equivalent verified technical evidence is available.
+• Read references/42071203-measurements.csv from the package root for the transcribed proof data. Verify the original sheet and measurement definitions before release. The 42051155 and 42051156 examples share one color-independent drawing. Use them only for layout. Do not transfer their product shape, values or labels to this SKU.
+• The source lists Overall length 88 cm and Overall width 96 cm. Their correspondence to the front and side axes still needs confirmation. For this proof only, use front width 88 cm and depth 96 cm. If the opposite mapping is confirmed, swap only those two labels, leaving their physical measurement axes, all other values and the chair drawing unchanged. Do not assume this mapping for other SKUs.
+
+DEFAULT PROOF — 10 MEASUREMENTS
+Use the large upright three-quarter view at lower left. Keep the pocket visible on the near side.
+1. Front width — 88 cm, solid, along the projected outer front edge at the bottom.
+2. Overall depth — 96 cm, solid, along the projected side edge between front and rear extremes.
+3. Overall height — 107 cm, solid, from the floor to the highest point of the backrest, outer left.
+4. Armrest height — 61 cm, solid, from the floor to the top of the armrest, inside the overall-height dimension.
+5. Seat height — 48 cm, solid, from the floor to the sitting surface, on the right.
+6. Clear seat width — 58.5 cm, dashed, between the inner arm faces across the cushion. This is Seat length in column I.
+7. Seat depth — 54 cm, dashed, from the seat/back junction to the cushion front. Place the text above the line and clear of the upholstery seam.
+
+Place the smaller fully reclined side profile at upper right, with the backrest to the left and footrest to the right.
+8. Fully reclined length — 170 cm, solid, across the full horizontal extent above the chair.
+9. Reclined overall height — 83 cm, solid, vertically from the ground to the highest point on the left.
+10. Opening range — 115°–160°, on one centered line above a dashed arc with tangent arrowheads. Keep the label and arrowheads clear of the backrest outline. Do not turn the range into a single angle.
+
+OPTIONAL EXTENDED PROOF — 12 MEASUREMENTS
+Only if the complete 12-field version is selected, retain items 1–10 and add both of the following. Keep the same chair geometry. Move the smaller view and its labels together if more room is needed.
+11. Cup holder inner diameter — Ø 7 cm, dashed leader to the inner opening of a visible cup holder. Avoid the outer trim.
+12. Reclined footrest height — 54 cm, solid exterior vertical dimension from the floor to the specified raised footrest surface on the right. Keep this separate from the 54 cm seat depth.
+
+Use cm only for lengths and ° for the angle. Do not create a US image for this proof. No icons, extra titles, marketing copy, review marks or decorative elements.
+
+COMPOSE AT FINAL SIZE
+Use a 1600 × 1600 px canvas at 300 ppi (300 dpi in the production brief). Use opaque pure white #FFFFFF. Fit the complete diagram, including every annotation and icon, as large as possible while keeping it centered and uncropped. Scale the product views proportionally, then draw the marks at final pixel size. Do not enlarge or shrink the completed annotation layer. This diagram has its own safe area. Omit blue framing guides and silhouette figures.
+
+Leave at least 25 px of uninterrupted white on every side. On a zero-based raster all visible pixels, including antialiasing, must stay inside x = 25–1574 and y = 25–1574. Check the combined bounds of product outlines, arrowheads, extension lines, labels, arcs and icons.
+
+TYPE AND LABELS
+Use the supplied upright Poppins Bold TTF, weight 700, for all numbers, symbols and unit labels. Resolve the following path from the package root or use its verified identical copy.
+assets/fonts/Poppins-Bold.ttf
+
+Use 30–35 px at final size (7.2–8.4 pt at 300 ppi). Reposition the label or move the measurement into clear space before reducing type. Only when essential, reduce that label alone to a minimum of 24 px. Do not substitute fonts, fake the weight, condense letters or stretch digits. Keep an editable measurement record. The final glyphs may be converted to outlines from the specified TTF.
+
+Center the visible text bounds on each span along its measurement axis. Maintain at least 13 px of clear space measured from the nearest visible glyph edge to the edge of the dimension line. Rotate the baseline parallel to the projected edge. Vertical exterior labels face inward, −90° on the left and +90° on the right, matching the approved reference. Center an angle label above its arc. Avoid collisions with neighboring arrows, labels and product details.
+
+VECTOR ANNOTATIONS
+Draw the graphic elements precisely in a vector or typesetting step. Never rely on an image generator to spell labels, draw technical marks or determine measurements. Use the approved project accent #93117E consistently for measurement lines, arrowheads and text.
+
+• Place solid 2 px dimension lines outside the product outline. This includes overall dimensions in every view and exterior measurements for seat height, armrest height, chair leg height and raised footrest height. Use solid 2 px endpoint bars.
+• Use evenly spaced dashed 2 px dimension lines inside the outline, including clear seat width, seat depth and backrest height drawn on the chair. Use dashed angle arcs. Choose the line style by the position of the dimension line. Moving only the text leaves the style unchanged.
+• Chair legs — show height only. Keep the approved field list for this proof. Show only the verified height and unit. Omit leg diameters, widths, sloping lengths, taper and multi-value leg specifications. Never infer a missing height from the photograph. For an approved internal opening such as a cup holder, point the dashed leader to the inner edge and keep Ø with its value.
+• For confirmed chair dimensions, measure seat depth from the seat-back junction to the front edge along the seat plane. Move the clear seat-width line to the front face when needed to separate the two spans. Place armrest height outside the outline. Keep arrow paths, labels and adjacent measurements clear of one another wherever possible.
+• Product crossings — wherever a solid or dashed measurement, leader, arc or extension line crosses a product contour, apply a 6 px outside white stroke. Under a 2 px stroke, draw a matching 14 px white stroke behind it. For dashes, align the pattern, phase and caps on both layers. Preserve the gaps. Give intersecting arrowheads the same outside clearance. Keep the product art intact.
+• Arrows — triangular, 16 px long × 14 px wide in the arrow’s local axes, with 1 px corner radii. Point the tips toward the measured ends. Leave exactly 5 px from each visible tip to the nearest visible edge of its corresponding endpoint bar. Keep the line joined to the arrow body.
+• Endpoint segments — minimum 90 px along the segment’s own axis. Project real boundaries onto the dimension line. Leave a visible gap between the product contour and the extension line where possible. If a span is too short, shift its annotations outward or use an accurate leader. Never relocate the physical feature or alter its measurement to fit.
+
+RELEASE CHECK
+1. Compare every visible label with the measurement source. Read back the number, decimal, unit, degree range, measured feature, state and both endpoints. Check the physical side and product structure against the approved views.
+2. At 100% check that exterior dimensions are solid and interior dimensions are dashed. For chair legs, verify height only. Inspect the actual typeface, font size, text centering and rotation, minimum clearances, 2 px strokes, dash gaps, 6 px white edging, arrow geometry and endpoint segments. Check visual hierarchy and legibility again at mobile preview size.
+3. Inspect the exported PNG itself. Verify 1600 × 1600 px, 300 ppi metadata and opaque RGB. Measure and record all four white margins from the combined bounds of every nonwhite pixel, including outlines, text, endpoints, icons and antialiasing. Each margin must be at least 25 px. Center the complete diagram so top matches bottom and left matches right, allowing a one-pixel difference for odd remaining space. If necessary, translate all layers together and recheck the export. Keep the measurement record, grouping decisions and review notes outside the image.
+4. Keep line art and numeric annotations separate. Verify there are exactly 10 labels in the default proof or 12 in the selected extended proof. Flag the width/depth mapping and illustrated reclined state in the accompanying review notes. Save one proof as SKU-42071203-WBG-Size-EU-Proof.png. Do not overwrite an existing approved file.

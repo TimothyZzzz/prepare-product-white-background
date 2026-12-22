@@ -1,0 +1,26 @@
+{
+  "sku": "S0287",
+  "profile": "fixed-sofa",
+  "view": "WBG-Angle-Main",
+  "layout": "single",
+  "main": "../assets/examples/S0287/source/1004.jpg",
+  "details": [
+    {
+      "file": "../assets/examples/S0287/source/989.jpg",
+      "use": "the symmetrical front outline, seat cushion, tuft locations, arm width and front leg positions"
+    },
+    {
+      "role": "swatch",
+      "file": "../assets/examples/S0287/fabric.png",
+      "use": "only the approved dark grey woven upholstery, with its fine weave and slight variations in thread tone"
+    },
+    {
+      "file": "../assets/examples/S0287/black-legs/WBG-Angle-Main.png",
+      "use": "only the approved satin black wood finish of the existing tapered legs, including the subtle reflections on the separate faces"
+    }
+  ],
+  "product": "A fixed dark grey fabric armchair with a slightly reclined padded backrest, two tufting points, full upholstered arms, a single seat cushion and short square tapered wooden feet. This variant has satin black painted feet.",
+  "camera": "Turn slightly toward the front from the source view to reduce excessive side exposure. Preserve the sitter's right side on image left. Do not mirror the product.",
+  "preserve": "Keep the actual seat projection, fixed backrest angle, arm shape, leg geometry, contact positions, weave scale, piping and seams. Remove the temporary paper tag. Use black lacquer only on the visible wooden feet and do not expose the underside. No reclining hardware or extra fittings.",
+  "confirmed": true
+}

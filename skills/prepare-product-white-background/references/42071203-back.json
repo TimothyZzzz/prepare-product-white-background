@@ -1,0 +1,21 @@
+{
+  "sku": "42071203",
+  "profile": "recliner",
+  "product": "Black wingback recliner in its upright state with footrest closed, softly grained black upholstery, rounded piped wings and short round black feet. Preserve the real backward lean of the backrest.",
+  "view": "WBG-Back",
+  "main": "../assets/examples/42071203/source/14.jpg",
+  "reference": "../assets/cameras/D011792/42040987/WBG-Back.png",
+  "details": [
+    {
+      "file": "../assets/examples/42071203/source/背部结构.jpg",
+      "use": "the actual rear construction, top cushion seams, narrow side zips, two upper panels, two flexible lower flaps and stitched hems"
+    },
+    {
+      "file": "../assets/examples/42071203/source/9.jpg",
+      "use": "the plain pocket-free outer side, padded arm with a recessed black cup rim near the front, curved wing outline and backrest angle"
+    }
+  ],
+  "camera": "Move around toward the back from image 1 to reproduce the rear three-quarter camera of image 2. Show the plain side on screen left and a much wider rear face on screen right. Place the nearest base corner roughly one third of the way from the left end of the base. The side lower edge descends right by about 22 degrees and the rear lower edge rises gently right by about 6 degrees. Only a sliver of the arm top shows. Keep all three visible feet close in size.",
+  "preserve": "Show two separate soft lower flaps with a fine vertical division aligned with the upper center seam. Smooth out the deep diagonal V wrinkles and close the accidental white gap between the flaps while leaving the real split intact. Follow the base line with both hems. Conceal the loose black cord across the lower right flap and all the red and yellow plugs and their housings underneath. Leave uninterrupted leather grain across the right flap and clean white space directly under the stitched hems between the feet. Keep the original hem height, both zipper pulls and all three visible feet. No pocket on this side. No brown fabric or metal runner base from image 2.",
+  "confirmed": true
+}

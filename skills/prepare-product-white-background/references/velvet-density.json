@@ -1,0 +1,104 @@
+{
+  "material": "Velvet_绒布",
+  "baseScale": 0.08,
+  "canvasPx": 1600,
+  "referenceSku": "42060917",
+  "referenceSwatch": "vllg",
+  "referenceFile": "assets/examples/Velvet/42060917/WBG-Angle-Main.png",
+  "swatchCodes": [
+    "vlbl",
+    "vlbr",
+    "vlbu",
+    "vlcr",
+    "vldg",
+    "vldr",
+    "vllg",
+    "vllr",
+    "vlpb",
+    "vlpi",
+    "vlpu",
+    "vlsg",
+    "vltq",
+    "vlwi",
+    "vlye"
+  ],
+  "referenceSamplePx": 128,
+  "referenceMedians": {
+    "fineContrast": 1.5831,
+    "gradient": 2.2809
+  },
+  "samples": [
+    {
+      "label": "靠背上段",
+      "region": "back",
+      "x": 519,
+      "y": 102
+    },
+    {
+      "label": "靠背中段",
+      "region": "back",
+      "x": 568,
+      "y": 355
+    },
+    {
+      "label": "靠背左侧",
+      "region": "back",
+      "x": 346,
+      "y": 305
+    },
+    {
+      "label": "外侧上段",
+      "region": "side",
+      "x": 267,
+      "y": 739
+    },
+    {
+      "label": "外侧中段",
+      "region": "side",
+      "x": 390,
+      "y": 825
+    },
+    {
+      "label": "外侧下段",
+      "region": "side",
+      "x": 485,
+      "y": 1112
+    },
+    {
+      "label": "座垫前侧左",
+      "region": "seat",
+      "x": 789,
+      "y": 922
+    },
+    {
+      "label": "座垫前侧中",
+      "region": "seat",
+      "x": 941,
+      "y": 922
+    },
+    {
+      "label": "座垫前侧右",
+      "region": "seat",
+      "x": 1109,
+      "y": 910
+    },
+    {
+      "label": "前框左侧",
+      "region": "base",
+      "x": 780,
+      "y": 1202
+    },
+    {
+      "label": "前框中段",
+      "region": "base",
+      "x": 959,
+      "y": 1188
+    },
+    {
+      "label": "前框右侧",
+      "region": "base",
+      "x": 1124,
+      "y": 1160
+    }
+  ]
+}

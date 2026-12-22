@@ -1,0 +1,50 @@
+# 家具电商白底图 Skill
+
+用同款实拍确认结构，用核准色样确定颜色，再按产品类型选择机位、四格和尺寸图模板。适用于固定式扶手椅、可调躺椅、单件和套组。
+
+[下载最新安装包](https://github.com/TimothyZzzz/prepare-product-white-background/releases/latest) · [制作与验收规则](skills/prepare-product-white-background/SKILL.md) · [素材与离线工具](skills/prepare-product-white-background/references/resources.md)
+
+## 安装或更新
+
+1. 在 Releases 下载名称以 `prepare-product-white-background-v` 开头的 ZIP。压缩包只有一层同名 Skill 文件夹。
+2. 将解压后的完整 `prepare-product-white-background` 放入用户目录下的 `.agents/skills/`。只在一个项目使用时，可放到该项目的 `.agents/skills/`。更新前可将旧版备份到技能目录之外。
+3. 在 Skill 文件夹中运行 `node scripts/verify.cjs`。确认自检通过后，重启 Codex 加载更新。
+
+已克隆此仓库时，直接复制 [skills/prepare-product-white-background](skills/prepare-product-white-background) 即可。将本次产品原片、尺寸表、色样与输出目录放在 Skill 之外。
+
+## 试用
+
+> 使用 $prepare-product-white-background 制作这款扶手椅的浅灰色白底图。先读取我提供的 SKU 和尺寸表，对照实拍核实木脚与靠背结构。使用核准的浅灰色色样，先校准主图，再制作其余适用视图，交付前检查蓝框、织纹和标注。
+
+自检和核心离线工具需要 Node.js 18 或以上版本。生成与精修图片需使用当前环境的图像编辑工具。生成材质、正面透视或支脚对照板还需要 `sharp`。包内附有四格离线排版工具。
+
+在仓库根目录可用下列命令检查安装包、试跑固定椅主图及复测两类面料。
+
+```sh
+cd skills/prepare-product-white-background
+node scripts/verify.cjs
+node scripts/build-prompt.cjs references/S0287-main.json
+node scripts/measure-fabric.cjs
+node scripts/measure-velvet.cjs
+```
+
+## v2026.12.22 更新
+
+| 适用范围 | 织纹或皮纹基础比例 | 1600 px 整件图上的色样边长 | 参考 |
+| --- | ---: | ---: | --- |
+| [Fabric_麻布](skills/prepare-product-white-background/references/fabric-density.md) | 0.34 | 544 px | 42051375 |
+| [Velvet_绒布](skills/prepare-product-white-background/references/velvet-density.md) | 0.08 | 128 px | 42060917 |
+| [S0281 的 PU 包面](skills/prepare-product-white-background/references/d013577-s0281.md) | 0.21 | 336 px | 42083673 |
+
+比例从原色样应用一次。颜色和光泽由目标 SKU 的色样决定，四格细节沿用已核准视图的纹理。
+
+- [构图与支脚](skills/prepare-product-white-background/references/single-sofa.md)采用长焦弱透视，核对直装脚的中轴、可见长度、漆面木纹及后背接缝。
+- [尺寸图](skills/prepare-product-white-background/references/wbg-size.md)的外部尺寸线用实线，内部用虚线。椅脚只标竖直高度，避免标注彼此交叉，整组居中。
+- [坐姿图](skills/prepare-product-white-background/references/wbg-size-silhouette.md)将人椅排入蓝框，左下角使用身高图标、双向箭头及 `180-185 cm`。
+- 生成图统一加 `AI-` 前缀。材质图直接复制原色样，保留扩展名和文件内容，名称为 `WBG-Material`。
+
+## 重新打包
+
+在仓库根目录运行 `python tools/package_skill.py`。脚本调用 Node.js 自检，按 [文件清单](skills/prepare-product-white-background/references/package-files.json) 逐项核对，再将 ZIP 和 SHA-256 校验文件写入 `dist/`。脚本使用 Python 3.9 或以上版本的标准库，默认保留已有的同版本文件。
+
+仓库含产品参考素材。使用本款已获准的实拍和数据，避免将客户项目资料、私人照片、访问凭据或整套材质库放进发布清单。

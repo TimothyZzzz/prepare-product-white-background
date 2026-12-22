@@ -1,0 +1,62 @@
+WBG-Size-US  |  US product dimension diagram
+
+Check US sales eligibility for the current SKU before preparing artwork. If it is excluded or US sales are unconfirmed, omit this image. Record the reason off the artwork. Do not block a separate EU deliverable.
+
+For a confirmed US listing, produce one separate US diagram. Use inches only for lengths. Separate the number and the unit “in” with one space. Prefer verified US values. If conversion is required, divide the original measurement in cm by 2.54 exactly once. Keep full precision until the final label, then apply the approved US precision and rounding. Do not guess the rounding rule or relabel metric numbers. Keep verified angles in degrees. Resolve discrepancies between the supplied US values and the metric source before release. Never show both length units on one canvas.
+
+SOURCE MATERIAL
+Use the supplied SKU identifier, intended market, requested label list and release status. Keep an internal record of the source and purpose of each view.
+
+• Primary view — current SKU, approved product image or verified technical drawing. It controls the product outline, proportions, physical side, visible parts and camera.
+• Additional views — current SKU in each required state. Match the physical side, position and mechanism being measured. A photo from the opposite side can guide the range of motion only for an explicitly authorized proof. Never mirror pockets, controls or asymmetric parts.
+• Measurement source — current SKU specification sheet or confirmed measurements. For every label record the original field, source value, unit, state, reference view, start and end points and final display value. A photograph cannot supply a missing measurement.
+• Layout example — use the approved example for placement, hierarchy and annotation style. Ignore its example numbers, red review notes, unrelated icons and product geometry. Written specifications take priority over conflicting example details.
+
+GROUP AND MAP
+Reuse one diagram per market only for color variants with identical shape, dimensions, features, shown states and annotation content. Check each variant before grouping. A change to geometry, dimensions, accessories or visible measurements requires a separate check.
+
+Resolve front width and front-to-back depth from the physical measurement definitions. Never assign them solely by the column names Overall length and Overall width. Distinguish outside dimensions, clear openings, seat depth, floor-to-seat height and floor-to-armrest height. Values that happen to match still belong to separate features. Use the approved label list for the current product. Table columns alone do not decide what to print.
+
+If a required value, unit, endpoint, state or view is uncertain, identify the unresolved item and hold final release. If a proof is requested, document provisional choices in its filename or review notes outside the artwork. Never insert invented measurements, comments or placeholder text into the image.
+
+PRODUCT OUTLINE AND PLACEMENT
+Keep the product drawing and all dimension graphics on separate layers. Preserve the approved camera, silhouette, geometry, seams, cutouts, feet, supports and visible mechanisms. Use clean neutral grey contours with white interiors. Retain enough line work to identify the features being measured. Omit photographic textures, color fills, shadows, scenes, people, brand marks and decorative text. Do not apply a new perspective correction to an approved view.
+
+Use the view that best exposes each measurement. Match each arrow to its physical endpoints. Add a smaller secondary view only when the requested state or feature needs it.
+
+RECLINERS ONLY
+For the approved two-view recliner layout, use the upright WBG-Angle-Main as the large lower-left drawing. Place the fully reclined profile at the same camera angle and on the same physical side as the approved WBG-Side in the upper right, facing the approved direction. Preserve the actual wing shape, cushions, armrests, pocket, cup holders, base and footrest where present. For production, verify the open mechanism against the actual same-side reclining view.
+
+Place the upright width along the projected front edge and the depth along the projected side edge. Measure vertical heights from the correct ground plane to the specified surface. Measure clear seat width between the inner arm faces and depth from the seat/back junction to the front of the cushion, following the supplied definitions. Use distinct endpoints for seat, armrest and footrest heights. In the reclined view, measure the full horizontal extent and the true floor-to-top height. Use a short dashed arc with tangent arrowheads for a verified opening angle range. Never infer angles from the artwork.
+
+COMPOSE AT FINAL SIZE
+Use a 1600 × 1600 px canvas at 300 ppi (300 dpi in the production brief). Use opaque pure white #FFFFFF. Fit the complete diagram, including every annotation and icon, as large as possible while keeping it centered and uncropped. Scale the product views proportionally, then draw the marks at final pixel size. Do not enlarge or shrink the completed annotation layer. This diagram has its own safe area. Omit blue framing guides and silhouette figures.
+
+Leave at least 25 px of uninterrupted white on every side. On a zero-based raster all visible pixels, including antialiasing, must stay inside x = 25–1574 and y = 25–1574. Check the combined bounds of product outlines, arrowheads, extension lines, labels, arcs and icons.
+
+TYPE AND LABELS
+Use the supplied upright Poppins Bold TTF, weight 700, for all numbers, symbols and unit labels. Resolve the following path from the package root or use its verified identical copy.
+assets/fonts/Poppins-Bold.ttf
+
+Use 30–35 px at final size (7.2–8.4 pt at 300 ppi). Reposition the label or move the measurement into clear space before reducing type. Only when essential, reduce that label alone to a minimum of 24 px. Do not substitute fonts, fake the weight, condense letters or stretch digits. Keep an editable measurement record. The final glyphs may be converted to outlines from the specified TTF.
+
+Center the visible text bounds on each span along its measurement axis. Maintain at least 13 px of clear space measured from the nearest visible glyph edge to the edge of the dimension line. Rotate the baseline parallel to the projected edge. Vertical exterior labels face inward, −90° on the left and +90° on the right, matching the approved reference. Center an angle label above its arc. Avoid collisions with neighboring arrows, labels and product details.
+
+VECTOR ANNOTATIONS
+Draw the graphic elements precisely in a vector or typesetting step. Never rely on an image generator to spell labels, draw technical marks or determine measurements. Use the approved project accent #93117E consistently for measurement lines, arrowheads and text.
+
+• Place solid 2 px dimension lines outside the product outline. This includes overall dimensions in every view and exterior measurements for seat height, armrest height, chair leg height and raised footrest height. Use solid 2 px endpoint bars.
+• Use evenly spaced dashed 2 px dimension lines inside the outline, including clear seat width, seat depth and backrest height drawn on the chair. Use dashed angle arcs. Choose the line style by the position of the dimension line. Moving only the text leaves the style unchanged.
+• Chair legs — show height only. For separate legs with a verified height, use a vertical solid exterior dimension from the floor contact to the underside of the seat frame at the same leg. Show only the verified height and unit. Omit leg diameters, widths, sloping lengths, taper and multi-value leg specifications. Never infer a missing height from the photograph. For an approved internal opening such as a cup holder, point the dashed leader to the inner edge and keep Ø with its value.
+• For confirmed chair dimensions, measure seat depth from the seat-back junction to the front edge along the seat plane. Move the clear seat-width line to the front face when needed to separate the two spans. Place armrest height outside the outline. Keep arrow paths, labels and adjacent measurements clear of one another wherever possible.
+• Product crossings — wherever a solid or dashed measurement, leader, arc or extension line crosses a product contour, apply a 6 px outside white stroke. Under a 2 px stroke, draw a matching 14 px white stroke behind it. For dashes, align the pattern, phase and caps on both layers. Preserve the gaps. Give intersecting arrowheads the same outside clearance. Keep the product art intact.
+• Arrows — triangular, 16 px long × 14 px wide in the arrow’s local axes, with 1 px corner radii. Point the tips toward the measured ends. Leave exactly 5 px from each visible tip to the nearest visible edge of its corresponding endpoint bar. Keep the line joined to the arrow body.
+• Endpoint segments — minimum 90 px along the segment’s own axis. Project real boundaries onto the dimension line. Leave a visible gap between the product contour and the extension line where possible. If a span is too short, shift its annotations outward or use an accurate leader. Never relocate the physical feature or alter its measurement to fit.
+• Continuous dimensions — use a single straight line through adjacent spans, with division marks and a centered value for each span. Use outer arrowheads at the ends. If panel thickness interrupts the chain, flag the relationship for review. Never redistribute a discrepancy across compartments.
+• Beds only — when applicable, use the approved upper-right load-capacity and mattress-size icons with verified values and market-specific units. Never transfer these icons to other products.
+
+RELEASE CHECK
+1. Compare every visible label with the measurement source. Read back the number, decimal, unit, degree range, measured feature, state and both endpoints. Check the physical side and product structure against the approved views.
+2. At 100% check that exterior dimensions are solid and interior dimensions are dashed. For chair legs, verify height only. Inspect the actual typeface, font size, text centering and rotation, minimum clearances, 2 px strokes, dash gaps, 6 px white edging, arrow geometry and endpoint segments. Check visual hierarchy and legibility again at mobile preview size.
+3. Inspect the exported PNG itself. Verify 1600 × 1600 px, 300 ppi metadata and opaque RGB. Measure and record all four white margins from the combined bounds of every nonwhite pixel, including outlines, text, endpoints, icons and antialiasing. Each margin must be at least 25 px. Center the complete diagram so top matches bottom and left matches right, allowing a one-pixel difference for odd remaining space. If necessary, translate all layers together and recheck the export. Keep the measurement record, grouping decisions and review notes outside the image.
+4. Release only the verified WBG-Size-US.png for the applicable product group. Keep review proofs clearly separate from final files. If a check fails, correct the affected layer and repeat the check.

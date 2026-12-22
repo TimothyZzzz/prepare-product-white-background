@@ -1,0 +1,7 @@
+WBG-Material | File copy only
+
+Include one material swatch per requested SKU in a full product set. Match the approved fabric, color, swatch code and product variant against the material library. Check the upholstery independently of the leg finish. If the match is missing or ambiguous, flag this item and proceed with the other views.
+
+Copy the verified source file byte for byte into the SKU output folder. Name the copy WBG-Material with the original extension, for example WBG-Material.png. Omit the AI- prefix. Keep the source unchanged. Skip image generation, cropping, retouching, resizing, color conversion, re-encoding and frame fitting.
+
+Verify identical SHA-256 hashes for the source and copy. Include this filename exactly once in the delivery list and archive.

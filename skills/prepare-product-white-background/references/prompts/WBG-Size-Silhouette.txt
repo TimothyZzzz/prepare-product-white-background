@@ -1,0 +1,15 @@
+Use the provided reference image as the strict source of truth.
+
+Replace only the seated mannequin/dummy with a realistic 30-year-old Scandinavian male model, 180-185 cm tall, with a slightly long torso. When the provided seated photograph is authorized as a pose reference for this replacement, use it for posture and placement and render the specified model. Keep the same seated pose, body position, contact points, head direction, and gaze direction as the original reference.
+
+The model must fit the product naturally, with no floating, sinking, stretching, compression, distortion, or unnatural intersection.
+
+Preserve the product exactly: geometry, proportions, structure, silhouette, edges, perspective, camera angle, scale relationship, and visible details must remain unchanged.
+
+The model wears a plain white crew-neck T-shirt, blue jeans, and plain white canvas shoes. Shoes must have no logos, text, patterns, labels, stripes, or markings.
+
+Convert the final image into a clean black-and-white outline drawing on a pure white background. Use uniform black lines only, retaining necessary fine detail lines for the product, human contour, clothing folds, and key edges.
+
+Do not add shadows, grayscale, gradients, hatching, textures, material rendering, lighting effects, environment, floor lines, tags, logos, brand marks, props, text, watermarks, or extra objects.
+
+Reserve clear white space at the lower left. Keep the generated line art free of lettering, arrows, icons and logos. The separate layout step places a standing figure, a vertical double-headed arrow and the exact label "180-185 cm" together inside the lower-left corner of the safe frame.

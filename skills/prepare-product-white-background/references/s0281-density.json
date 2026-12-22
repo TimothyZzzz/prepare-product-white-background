@@ -1,0 +1,75 @@
+{
+  "model": "S0281",
+  "baseScale": 0.21,
+  "canvasPx": 1600,
+  "referenceSku": "42083673",
+  "referenceFolder": "assets/examples/S0281/publ",
+  "swatchBySku": {
+    "42083673": "publ",
+    "42083674": "pucr",
+    "42083675": "pubr",
+    "42083676": "pugr",
+    "42083677": "puwi",
+    "42083678": "pure",
+    "42083679": "puca",
+    "42083680": "puwh"
+  },
+  "samples": [
+    {
+      "view": "WBG-Front",
+      "label": "靠背",
+      "location": "正面",
+      "x": 384,
+      "y": 199
+    },
+    {
+      "view": "WBG-Angle-Main",
+      "label": "坐垫前缘",
+      "location": "主图",
+      "x": 819,
+      "y": 839
+    },
+    {
+      "view": "WBG-Side",
+      "label": "扶手外侧",
+      "location": "侧面",
+      "x": 470,
+      "y": 679
+    },
+    {
+      "view": "WBG-Back",
+      "label": "后背接缝",
+      "location": "后斜",
+      "x": 918,
+      "y": 459
+    },
+    {
+      "view": "Detail",
+      "label": "座背交界",
+      "location": "左上",
+      "x": 185,
+      "y": 293
+    },
+    {
+      "view": "Detail",
+      "label": "滚边与扶手",
+      "location": "右上",
+      "x": 1241,
+      "y": 427
+    },
+    {
+      "view": "Detail",
+      "label": "靠背转角",
+      "location": "左下",
+      "x": 105,
+      "y": 1268
+    },
+    {
+      "view": "Detail",
+      "label": "钉饰与前脚",
+      "location": "右下",
+      "x": 1087,
+      "y": 1102
+    }
+  ]
+}

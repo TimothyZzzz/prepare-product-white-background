@@ -1,0 +1,24 @@
+Create one WBG-Function (1) product image showing a single recliner in three positions from one fixed side view.
+
+REFERENCE IMAGES
+Image 1 is the approved WBG-Side of the current SKU. It defines the exact chair, visible side, camera, upright pose, proportions, upholstery, lighting and accessories.
+Image 2 is the approved WBG-Function (1) example. Use it only for composition, overlay appearance and arrow design. Never copy its chair, hardware, materials or travel angles.
+Images 3 and 4 show this SKU in the intermediate and fully reclined positions, respectively. Use each image to establish the corresponding backrest, footrest and linkage positions as one matched set.
+
+SOURCE CHECK
+For production, require same-side photos or verified technical views for both positions. If a position is missing, the side differs or the base cannot be aligned, identify the missing view before rendering. Only for an explicitly authorized preview may opposite-side photos guide approximate travel. Keep the visible side from image 1. Never mirror the product or transfer opposite-side details.
+
+CAMERA AND PRODUCT
+Match image 1 exactly. Use a true 90-degree profile, backrest on the left and front on the right. Match camera height, visible armrest tops, armrest overlap, foot alignment and weak perspective. Correct strong perspective in the action references to this view. Preserve each part's shape and thickness.
+Keep the upright chair fully opaque with its footrest closed. Register both moving positions to the same fixed base corners and feet. Show the fixed body, side panel, armrests, feet and existing accessories only once. Preserve the actual SKU's color, fine grain, seams, folds and photographic sheen. Do not invent, relocate or remove hardware.
+
+POCKET DETAIL
+If a side pocket is visible, retain its exact outline, elastic edge, gathers and stitching. At both ends of the opening, blend the seam naturally into the surrounding material. Avoid isolated bright dots, metallic glints or invented fasteners. Keep genuine hardware and broad soft reflections intact. If no pocket is visible, leave the panel unchanged.
+
+MOTION AND ARROWS
+Behind the opaque chair, show two distinct, crisp, semi-transparent positions of the moving parts only. The backrest and attached wings travel down and left. The footrest and visible support links travel up and right. Follow the verified pivots, sliding travel, connections, open gaps and occlusion. Keep the fixed body solid. No duplicate chair, disconnected parts or motion blur.
+Draw exactly two solid purple (#93117E) double-headed curved arrows. Place one above the backrest in the upper-left white space and one below the footrest in the lower-right white space. Follow the respective motion arcs. Keep both arrows clear of every chair position.
+
+FRAMING AND OUTPUT
+Treat the upright chair, both overlays, all supports and both arrows as a single composition. Center and enlarge the entire group uniformly until the limiting pair of opposite edges just fits inside the approved template's inner boundary. Keep the other margins balanced. Never stretch or independently resize parts. Keep the template invisible.
+Return one opaque 1600 × 1600 PNG on pure white (#FFFFFF). No clipping, floor shadows, text, dimensions, extra graphics or watermark. Check both pocket corners at 200% and preserve the original surface texture and lighting.

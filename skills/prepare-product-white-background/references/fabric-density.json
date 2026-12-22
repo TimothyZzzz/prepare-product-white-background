@@ -1,0 +1,110 @@
+{
+  "material": "Fabric_麻布",
+  "baseScale": 0.34,
+  "canvasPx": 1600,
+  "referenceSku": "42051375",
+  "referenceSwatch": "falg",
+  "referenceFile": "assets/examples/Fabric/42051375/WBG-Angle-Main.png",
+  "swatchCodes": [
+    "faar",
+    "fabl",
+    "fabr",
+    "fabu",
+    "facg",
+    "facr",
+    "fadb",
+    "fadg",
+    "fadr",
+    "fady",
+    "fajb",
+    "falb",
+    "falg",
+    "falr",
+    "faly",
+    "fapi",
+    "fapu",
+    "fare",
+    "fata",
+    "fawh",
+    "fawi"
+  ],
+  "referenceSamplePx": 128,
+  "referenceMedians": {
+    "fineContrast": 5.1181,
+    "gradient": 7.0885
+  },
+  "samples": [
+    {
+      "x": 390,
+      "y": 100,
+      "region": "back",
+      "label": "靠背上段"
+    },
+    {
+      "x": 568,
+      "y": 167,
+      "region": "back",
+      "label": "靠背中段"
+    },
+    {
+      "x": 622,
+      "y": 495,
+      "region": "back",
+      "label": "腰靠"
+    },
+    {
+      "x": 255,
+      "y": 834,
+      "region": "side",
+      "label": "扶手外侧上部"
+    },
+    {
+      "x": 434,
+      "y": 878,
+      "region": "side",
+      "label": "扶手外侧中部"
+    },
+    {
+      "x": 514,
+      "y": 1112,
+      "region": "side",
+      "label": "扶手外侧下部"
+    },
+    {
+      "x": 824,
+      "y": 881,
+      "region": "seat",
+      "label": "坐垫前面左"
+    },
+    {
+      "x": 1003,
+      "y": 855,
+      "region": "seat",
+      "label": "坐垫前面中"
+    },
+    {
+      "x": 1189,
+      "y": 835,
+      "region": "seat",
+      "label": "坐垫前面右"
+    },
+    {
+      "x": 870,
+      "y": 1137,
+      "region": "base",
+      "label": "前框左"
+    },
+    {
+      "x": 1050,
+      "y": 1100,
+      "region": "base",
+      "label": "前框中"
+    },
+    {
+      "x": 1188,
+      "y": 1185,
+      "region": "base",
+      "label": "前框右"
+    }
+  ]
+}

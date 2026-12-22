@@ -1,0 +1,109 @@
+{
+  "sku": "LAYOUT-ONLY",
+  "market": "EU",
+  "soldUS": false,
+  "specs": [
+    {
+      "id": "width",
+      "kind": "overall",
+      "value": "81 cm",
+      "a": [
+        242,
+        1390
+      ],
+      "b": [
+        1358,
+        1390
+      ],
+      "side": 1,
+      "bar": {
+        "axis": "x",
+        "intervals": [
+          [
+            1290,
+            1440
+          ],
+          [
+            1290,
+            1440
+          ]
+        ]
+      },
+      "placement": "external"
+    },
+    {
+      "id": "height",
+      "kind": "overall",
+      "value": "89 cm",
+      "a": [
+        150,
+        1250
+      ],
+      "b": [
+        150,
+        250
+      ],
+      "side": -1,
+      "bar": {
+        "axis": "y",
+        "intervals": [
+          [
+            100,
+            282
+          ],
+          [
+            100,
+            220
+          ]
+        ]
+      },
+      "placement": "external"
+    },
+    {
+      "id": "seat",
+      "kind": "secondary",
+      "value": "52 cm",
+      "a": [
+        420,
+        820
+      ],
+      "b": [
+        1180,
+        820
+      ],
+      "cross": true,
+      "placement": "internal"
+    },
+    {
+      "id": "leg-height",
+      "kind": "secondary",
+      "placement": "external",
+      "value": "10 cm",
+      "a": [
+        238,
+        1250
+      ],
+      "b": [
+        238,
+        1138
+      ],
+      "side": -1,
+      "bar": {
+        "axis": "y",
+        "intervals": [
+          [
+            100,
+            282
+          ],
+          [
+            188,
+            282
+          ]
+        ],
+        "skip": [
+          0
+        ]
+      }
+    }
+  ]
+}

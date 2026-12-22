@@ -1,0 +1,12 @@
+{
+  "name": "prepare-product-white-background",
+  "version": "2026.12.22",
+  "private": true,
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node scripts/verify.cjs"
+  }
+}

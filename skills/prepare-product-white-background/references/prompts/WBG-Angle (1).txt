@@ -1,0 +1,9 @@
+Edit the product in image 1 into one studio catalog photo. Image 2 supplies only camera direction, height, perspective and layout. All product design, proportions, color, materials and functional details come from the current product photos. Never mirror the product or transfer parts from the example.
+
+Show only the verified component in the Angle (1) example. Use that individual view for orientation even if the piece faces another way in the group. In an oblique view keep the main face dominant, matching the exposed side, base corner and amount of top. Preserve actual width and depth. Fit the individual item independently. No companions or numbering.
+
+Use a distant camera and longer lens for weak perspective. Step back along the viewing direction and use a telephoto lens to keep the same framing. Keep the chosen angle and correct excessive convergence even when the angle already matches. At comparable views, never exaggerate near-to-far size differences beyond the product photo. Match the apparent scale of equivalent parts closely. Keep upright lines vertical, preserve the overall silhouette, real taper and intentional slopes, and retain a little natural depth. Use one coherent projection. Never stretch a panel, narrow the whole product or flatten depth to force a match.
+
+Use broad soft light for legible edges, natural grain and subtle highlights. Keep real seams, padding, functional gaps and asymmetries. Clean only verified temporary marks and packing creases.
+
+Center the entire visible silhouette on opaque pure white (#FFFFFF). Maximize it uniformly inside the approved inner frame. Leave a very thin white margin at both ends of the limiting axis and balanced space on the other. Keep every protrusion and support intact. No clipping, guides, floor shadows, props, added text or watermark. One square 1600 × 1600 PNG.

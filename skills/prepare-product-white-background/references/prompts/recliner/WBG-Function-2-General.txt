@@ -1,0 +1,30 @@
+Create one WBG-Function (2) recliner infographic. Use the approved layout in image 2. Replace all four depictions of the example chair with the current SKU.
+
+INPUTS
+Image 1 — Required. Use the current SKU's approved WBG-Angle-Main image file, upright with the footrest closed, as the actual photographic layer. If it is missing, request it before compositing.
+Image 2 — Approved WBG-Function (2) example. Use only its layout, colors, arc and icon artwork.
+Image 3 — Current SKU's upright WBG-Side. Use for the closed profile and side camera.
+Image 4 — Current SKU's intermediate recline, same physical side.
+Image 5 — Current SKU's full recline, same physical side.
+
+For production, confirm all three poses and their illustrated uses. Use same-side photos or verified technical views. If evidence is missing, identify the missing input before rendering. Only for an explicitly authorized preview may an opposite-side photo guide approximate travel. Never mirror the product or borrow another chair's parts or recline angles.
+
+LOCK THE TEMPLATE
+Use a 1600 × 1600 canvas. Coordinates are pixels from the top left. Preserve the white (#FFFFFF) lower-left field and light gray (#F1F1F1) upper-right field. The single purple (#93117E) divider is a smooth arc about 25 px thick. Its centerline enters at the left edge (0, 299), passes near (800, 636) and exits at the bottom (1310, 1600). Keep the arc uninterrupted, with no arrowheads.
+
+LOWER-LEFT PRODUCT CROP
+Place the original WBG-Angle-Main from image 1 as a locked layer. Only uniform scaling, translation and cropping are allowed. Never regenerate, retouch, mirror, rotate, warp, recolor or relight this layer. Preserve the exact camera, upholstery texture, sheen, stitching, fittings and any visible accessories. Aim for the top of the backrest near y = 505 and the rightmost armrest edge near x = 1130. Let the photo extend off the left and bottom edges. Keep the backrest, seat and both armrests legible, with a white gap to the arc. Check the crop against image 1 at the same scale. The visible details must match.
+
+THREE SEPARATE SIDE SILHOUETTES
+Match image 3's true 90-degree profile, backrest left and front right. Correct strong perspective in the action photos. Register the fixed base and feet before tracing each pose. Render each entire chair in opaque flat gray (#A2A2A2), retaining its real contours, feet, exposed links and open gaps. Omit internal seams, shading and texture. Keep the base size consistent. Let the extended positions occupy more width naturally.
+
+Follow the arc from upper left to lower right. Each pair below gives approximate silhouette bounds and the center of its matching badge.
+
+Upper left — Image 5, fully reclined with footrest extended. Bounds (125, 70) to (612, 316). Crescent moon and stars at (576, 68).
+Middle right — Image 4, intermediate recline with its verified footrest position. Bounds (885, 390) to (1355, 712). Game controller at (1308, 437).
+Lower right — Image 3, upright with footrest closed. Bounds (1260, 1047) to (1550, 1383). Open book at (1511, 1090).
+
+Use the bounds as placement guides. Preserve the SKU's proportions and never stretch a silhouette to fill a box. Keep each purple line icon in its original white circular badge, about 100 px across with a faint lower rim. Keep all profiles and badges fully visible, clear of each other and the arc.
+
+OUTPUT
+One opaque 1600 × 1600 PNG. Check for one photographic crop, three distinct gray profiles, three matching badges and one arc. No translucent motion overlays, arrows, people, text, dimensions, floor shadows, guides or watermarks.

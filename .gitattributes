@@ -1,0 +1,6 @@
+# Preserve the exact bytes recorded by the Skill's SHA-256 manifest.
+*.md text eol=lf
+*.py text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf
+skills/** -text

@@ -2,6 +2,7 @@
 import argparse
 import hashlib
 import json
+import re
 from datetime import datetime
 from pathlib import Path, PurePosixPath
 import subprocess
@@ -62,7 +63,11 @@ def main():
     if meta["name"] != NAME:
         raise ValueError("Unexpected package name")
     version = meta["version"]
-    date = datetime.strptime(version, "%Y.%m.%d")
+    # Keep the calendar date for reproducible ZIP timestamps on same-day revisions.
+    match = re.fullmatch(r"(\d{4}\.\d{2}\.\d{2})(?:-r[1-9][0-9]*)?", version)
+    if not match:
+        raise ValueError(f"Unexpected release version {version!r}")
+    date = datetime.strptime(match.group(1), "%Y.%m.%d")
     subprocess.run(["node", "scripts/verify.cjs"], cwd=SKILL, check=True)
     filename = f"{NAME}-v{version}.zip"
     with TemporaryDirectory() as temp:

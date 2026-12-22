@@ -3,8 +3,12 @@
 const fs = require('node:fs')
 const {spec, reference} = require('./velvet-density.cjs')
 const {measure: measurePatches} = require('./measure-density.cjs')
+const {probe, review} = require('./velvet-stripes.cjs')
+
 function measure(file = reference(), areas = spec.samples) {
-  return measurePatches(file, areas, spec)
+  const observations = []
+  const result = measurePatches(file, areas, spec, (values, area) => observations.push(probe(values, area)))
+  return {...result, stripeReview: review(observations)}
 }
 if (require.main === module) {
   try {

@@ -12,4 +12,6 @@ Convert the final image into a clean black-and-white outline drawing on a pure w
 
 Do not add shadows, grayscale, gradients, hatching, textures, material rendering, lighting effects, environment, floor lines, tags, logos, brand marks, props, text, watermarks, or extra objects.
 
+On verified square tapered feet, keep both visible outer edges and any exposed corner ridge individually straight along the shaft. Preserve the real taper, floor contacts and small end bevels. Keep upright feet centered directly under their mounts.
+
 Reserve clear white space at the lower left. Keep the generated line art free of lettering, arrows, icons and logos. The separate layout step places a standing figure, a vertical double-headed arrow and the exact label "180-185 cm" together inside the lower-left corner of the safe frame.

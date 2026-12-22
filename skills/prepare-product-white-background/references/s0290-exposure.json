@@ -1,0 +1,25 @@
+{
+  "model": "S0290",
+  "sku": "42083748",
+  "swatchCode": "vlpi",
+  "targetRatio": 1.1,
+  "referenceFile": "assets/examples/Velvet/42083748/AI-WBG-Front.png",
+  "views": {
+    "WBG-Angle-Main": {
+      "baseline": "81fb1a9e58198216d78cafe850c715c7161c38d8628a1576c3282051c2e0b09f",
+      "approved": "18321b1616cfa33accf2c000f61ac18ab94dd67a7dbd48de1da72511174e688c"
+    },
+    "WBG-Front": {
+      "baseline": "44fb23f9e04191aac2b4fc1abbd5bdb7d8dd6ef9f7f7945613bea32041904b2a",
+      "approved": "39e0df5b59a519c1b08051bd08f1ea69014bb8e75c8a6c0fe175b12bf71c4aae"
+    },
+    "WBG-Side": {
+      "baseline": "8f480e7846e9961c62028ea90d774d9a7f9839962e5fd95716aba3158ff302e8",
+      "approved": "616d4194c37edb4b6c1387287ea63bc0cf7d160fe7377dd76ebde8f553f43c9f"
+    },
+    "WBG-Back": {
+      "baseline": "ec9b5d2facaf07a96f14ee6271a107830185e16557ac9568f860287d50cec53d",
+      "approved": "ee6f6eb36f43c630dee6174519ad8d17b64d85de937705f1cf69f09aaab5f548"
+    }
+  }
+}

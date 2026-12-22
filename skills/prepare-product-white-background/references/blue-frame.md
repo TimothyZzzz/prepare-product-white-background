@@ -11,10 +11,11 @@
 
 ## 运行
 
-在技能目录对输出文件或单个平铺目录运行。脚本使用 Node.js 和随包的 Color Match 图像解码与构图检测模块，只读 PNG、JPEG，输出 JSON。不改变应用预设或图片。
+在技能目录对输出文件或单个平铺目录运行。整组验收可指定 `--sku` 和成品父目录，只检查该 SKU 的文件夹。脚本使用 Node.js 和随包的 Color Match 图像解码与构图检测模块，只读 PNG、JPEG，输出 JSON。不改变应用预设或图片。
 
 ```powershell
 node scripts/check-frame.cjs assets/cameras/D011792/42040987/WBG-Front.png
+node scripts/check-frame.cjs --sku 42083717 "S0287"
 ```
 
 - 默认使用包内 `scripts/color-match/` 的检测模块和[蓝框模板](../scripts/color-match/蓝框模板.png)。按 `--frame` 指定图、产品目录下唯一模板、随包模板、内置坐标的顺序使用。项目有多张模板时明确指定一个。模板无效时返回复核状态，先核实来源再放行。只有明确要切换到另一个可信的兼容模块目录时才指定 `--app`。

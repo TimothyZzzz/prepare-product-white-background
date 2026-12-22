@@ -38,12 +38,15 @@
 ```sh
 node scripts/verify.cjs
 node scripts/build-prompt.cjs references/S0287-main.json
+node scripts/output-name.cjs --sku 42083717 WBG-Front Detail WBG-Material
 node scripts/build-prompt.cjs references/42071203-main.json
 node scripts/build-prompt.cjs references/42071203-back.json
 node scripts/check-frame.cjs assets/cameras/D011792/42040987/WBG-Front.png
 ```
 
 自检核对清单、脚本和示例，完整解压后应显示通过。修改过的资源会显示校验值不同。保留包内原例，将新任务 JSON 放在产品目录。图片路径相对该 JSON，也可以用 `@assets/` 访问包内资源，比如 `"reference": "@assets/cameras/D011792/42040987/WBG-Back.png"`。固定单椅省略 reference。返回的 images 是当前电脑上的实际传图顺序，换电脑后重新组装。
+
+成品[按销售 SKU 分目录](generation.md#按-sku-建文件夹)。下列示例中的 `S0287` 是父目录，`42083717` 是深灰色的 SKU ID，实际任务按核实结果替换。
 
 材质图按[色样复制与验收](generation.md#色样复制与验收)处理。直接复制当前 SKU 的核准色样，保留扩展名，交付为 `WBG-Material`，不加 `AI-`。
 
@@ -52,7 +55,7 @@ node scripts/check-frame.cjs assets/cameras/D011792/42040987/WBG-Front.png
 以下两条命令会写新文件。第一条传入四张自己准备好的 sRGB 近景，顺序为左上、右上、左下、右下。第二条用[演示坐标](measure-example.json)生成透明标注层，需叠加在同尺寸产品线稿上。示例数字只用于验证排版。
 
 ```sh
-node scripts/layout-sofa-detail.cjs TL.png TR.png BL.png BR.png AI-Detail.png
+node scripts/layout-sofa-detail.cjs --sku 42083717 TL.png TR.png BL.png BR.png "S0287"
 node scripts/export-dimensions.cjs references/measure-example.json marks.svg
 ```
 

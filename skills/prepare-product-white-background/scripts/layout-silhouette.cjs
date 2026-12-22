@@ -4,7 +4,7 @@
 const fs = require('node:fs')
 const path = require('node:path')
 const {decodePNG, encodePNG} = require('./color-match/png-io.js')
-const {outputName} = require('./output-name.cjs')
+const {outputName, skuDirectory, outputArgs} = require('./output-name.cjs')
 const labelFile = path.resolve(__dirname, '../references/templates/height-180-185.png')
 const frame = {left:29, top:29, right:1569, bottom:1569}
 const label = {left:32, top:1527, width:232, height:41, text:'180-185 cm'}
@@ -58,9 +58,10 @@ function layout(source) {
 
 if (require.main===module) {
   try {
-    if (process.argv.length!==4) throw Error('node scripts/layout-silhouette.cjs outline.png "输出目录"')
-    const {png,qa}=layout(process.argv[2])
-    const dir=path.resolve(process.argv[3])
+    const {args,sku}=outputArgs(process.argv.slice(2))
+    if (args.length!==2) throw Error('node scripts/layout-silhouette.cjs --sku 42083717 outline.png "成品父目录"')
+    const {png,qa}=layout(args[0])
+    const dir=skuDirectory(args[1],sku)
     const file=path.join(dir,outputName('WBG-Size-Silhouette'))
     fs.mkdirSync(dir,{recursive:true})
     fs.writeFileSync(file,png,{flag:'wx'})

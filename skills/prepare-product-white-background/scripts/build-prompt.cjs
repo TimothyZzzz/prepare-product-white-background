@@ -5,8 +5,9 @@ const fs = require('node:fs')
 const path = require('node:path')
 const s0281 = require('./s0281-density.cjs')
 const velvet = require('./velvet-density.cjs')
+const pink = require('./s0290-exposure.cjs')
 const fabric = require('./fabric-density.cjs')
-const {outputName, viewName} = require('./output-name.cjs')
+const {deliveryPath, viewName} = require('./output-name.cjs')
 const chairViews = new Set(['WBG-Angle-Main', 'WBG-Back', 'WBG-Front', 'WBG-Side'])
 const allowed = new Set([...chairViews, 'WBG-Angle (1)', 'WBG-Angle (2)', 'AI场景图用'])
 const prompts = path.resolve(__dirname, '../references/prompts')
@@ -15,9 +16,11 @@ function build(input, base = process.cwd()) {
   const {layout, product, main, details = [], camera, preserve} = input
   const sharedGrain = s0281.applies(input)
   const fabricMatch = fabric.applies(input)
-  const velvetMatch = velvet.applies(input)
+  const pinkTarget = !sharedGrain && !fabricMatch && pink.applies(input)
+  const velvetMatch = velvet.applies(input) || pinkTarget
   const familyRule = fabricMatch ? fabric : velvetMatch ? velvet : null
-  const sku = (sharedGrain || familyRule) && typeof input.sku === 'number' ? String(input.sku) : input.sku
+  const sku = Number.isSafeInteger(input.sku) && input.sku >= 0 ? String(input.sku)
+    : typeof input.sku === 'string' ? input.sku.trim() : input.sku
   const view = viewName(input.view)
   let {reference} = input
   const resolveFile = name => name.startsWith('@assets/')
@@ -27,6 +30,8 @@ function build(input, base = process.cwd()) {
   if (fabricMatch && velvetMatch) return stop('麻布与绒布信息冲突，请核对本款目标面料和色号')
   if (input.missing?.length) return stop(input.missing)
   if (input.confirmed !== true) return stop('尚未核对款式、实物侧、姿态与可见结构，请先查看本款资料')
+  let destination
+  try { destination = deliveryPath(sku, view) } catch (e) { return stop(e.message) }
   // The original single-sofa template is specific to fixed armchairs.
   const profile = input.profile === 'single-sofa' ? 'fixed-sofa' : input.profile
   if (profile != null && !['fixed-sofa', 'recliner'].includes(profile))
@@ -65,6 +70,9 @@ function build(input, base = process.cwd()) {
   }
   const absent = images.filter(f => !fs.statSync(f, {throwIfNoEntry: false})?.isFile())
   if (absent.length) return stop('缺少参考文件 ' + absent.join(', '))
+  if (pinkTarget && !fs.statSync(pink.reference(), {throwIfNoEntry:false})?.isFile())
+    return stop('缺少 42083748 已核准的粉色正面参考')
+  const exposure = pinkTarget ? pink.attach(input, images) : null
   const canonical = images.map(f => fs.realpathSync(f))
   if (new Set(canonical).size !== images.length) return stop('主源、机位图、辅助图不能重复占位')
   if (profile === 'recliner' && path.basename(path.dirname(canonical[1])) === '42074195')
@@ -107,8 +115,8 @@ function build(input, base = process.cwd()) {
   // The fixed back has its own upholstery instructions, without recliner flaps or wiring.
   const finish = view === 'WBG-Back' && (profile === 'fixed-sofa' || rearJunction) ? [] : finishing
   const prompt = [sourceGuide, product, evidence, texture, pose, sofaDirection ?? direction, camera, perspective, supports, legSurface, preserve, rearJunction,
-    ...finish, lighting, framing].filter(Boolean).join('\n\n')
-  return {sku, view, outputName: outputName(view), ready: true, images, prompt, ...(density ? {density} : {})}
+    ...finish, lighting, exposure && pink.instruction(exposure), framing].filter(Boolean).join('\n\n')
+  return {sku, view, ...destination, ready: true, images, prompt, ...(density ? {density} : {}), ...(exposure ? {exposure} : {})}
 }
 
 if (require.main === module) {

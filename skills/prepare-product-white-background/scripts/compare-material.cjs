@@ -21,7 +21,7 @@ async function compare(input, base = process.cwd()) {
   const ref = await src(swatch).metadata()
   const density = Boolean(familyRule) || s0281.applies(input)
   const labels = ['原色样', '色样缩放参考', ...(density ? [familyRule ? familyRule.spec.referenceSku : '黑色定稿 · 疏密参考'] : []),
-    ...(old ? ['修改前'] : []), old ? '修改后' : '待验收成品']
+    ...(familyRule === velvet ? ['S0283 绒面'] : []), ...(old ? ['修改前'] : []), old ? '修改后' : '待验收成品']
   const W = width * zoom, H = height * zoom
   const gap = 14, left = 154, top = 149, rowH = H + gap
   const col = familyRule ? Math.max(128, W) : W
@@ -75,8 +75,10 @@ async function compare(input, base = process.cwd()) {
       if (m.width !== canvas || m.height !== canvas)
         throw Error((familyRule ? familyRule.spec.material : 'S0281') + ' 同倍率对照请使用原尺寸 1600 × 1600 成品')
       const mag = familyRule ? r.magnification : 1
-      cells.push(await part(r.densityFile, {left: r.referenceX ?? r.x, top: r.referenceY ?? r.y,
-        width: Math.round(width / mag), height: Math.round(height / mag)}, mag !== 1))
+      const cut = {width: Math.max(1, Math.round(width / mag)), height: Math.max(1, Math.round(height / mag))}
+      cells.push(await part(r.densityFile, {left: r.referenceX ?? r.x, top: r.referenceY ?? r.y, ...cut}, mag !== 1))
+      if (familyRule === velvet)
+        cells.push(await part(r.surfaceFile, {left: r.surfaceX, top: r.surfaceY, ...cut}, mag !== 1))
     }
     if (old) cells.push(await part(r.before, rect))
     cells.push(await part(r.file, rect))

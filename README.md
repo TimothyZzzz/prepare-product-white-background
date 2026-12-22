@@ -6,7 +6,7 @@
 
 ## 安装或更新
 
-1. 在 Releases 下载名称以 `prepare-product-white-background-v` 开头的 ZIP。压缩包只有一层同名 Skill 文件夹。
+1. 在 Releases 的 Assets 中下载名称以 `prepare-product-white-background-v` 开头的安装 ZIP。压缩包只有一层同名 Skill 文件夹。
 2. 将解压后的完整 `prepare-product-white-background` 放入用户目录下的 `.agents/skills/`。只在一个项目使用时，可放到该项目的 `.agents/skills/`。更新前可将旧版备份到技能目录之外。
 3. 在 Skill 文件夹中运行 `node scripts/verify.cjs`。确认自检通过后，重启 Codex 加载更新。
 
@@ -28,7 +28,14 @@ node scripts/measure-fabric.cjs
 node scripts/measure-velvet.cjs
 ```
 
-## v2026.12.22 更新
+## v2026.12.22-r2 更新
+
+- **S0290 粉色**　仅将 [42083748 的 vlpi 绒面](skills/prepare-product-white-background/references/d013577-s0290.md)相对未提亮基准调亮 10%。以包内的正面校样为准，定稿不重复提亮。四格细节从定稿重裁。
+- **素色绒布**　保留 0.08 基础比例。按 [S0283 同倍率对照](skills/prepare-product-white-background/references/velvet-density.md#素色绒面的条纹检查)检查纵横明暗带、斜向刷痕和交叉纹，分别在 100% 和 200% 查看整体与细节。
+- **交付目录**　以[销售 SKU](skills/prepare-product-white-background/references/generation.md#按-sku-建文件夹)命名文件夹，保留前导零。生成图和原色样分别按 `42083748/AI-WBG-Front.png` 和 `42083748/WBG-Material.png` 保存。
+- **支脚**　检查方锥脚的安装中轴是否垂直，再逐条检查两侧轮廓和转角棱线是否笔直。保留实物上宽下窄的形状和底角。
+
+## 材质及验收基准
 
 | 适用范围 | 织纹或皮纹基础比例 | 1600 px 整件图上的色样边长 | 参考 |
 | --- | ---: | ---: | --- |
@@ -36,7 +43,7 @@ node scripts/measure-velvet.cjs
 | [Velvet_绒布](skills/prepare-product-white-background/references/velvet-density.md) | 0.08 | 128 px | 42060917 |
 | [S0281 的 PU 包面](skills/prepare-product-white-background/references/d013577-s0281.md) | 0.21 | 336 px | 42083673 |
 
-比例从原色样应用一次。颜色和光泽由目标 SKU 的色样决定，四格细节沿用已核准视图的纹理。
+从原色样按上表比例缩放一次。按目标 SKU 色样核对颜色和光泽，指定亮度以该 SKU 的核准校样为准。四格细节沿用定稿视图的纹理。
 
 - [构图与支脚](skills/prepare-product-white-background/references/single-sofa.md)采用长焦弱透视，核对直装脚的中轴、可见长度、漆面木纹及后背接缝。
 - [尺寸图](skills/prepare-product-white-background/references/wbg-size.md)的外部尺寸线用实线，内部用虚线。椅脚只标竖直高度，避免标注彼此交叉，整组居中。
@@ -45,6 +52,6 @@ node scripts/measure-velvet.cjs
 
 ## 重新打包
 
-在仓库根目录运行 `python tools/package_skill.py`。脚本调用 Node.js 自检，按 [文件清单](skills/prepare-product-white-background/references/package-files.json) 逐项核对，再将 ZIP 和 SHA-256 校验文件写入 `dist/`。脚本使用 Python 3.9 或以上版本的标准库，默认保留已有的同版本文件。
+在仓库根目录运行 `python tools/package_skill.py`。脚本调用 Node.js 自检，按 [文件清单](skills/prepare-product-white-background/references/package-files.json) 逐项核对，再将 ZIP 和 SHA-256 校验文件写入 `dist/`。脚本使用 Python 3.9 或以上版本的标准库，默认保留已有的同版本文件。同日更新在日期后加修订号，例如 `2026.12.22-r2`。
 
 仓库含产品参考素材。使用本款已获准的实拍和数据，避免将客户项目资料、私人照片、访问凭据或整套材质库放进发布清单。

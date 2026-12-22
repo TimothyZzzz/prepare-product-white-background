@@ -100,5 +100,72 @@
       "x": 1124,
       "y": 1160
     }
-  ]
+  ],
+  "surfaceReference": {
+    "model": "S0283",
+    "sku": "42083690",
+    "file": "assets/examples/Velvet/42083690/AI-WBG-Angle-Main.png",
+    "samples": [
+      {
+        "region": "back",
+        "x": 473,
+        "y": 134
+      },
+      {
+        "region": "back",
+        "x": 570,
+        "y": 442
+      },
+      {
+        "region": "back",
+        "x": 230,
+        "y": 243
+      },
+      {
+        "region": "side",
+        "x": 142,
+        "y": 587
+      },
+      {
+        "region": "side",
+        "x": 285,
+        "y": 829
+      },
+      {
+        "region": "side",
+        "x": 178,
+        "y": 1004
+      },
+      {
+        "region": "seat",
+        "x": 713,
+        "y": 941
+      },
+      {
+        "region": "seat",
+        "x": 889,
+        "y": 914
+      },
+      {
+        "region": "seat",
+        "x": 1111,
+        "y": 887
+      },
+      {
+        "region": "base",
+        "x": 682,
+        "y": 1144
+      },
+      {
+        "region": "base",
+        "x": 883,
+        "y": 1144
+      },
+      {
+        "region": "base",
+        "x": 1108,
+        "y": 1132
+      }
+    ]
+  }
 }

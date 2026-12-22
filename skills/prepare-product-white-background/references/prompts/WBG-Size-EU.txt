@@ -18,6 +18,8 @@ Resolve front width and front-to-back depth from the physical measurement defini
 If a required value, unit, endpoint, state or view is uncertain, identify the unresolved item and hold final release. If a proof is requested, document provisional choices in its filename or review notes outside the artwork. Never insert invented measurements, comments or placeholder text into the image.
 
 PRODUCT OUTLINE AND PLACEMENT
+On verified square tapered feet, keep both visible outer edges and any exposed corner ridge individually straight along the shaft. Preserve the real taper, floor contacts and small end bevels. Keep upright feet centered directly under their mounts.
+
 Keep the product drawing and all dimension graphics on separate layers. Preserve the approved camera, silhouette, geometry, seams, cutouts, feet, supports and visible mechanisms. Use clean neutral grey contours with white interiors. Retain enough line work to identify the features being measured. Omit photographic textures, color fills, shadows, scenes, people, brand marks and decorative text. Do not apply a new perspective correction to an approved view.
 
 Use the view that best exposes each measurement. Match each arrow to its physical endpoints. Add a smaller secondary view only when the requested state or feature needs it.

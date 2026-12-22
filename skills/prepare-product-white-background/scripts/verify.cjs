@@ -63,6 +63,27 @@ function verify(){
  assert.throws(()=>swatchName('data.json'))
  assert(!build({view:'WBG-Material'},file('references')).ready)
  console.log('材质图命名、原扩展名及独立复制流程检查通过。')
+ const {skuFolder,skuDirectory,deliveryPath,outputArgs}=require('./output-name.cjs')
+ const skuRoot=path.resolve('S0287')
+ for(const id of ['42083717',42083717]){
+   const dir=skuDirectory(skuRoot,id)
+   assert.equal(dir,path.join(skuRoot,'42083717'))
+   assert.equal(skuDirectory(dir,id),dir)
+   assert.deepEqual(deliveryPath(id,'AI-WBG-Front.png'),{
+     outputFolder:'42083717',outputName:'AI-WBG-Front.png',relativePath:'42083717/AI-WBG-Front.png'
+   })
+   assert.equal(deliveryPath(id,'AI-WBG-Material.JPG').relativePath,'42083717/WBG-Material.JPG')
+   assert.equal(deliveryPath(id,'Detail').relativePath,'42083717/AI-Detail.png')
+ }
+ assert.notEqual(skuDirectory(skuRoot,'42083716'),skuDirectory(skuRoot,'42083717'))
+ assert.equal(deliveryPath('000102','WBG-Function (1)').relativePath,'000102/AI-WBG-Function (1).png')
+ assert.equal(deliveryPath('42083717','AI场景图用').relativePath,'42083717/AI-场景图用.png')
+ assert.equal(skuDirectory(skuRoot),skuRoot)
+ assert.deepEqual(outputArgs(['--sku','42083717','WBG-Front']),{sku:'42083717',args:['WBG-Front']})
+ assert.throws(()=>outputArgs(['--sku','42083716','--sku','42083717','WBG-Front']))
+ for(const bad of [null,undefined,'','  ','..','.','../x','x/y','x\\y','S0287','D013577','NUL','C:','123.',-1,1.1])
+    assert.throws(()=>skuFolder(bad))
+ console.log('SKU 分目录、文件名、前导零及重复路径检查通过。')
  const {label}=require('./layout-silhouette.cjs')
  assert.equal(label.text,'180-185 cm')
  const {decodePNG}=require('./color-match/png-io.js')
@@ -82,10 +103,17 @@ function verify(){
     assert(!build({...entry,confirmed:false},base).ready)
  }
  const fixed=asJSON('references/S0287-main.json')
+ assert.equal(fixed.model,'S0287')
+ assert.equal(fixed.sku,'42083717')
+ assert(!build({...fixed,sku:fixed.model},base).ready)
+ assert(!build({...fixed,sku:'../wrong'},base).ready)
+ assert.equal(build({...fixed,sku:42083717},base).relativePath,'42083717/AI-WBG-Angle-Main.png')
  for(const view of ['WBG-Angle-Main','WBG-Front','WBG-Side','WBG-Back']){
     const r=build({...fixed,view,details:[]},base)
     assert(r.ready&&key(r.images[1])==='assets/templates/42074195/'+view+'.png',view+' 机位错误')
     assert.equal(r.outputName,'AI-'+view+'.png')
+    assert.equal(r.outputFolder,fixed.sku)
+    assert.equal(r.relativePath,'42083717/'+r.outputName)
     assert(r.prompt.includes('perpendicular to the floor') && r.prompt.includes('never exaggerate near-to-far'))
     assert.deepEqual(build({...fixed,view:r.outputName,details:[]},base),r)
     assert(!r.prompt.includes('S0281 rear arm junctions'))
@@ -100,6 +128,8 @@ function verify(){
  assert.equal(velvet.normalizedPixels,128)
  assert.equal(vs.referenceSku,'42060917')
  assert(all.has(key(velvet.reference())))
+ assert.equal(vs.surfaceReference.model,'S0283')
+ assert(all.has(key(velvet.surfaceReference())))
  assert.equal(new Set(vs.swatchCodes).size,vs.swatchCodes.length)
  assert(vs.swatchCodes.length >= 15 && vs.swatchCodes.includes('vllg'))
  for (const id of vs.swatchCodes) {
@@ -112,6 +142,8 @@ function verify(){
      assert.equal(r.density.referenceSku,vs.referenceSku)
      assert.equal(r.images[r.density.referenceImage-1],velvet.reference())
      assert.equal(key(r.images[1]),'assets/templates/42074195/'+view+'.png')
+     assert(!r.images.includes(velvet.surfaceReference()))
+     assert(r.prompt.includes('parallel bands') && r.prompt.includes('200% inspection'))
      assert(r.prompt.includes('absolute base velvet scale of 0.08') && r.prompt.includes('128 px'))
      assert(!r.prompt.includes('Judge scale from product photos') && !r.prompt.includes('PU grain density'))
    }
@@ -135,9 +167,74 @@ function verify(){
  assert.equal(testBoard.rows[0].region,'seat')
  assert.equal(testBoard.rows[1].magnification,1.285)
  assert.deepEqual([testBoard.width,testBoard.height],[128,128])
- assert.deepEqual(require('./measure-velvet.cjs').measure().medians,vs.referenceMedians)
+ assert(testBoard.rows.every(r=>r.surfaceFile===velvet.surfaceReference() && vs.surfaceReference.samples.some(p=>
+   p.region===r.region && p.x===r.surfaceX && p.y===r.surfaceY)))
+ const measureVelvet=require('./measure-velvet.cjs').measure
+ const refVelvet=measureVelvet()
+ assert.deepEqual(refVelvet.medians,vs.referenceMedians)
+ assert.equal(refVelvet.stripeReview.flagged,0)
+ const sampleVelvet=measureVelvet(velvet.surfaceReference(),vs.surfaceReference.samples)
+ assert.equal(sampleVelvet.stripeReview.status,'visual-check')
+ assert.equal(sampleVelvet.stripeReview.patches.length,12)
+ const {probe,review}=require('./velvet-stripes.cjs')
+ const field=fn=>Float64Array.from({length:128**2},(_,i)=>fn(i%128,Math.floor(i/128)))
+ const stripe=(u,v)=>field((x,y)=>Math.sin(2*Math.PI*(u*x+v*y)/128))
+ for(const [u,v] of [[4,0],[0,16],[13,13],[-24,24],[0,38]]){
+   const flags=review([probe(stripe(u,v),{x:0,y:0})])
+   assert(flags.status==='review' && flags.patches[0].reasons.includes('periodic-lines'))
+ }
+ const stroke=t=>Math.cos(2*Math.PI*16*t/128)+0.75*Math.sin(2*Math.PI*25*t/128)+0.22*Math.cos(2*Math.PI*36*t/128)
+ const crossField=field((x,y)=>stroke(x+y)+stroke(x-y))
+ assert(probe(crossField,{x:0,y:0}).reasons.includes('crossed-strokes'))
+ const aBand=probe(stripe(5,0),{x:0,y:0,region:'side'})
+ assert(review([aBand,{...aBand,x:160}]).patches.every(p=>p.reasons.includes('parallel-bands')))
+ assert(!review([aBand,{...aBand,x:160,region:'seat'}]).patches.some(p=>p.reasons.includes('parallel-bands')))
+ assert(!review([aBand,aBand]).patches.some(p=>p.reasons.includes('parallel-bands')))
+ assert(probe(field(()=>0),{x:0,y:0}).reasons.includes('insufficient-texture'))
+ assert(probe(stripe(8,0),{x:0,y:0,magnification:1.285}).reasons.includes('detail-scale'))
+ assert.throws(()=>probe(new Float64Array(10),{x:0,y:0}),/128/)
+ let seed=807
+ const randomNap=field(()=>((seed=seed*16807%2147483647)/2147483647-0.5))
+ assert.equal(review([probe(randomNap,{x:0,y:0})]).status,'visual-check')
+ console.log('S0283 绒面取样、纵横与斜纹、相邻明暗带、无纹理及特写倍率检查通过。')
  for(const p of ['SKILL.md','references/velvet-density.md','references/generation.md'])assert(read(p).includes('0.08'))
  console.log('Velvet_绒布 '+vs.swatchCodes.length+' 色四视图、跨款匹配、0.08 比例、四格与 42060917 取样复测通过。')
+
+ const pink=require('./s0290-exposure.cjs')
+ const referencePink=pink.reference()
+ const pinkTask={...fixed,model:'S0290',sku:'42083748',swatchCode:'vlpi',materialFamily:vs.material,details:[]}
+ assert.equal(pink.spec.targetRatio,1.10)
+ assert(all.has(key(referencePink)))
+ assert.deepEqual(pink.identify(fs.readFileSync(referencePink)),{view:'WBG-Front',state:'approved'})
+ assert.throws(()=>pink.measure(referencePink,referencePink),/已经提亮/)
+ for(const view of ['WBG-Angle-Main','WBG-Front','WBG-Side','WBG-Back']){
+   const task={...pinkTask,view}
+   const r=build(task,base)
+   assert(r.ready && r.density.baseScale===0.08 && r.exposure.mode==='match')
+   assert(r.prompt.includes('10% higher mean linear-light luminance') && r.prompt.includes('1.10x'))
+   assert.equal(r.images[r.exposure.referenceImage-1],referencePink)
+   assert.equal(r.images[r.density.referenceImage-1],velvet.reference())
+   assert.equal(r.images.filter(f=>f===referencePink).length,1)
+   const saved=build({...task,sku:42083748,exposureApplied:true},base)
+   assert.equal(saved.exposure.mode,'preserve')
+   assert(!saved.prompt.includes('10% higher') && saved.prompt.includes('Do not lift it again'))
+ }
+ const reused=build({...pinkTask,view:'WBG-Front',main:referencePink},base)
+ assert(reused.ready && reused.exposure.mode==='preserve' && reused.exposure.referenceImage===1)
+ assert.equal(reused.images.filter(f=>f===referencePink).length,1)
+ assert(pink.applies({sku:42083748,model:'s0290',swatchCode:'VLPI'}))
+ for(const wrong of [{sku:'42083690'},{sku:'42083749'},{model:'S0283'},{swatchCode:'vllg'},
+   {materialFamily:'Fabric_麻布'},{details:[{role:'swatch',file:'vllg_lightgrey.png'}]}])
+   assert(!pink.applies({...pinkTask,...wrong}))
+ for(const other of [{sku:'42083749'},{model:'S0283'},{swatchCode:'vllg'}]){
+   const r=build({...pinkTask,...other},base)
+   assert(r.ready && !r.exposure && !r.images.includes(referencePink) && !r.prompt.includes('10% higher'))
+ }
+ for(const view of ['WBG-Material','Detail','WBG-Size-EU','WBG-Size-Silhouette'])
+   assert(!build({...pinkTask,view},base).ready)
+ for(const doc of ['SKILL.md','references/velvet-density.md','references/generation.md','references/d013577-s0290.md'])
+   assert(read(doc).includes('42083748') && read(doc).includes('10%'))
+ console.log('S0290 粉色 42083748 的 10% 提亮、保留定稿、参考图去重和跨 SKU 隔离检查通过。')
 
  const fabricRule=require('./fabric-density.cjs')
  const specF=fabricRule.spec
@@ -159,6 +256,7 @@ function verify(){
      assert.equal(key(r.images[1]),'assets/templates/42074195/'+view+'.png')
      assert(r.prompt.includes('absolute base weave scale of 0.34') && r.prompt.includes('544 px'))
      assert(!r.images.includes(velvet.reference()) && !r.prompt.includes('PU grain density'))
+     assert(!r.prompt.includes('parallel bands') && !r.images.includes(velvet.surfaceReference()))
    }
  }
  assert(fabricRule.applies({details:[{role:'swatch',file:'D:\\library\\Fabric_麻布_20260421\\future.png'}]}))
@@ -201,9 +299,9 @@ function verify(){
     if(view==='Detail')continue
     for(const sku of Object.keys(grain.swatchBySku)){
        // Only test routing here. No images are uploaded or generated.
-       const task={...fixed,sku,product:'S0281 routing test.',view,details:[]}
+       const task={...fixed,model:undefined,sku,product:'S0281 routing test.',view,details:[]}
        const r=build(task,base)
-       assert(r.ready && r.density.baseScale===0.21 && r.density.referenceSku==='42083673')
+       assert(r.ready && r.density?.baseScale===0.21 && r.density.referenceSku==='42083673')
        assert.equal(r.images[r.density.referenceImage-1],f)
        assert.equal(key(r.images[1]),'assets/templates/42074195/'+view+'.png')
        assert(r.prompt.includes('base grain scale of 0.21')&&r.prompt.includes('grain spacing reference only'))
@@ -263,6 +361,38 @@ function verify(){
  assert.throws(()=>measure({...leg,value:'Ø 6 cm'}),/height only/)
  assert.throws(()=>measure({...leg,placement:'unknown'}),/placement/)
  console.log('尺寸标注通过，已检查外部实线、内部虚线、椅脚只标高度及 EU 和 US 单位。')
+ // A straight centreline alone must not approve symmetric bowed sides.
+ const {checkStraightEdges}=require('./support-edges.cjs')
+ const checkFoot=(curve, reverse=false, opt={})=>{
+   const info={width:160,height:170,channels:3},pixels=Buffer.alloc(160*170*3,255)
+   for(let y=10;y<160;y++){
+     const radius=reverse?25+(y-10)/10:40-(y-10)/10
+     const shift=curve?4*Math.sin((y-10)/150*Math.PI):0
+     const r=Math.round(radius+shift)
+     pixels.fill(30,(160*y+80-r)*3,(160*y+80+r)*3)
+   }
+   if (opt.outline) {
+     for(let y=10;y<160;y++){
+       const r=Math.round(40-(y-10)/10)
+       pixels.fill(255,(y*160+82-r)*3,(y*160+78+r)*3)
+       pixels.fill(65,(y*160+62)*3,(y*160+64)*3)
+     }
+   }
+   return checkStraightEdges(pixels,info,{left:40,right:120,top:10,bottom:160,profile:'square-taper',checkVertical:true,...opt})
+ }
+ const still=checkFoot(false)
+ assert.equal(still.status,'straight')
+ assert(still.left.slope>0 && still.right.slope<0)
+ const outlined=checkFoot(false,false,{outline:true})
+ assert(outlined.status==='straight' && outlined.left.slope>0.08)
+ const bow=checkFoot(true)
+ assert(bow.status==='review' && bow.left.maxPx>1 && bow.right.maxPx>1)
+ assert.equal(checkFoot(false,true).status,'review')
+ assert.equal(checkFoot(false,false,{ridgeVisible:true}).status,'review')
+ const ridgePoints=[[70,25],[71,55],[72,85],[73,115],[74,145]]
+ assert.equal(checkFoot(false,false,{ridgePoints}).status,'straight')
+ assert.equal(checkFoot(false,false,{ridgePoints:ridgePoints.map(([x,y],i)=>[i===2?x+5:x,y])}).status,'review')
+ console.log('方锥脚双侧直线、对称弯边、反向收口和转角棱线检查通过。')
  console.log('自检通过。请用当前 SKU 的实拍核对实际生产图。')
 }
 try { verify() } catch(e) {console.error('自检未通过\n'+e.message);process.exitCode=1}

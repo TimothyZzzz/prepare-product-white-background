@@ -9,6 +9,9 @@ const sharp = require(require.resolve('sharp', { paths: [
   __dirname, process.cwd(), path.dirname(process.execPath), path.join(os.homedir(), '.cache/codex-runtimes/codex-primary-runtime/dependencies/node')
 ] }))
 
+const {checkStraightEdges} = require('./support-edges.cjs')
+const needsEdges = s => s.checkStraightEdges === true || s.profile === 'square-taper'
+
 function measure(samples) {
   if (!Array.isArray(samples) || samples.length < 2) throw Error('需要同机位实拍和至少一张待验图')
   return samples.map((s, i) => {
@@ -45,6 +48,12 @@ function checkVerticalAxis(data, info, s) {
         return Math.min(data[p], data[p+1], data[p+2])
       }
       const edge = (outside, step) => {
+        // A sloping rail may enter the far end of the search strip. Stay
+        // outside the upper leg and require a clean light run before scanning.
+        if (needsEdges(s) && tone(outside)<235) {
+          while ((cx-outside)*step > width*.56 && tone(outside)<235) outside+=step
+          if ((cx-outside)*step <= width*.56 || tone(outside+step)<235 || tone(outside+2*step)<235) return null
+        }
         const bg = tone(outside)
         if (bg < 235) return null
         let x = outside
@@ -79,7 +88,8 @@ async function compare(samples, base = process.cwd()) {
   const common = Math.min(136, 420 / tallest)
   const gap = 16, pad = 20, header = 60, mount = 92
   const panel = 280, height = mount + Math.ceil(common * tallest) + 40
-  const W = pad * 2 + panel * rows.length + gap * (rows.length - 1), H = header + height + 60
+  const withEdges = samples.some(needsEdges)
+  const W = pad * 2 + panel * rows.length + gap * (rows.length - 1), H = header + height + (withEdges ? 102 : 60)
   const layers = []
   let marks = ''
   for (const [i, row] of rows.entries()) {
@@ -122,8 +132,31 @@ async function compare(samples, base = process.cwd()) {
         marks += '<circle cx="' + x + '" cy="' + y + '" r="2.4" fill="' + ink + '" stroke="white" stroke-width="0.8"/>'
       }
     }
-    marks += '<text x="' + cx + '" y="' + (H - 23) + '" font-size="19">' + caption + '</text>'
-    const floor = row.axis ? row.height * zoom : rows[0].ratio * common
+    if (needsEdges(s)) {
+      const edges = checkStraightEdges(data, info, s)
+      row.edges = edges
+      row.status = edges.status === 'straight' && (!row.axis || row.axis.status === 'aligned') ? 'pass' : 'review'
+      const ink = row.status === 'pass' ? '#007867' : '#c54124'
+      const value = part => part?.segment ? part.maxPx.toFixed(2) : '待核'
+      const infoLine = '左 ' + value(edges.left) + '  右 ' + value(edges.right) +
+        (edges.ridge ? '  棱 ' + value(edges.ridge) : '') + ' px'
+      const note = row.status === 'pass' ? '已检查直段' : '需人工复核'
+      for (const part of [edges.left,edges.right,edges.ridge]) {
+        if (!part?.segment) continue
+        const point = ([x,y])=>[cx+(x-(s.left+s.right)/2)*zoom,header+mount+(y-s.top)*zoom]
+        const [from,to]=part.segment.map(point)
+        const color = part.status === 'straight' ? '#097ba8' : '#c54124'
+        marks += '<path d="M'+from.join(' ')+'L'+to.join(' ')+'" stroke="'+color+'" stroke-width="1.35" fill="none"/>'
+        if (part.status !== 'straight') {
+          const [x,y]=point(part.worst)
+          marks += '<circle cx="'+x+'" cy="'+y+'" r="4" fill="none" stroke="#dc3019" stroke-width="2"/>'
+        }
+      }
+      marks += '<text x="'+cx+'" y="'+(H-35)+'" font-size="16" fill="'+ink+'">'+infoLine+'</text>'
+      marks += '<text x="'+cx+'" y="'+(H-11)+'" font-size="16" fill="'+ink+'">'+note+'</text>'
+    }
+    marks += '<text x="' + cx + '" y="' + (H - (withEdges ? 62 : 23)) + '" font-size="19">' + caption + '</text>'
+    const floor = row.axis || row.edges ? row.height * zoom : rows[0].ratio * common
     for (const [offset, color] of [[0, '#356989'], [floor, '#047d68']]) {
       const py = header + mount + Math.round(offset)
       marks += '<path d="M' + px + ' ' + py + 'h44 M' + (px+panel-44) + ' ' + py + 'h44" stroke="' + color + '" stroke-width="2"/>'
@@ -149,4 +182,4 @@ if (require.main === module) run(process.argv.slice(2)).catch(e => {
   console.error(e.code === 'EEXIST' ? '对照图已存在，请另选输出路径' : e.message)
   process.exitCode = 1
 })
-module.exports = {measure, compare, checkVerticalAxis}
+module.exports = {measure, compare, checkVerticalAxis, checkStraightEdges}

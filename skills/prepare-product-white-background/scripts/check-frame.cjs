@@ -4,12 +4,13 @@
 const fs = require('node:fs')
 const path = require('node:path')
 const { parseArgs } = require('node:util')
+const { skuDirectory } = require('./output-name.cjs')
 
 function inspect(target, options) {
   const app = options.app ? path.resolve(options.app) : path.join(__dirname, 'color-match')
   const core = require(path.join(app, 'color-core.js'))
   const io = require(path.join(app, 'png-io.js'))
-  const file = path.resolve(target)
+  const file = skuDirectory(target, options.sku)
   const isDir = fs.statSync(file).isDirectory()
   const dir = isDir ? file : path.dirname(file)
   const names = fs.readdirSync(dir, { withFileTypes: true })
@@ -81,11 +82,12 @@ function inspect(target, options) {
 if (require.main === module) {
   try {
     const { values, positionals } = parseArgs({
-      options: { app: { type: 'string' }, frame: { type: 'string' } },
+      options: { sku: { type: 'string', multiple: true }, app: { type: 'string' }, frame: { type: 'string' } },
       allowPositionals: true
     })
-    if (positionals.length !== 1) throw Error('node check-frame.cjs <PNG、JPEG 或单个 SKU 目录> [--frame 模板.png] [--app ColorMatch目录]')
-    const report = inspect(positionals[0], values)
+    if (positionals.length !== 1) throw Error('node check-frame.cjs <图片或目录> [--sku 42083717] [--frame 模板.png] [--app ColorMatch目录]')
+    if (values.sku?.length > 1) throw Error('每次检查一个 SKU ID')
+    const report = inspect(positionals[0], { ...values, sku: values.sku?.[0] })
     console.log(JSON.stringify(report, null, 2))
     if (report.warning || !report.results.some(r => r.checked) || report.results.some(r => r.review)) process.exitCode = 2
     else if (report.results.some(r => r.checked && r.verdict !== 'pass')) process.exitCode = 1

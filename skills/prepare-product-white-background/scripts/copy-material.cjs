@@ -4,7 +4,7 @@
 const fs = require('node:fs')
 const path = require('node:path')
 const {createHash} = require('node:crypto')
-const {outputName} = require('./output-name.cjs')
+const {outputName, skuDirectory, outputArgs} = require('./output-name.cjs')
 
 function digest(file) {
   return createHash('sha256').update(fs.readFileSync(file)).digest('hex')
@@ -16,9 +16,9 @@ function swatchName(source) {
   return outputName('WBG-Material' + ext)
 }
 
-function copyMaterial(source, directory) {
+function copyMaterial(source, directory, sku) {
   const src = path.resolve(source)
-  const dir = path.resolve(directory)
+  const dir = skuDirectory(directory, sku)
   const name = swatchName(src)
   const target = path.join(dir, name)
   const info = fs.statSync(src)
@@ -37,9 +37,10 @@ function copyMaterial(source, directory) {
 
 if (require.main === module) {
   try {
-    if (process.argv.length !== 4)
-      throw Error('node scripts/copy-material.cjs "色样原文件" "当前 SKU 的 WBG-output 目录"')
-    console.log(JSON.stringify(copyMaterial(process.argv[2], process.argv[3]), null, 2))
+    const {args, sku} = outputArgs(process.argv.slice(2))
+    if (args.length !== 2)
+      throw Error('node scripts/copy-material.cjs --sku 42083717 "色样原文件" "成品父目录"')
+    console.log(JSON.stringify(copyMaterial(args[0], args[1], sku), null, 2))
   } catch (e) {
     console.error(e.message)
     process.exitCode = 1

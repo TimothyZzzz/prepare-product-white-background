@@ -28,6 +28,13 @@ node scripts/measure-fabric.cjs
 node scripts/measure-velvet.cjs
 ```
 
+## v2026.12.24 更新
+
+- **[麻布 13 色校对](skills/prepare-product-white-background/references/fabric-density.md)**　按完整纹理名、色号或原色样匹配 104 张参考图的 1,105 个取样区。分别核对颜色、明暗、纹路方向与间距。米白 `Fabric_麻布_facr_cream_米白` 沿用 42051272 和 0.33，其余 12 色以 0.34 起步，按同色同部位实测值复核。
+- **[缝线与滚边](skills/prepare-product-white-background/references/seam-review.md)**　支持只读核对 `seam-review/v1` 人工标记，检查原图版本、线段范围和保留区域。S0293 扶手前端保留连续布面，坐垫前缘的浅缝与下方间隙分开处理。
+- **[椅腿与后背](skills/prepare-product-white-background/references/d013577-s0285.md)**　整椅实拍决定脚型、安装位置、露出量和遮挡，细节实拍决定漆色、木纹和光泽。补充 S0285 车木脚与后背转角实例，分别检查方锥脚和圆锥脚的直边、收口与中轴。
+- **[扶手受光](skills/prepare-product-white-background/references/generation.md#扶手受光检查)**　按本款实拍的光源与遮挡核对侧面明暗，跨款复用材质时保留本款的自然阴影。
+
 ## v2026.12.22-r2 更新
 
 - **S0290 粉色**　仅将 [42083748 的 vlpi 绒面](skills/prepare-product-white-background/references/d013577-s0290.md)相对未提亮基准调亮 10%。以包内的正面校样为准，定稿不重复提亮。四格细节从定稿重裁。
@@ -39,7 +46,8 @@ node scripts/measure-velvet.cjs
 
 | 适用范围 | 织纹或皮纹基础比例 | 1600 px 整件图上的色样边长 | 参考 |
 | --- | ---: | ---: | --- |
-| [Fabric_麻布](skills/prepare-product-white-background/references/fabric-density.md) | 0.34 | 544 px | 42051375 |
+| [Fabric_麻布 米白 facr](skills/prepare-product-white-background/references/fabric-density.md) | 0.33 | 528 px | 42051272 |
+| [Fabric_麻布 其余颜色](skills/prepare-product-white-background/references/fabric-density.md) | 0.34 起步 | 544 px | 优先使用同色样片，通用参考为 42051375 |
 | [Velvet_绒布](skills/prepare-product-white-background/references/velvet-density.md) | 0.08 | 128 px | 42060917 |
 | [S0281 的 PU 包面](skills/prepare-product-white-background/references/d013577-s0281.md) | 0.21 | 336 px | 42083673 |
 
@@ -52,6 +60,6 @@ node scripts/measure-velvet.cjs
 
 ## 重新打包
 
-在仓库根目录运行 `python tools/package_skill.py`。脚本调用 Node.js 自检，按 [文件清单](skills/prepare-product-white-background/references/package-files.json) 逐项核对，再将 ZIP 和 SHA-256 校验文件写入 `dist/`。脚本使用 Python 3.9 或以上版本的标准库，默认保留已有的同版本文件。同日更新在日期后加修订号，例如 `2026.12.22-r2`。
+在仓库根目录运行 `python tools/package_skill.py`。脚本调用 Node.js 自检，按 [文件清单](skills/prepare-product-white-background/references/package-files.json) 逐项核对，再将 ZIP 和 SHA-256 校验文件写入 `dist/`。脚本使用 Python 3.9 或以上版本的标准库，默认保留已有的同版本文件。同日发布新修订时，在日期后加修订号，例如 `2026.12.22-r2`。
 
 仓库含产品参考素材。使用本款已获准的实拍和数据，避免将客户项目资料、私人照片、访问凭据或整套材质库放进发布清单。

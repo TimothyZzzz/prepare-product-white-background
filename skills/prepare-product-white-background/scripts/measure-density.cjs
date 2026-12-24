@@ -1,6 +1,6 @@
 'use strict'
 
-// Same-size, seam-free 128 px crops. These two light-grey diagnostics cannot determine a physical thread count.
+// Same-size, seam-free 128 px crops. Use normalized contrast and gradients to compare rendered fabric detail.
 const fs = require('node:fs')
 const {decodePNG} = require('./color-match/png-io.js')
 const round = value => Math.round(value * 10000) / 10000
@@ -16,10 +16,12 @@ function sample(image, area, spec, onResidual) {
     throw Error('取样点须为成品左上角起算的整数坐标，取样框不得越界')
   const a = new Float64Array(side * side), filtered = new Float64Array(a.length)
   const center = (side - 1) / 2
+  const counts = spec.textureName ? Array.from({length:3}, () => new Uint32Array(256)) : null
   let mean = 0, dx = 0, dy = 0
   for (let j = 0; j < side; j++) for (let i = 0; i < side; i++) {
     const k = ((y + j) * image.width + x + i) * 4
     if (image.data[k + 3] !== 255) throw Error('请避开透明区')
+    if (counts) for (let c=0;c<3;c++) counts[c][image.data[k+c]]++
     const luma = 0.2126 * image.data[k] + 0.7152 * image.data[k + 1] + 0.0722 * image.data[k + 2]
     a[j * side + i] = luma
     mean += luma
@@ -48,7 +50,19 @@ function sample(image, area, spec, onResidual) {
     grad += ((a[k] - a[k + 1]) ** 2 + (a[k] - a[k + side]) ** 2) / 2
   }
   const normalized = v => round(Math.sqrt(v) * 145 / mean / (side - 2 * radius))
-  return {label, x, y, luma: round(mean), fineContrast: normalized(fine), gradient: normalized(grad)}
+  const patch = {label, x, y, luma: round(mean), fineContrast: normalized(fine), gradient: normalized(grad)}
+  if (counts) {
+    patch.region = area.region
+    patch.rgb = counts.map(channel => {
+      let n = 0, lo = -1
+      for (let v=0; v<256; v++) {
+        n += channel[v]
+        if (lo === -1 && n * 2 >= a.length) lo = v
+        if (n * 2 > a.length) return (lo + v) / 2
+      }
+    })
+  }
+  return patch
 }
 
 function measure(file, areas, spec, onResidual) {

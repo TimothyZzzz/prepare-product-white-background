@@ -2,6 +2,7 @@
 
 // Match the material independently of the furniture model, camera and finish color.
 const path = require('node:path')
+const named = require('./texture-profiles.cjs')
 const spec = require('../references/fabric-density.json')
 const codes = new Set(spec.swatchCodes)
 const normalizedPixels = Math.round(spec.canvasPx * spec.baseScale)
@@ -15,6 +16,7 @@ function isSwatch(value) {
 }
 
 function applies(input) {
+  if (named.applies(input)) return true
   if ([input.materialFamily, input.material, input.fabric, input.swatchCode, input.materialCode,
       input.code, input.swatch].some(isSwatch)) return true
   return Array.isArray(input.details) && input.details.some(d =>
@@ -27,7 +29,7 @@ function reference() {
 
 function instruction(index, hasSwatch) {
   return [
-    'For Fabric_麻布 across models and colors, use a single absolute base weave scale of ' + spec.baseScale +
+    'For this Fabric_麻布 without a named calibration, use a single absolute base weave scale of ' + spec.baseScale +
       '. Normalize the original square swatch to ' + spec.canvasPx + ' px. One swatch spans ' + normalizedPixels +
       ' px on a ' + spec.canvasPx + ' px full view before projection. Apply the scale once.',
     'Use image ' + index + ' only for the spacing of the fine interwoven warp and weft. Keep the current product geometry and camera.',
@@ -40,6 +42,8 @@ function instruction(index, hasSwatch) {
 }
 
 function comparison(input) {
+  const calibrated = named.forInput(input)
+  if (calibrated) return calibrated.comparison(input)
   if (!applies(input)) return input
   const rows = (input.rows ?? []).map(r => {
     const magnification = r.magnification ?? 1
@@ -60,4 +64,8 @@ function comparison(input) {
     note: input.note || '42051375 只用于核对织纹疏密。各色按原色样校色，细节按裁切倍率对照。'}
 }
 
-module.exports = {applies, reference, instruction, comparison, spec, normalizedPixels}
+function forInput(input) {
+  return named.forInput(input) ?? module.exports
+}
+
+module.exports = {applies, forInput, reference, instruction, comparison, spec, normalizedPixels}

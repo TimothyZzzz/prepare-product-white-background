@@ -1,4 +1,4 @@
 interface:
   display_name: "电商产品白底参考图"
-  short_description: "按同类案例匹配机位，用新 SKU 实拍逐视图生成、精修和排版电商白底图"
-  default_prompt: "使用 $prepare-product-white-background 从本款实拍和同类合格案例为各视图编写独立指令，先试做主图并校正机位与透视，再制作其余指定图，按蓝框等比最大化并验收。"
+  short_description: "按 SKU 实拍制作和验收白底图，按纹理名核对面料颜色、明暗、纹理疏密与软包拼缝"
+  default_prompt: "使用 $prepare-product-white-background 按本款实拍和指定色样核对机位、结构、缝线和面料，先试做主图，再制作其余指定白底图并按蓝框验收。"

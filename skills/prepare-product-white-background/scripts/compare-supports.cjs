@@ -10,7 +10,7 @@ const sharp = require(require.resolve('sharp', { paths: [
 ] }))
 
 const {checkStraightEdges} = require('./support-edges.cjs')
-const needsEdges = s => s.checkStraightEdges === true || s.profile === 'square-taper'
+const needsEdges = s => s.checkStraightEdges === true || s.profile === 'square-taper' || s.profile === 'round-taper'
 
 function measure(samples) {
   if (!Array.isArray(samples) || samples.length < 2) throw Error('需要同机位实拍和至少一张待验图')
@@ -82,12 +82,13 @@ function checkVerticalAxis(data, info, s) {
     spreadPx, offsetPx, mountX: cx, sections}
 }
 
-async function compare(samples, base = process.cwd()) {
+async function compare(samples, base = process.cwd(), {alignFloor = false} = {}) {
   const rows = measure(samples)
   const tallest = Math.max(...rows.map(s => s.ratio))
   const common = Math.min(136, 420 / tallest)
-  const gap = 16, pad = 20, header = 60, mount = 92
-  const panel = 280, height = mount + Math.ceil(common * tallest) + 40
+  const gap = 16, pad = 20, header = 60, railY = 92
+  const floorY = railY + Math.ceil(common * tallest)
+  const panel = 280, height = floorY + 40
   const withEdges = samples.some(needsEdges)
   const W = pad * 2 + panel * rows.length + gap * (rows.length - 1), H = header + height + (withEdges ? 102 : 60)
   const layers = []
@@ -98,8 +99,9 @@ async function compare(samples, base = process.cwd()) {
       .flatten({background: 'white'}).toColourspace('srgb').removeAlpha().raw().toBuffer({resolveWithObject: true})
     if (s.right > info.width || s.bottom > info.height) throw Error('取点超出图像范围 ' + row.file)
     // Crop before resizing. A foot near the original edge can have white space
-    // outside that image, without moving the registered attachment point.
-    const x = (s.left + s.right) / 2 - panel / (2 * scale), y = s.top - mount / scale
+    // outside that image. Floor registration is for comparing the same leg across images.
+    const x = (s.left + s.right) / 2 - panel / (2 * scale)
+    const y = alignFloor ? s.bottom - floorY / scale : s.top - railY / scale
     const left = Math.max(0, Math.floor(x)), top = Math.max(0, Math.floor(y))
     const width = Math.min(info.width, Math.ceil(x + panel / scale)) - left
     const h = Math.min(info.height, Math.ceil(y + height / scale)) - top
@@ -107,6 +109,7 @@ async function compare(samples, base = process.cwd()) {
     const tile = await sharp(data, {raw: info}).extract({left, top, width, height: h})
       .resize(sw).png().toBuffer({resolveWithObject: true})
     const zoom = sw / width
+    const mount = alignFloor ? floorY - row.height * zoom : railY
     const dx = Math.round(panel / 2 - ((s.left + s.right) / 2 - left) * zoom)
     const dy = Math.round(mount - (s.top - top) * zoom)
     const crop = {left: Math.max(0, -dx), top: Math.max(0, -dy),
@@ -156,9 +159,9 @@ async function compare(samples, base = process.cwd()) {
       marks += '<text x="'+cx+'" y="'+(H-11)+'" font-size="16" fill="'+ink+'">'+note+'</text>'
     }
     marks += '<text x="' + cx + '" y="' + (H - (withEdges ? 62 : 23)) + '" font-size="19">' + caption + '</text>'
-    const floor = row.axis || row.edges ? row.height * zoom : rows[0].ratio * common
+    const floor = alignFloor || row.axis || row.edges ? row.height * zoom : rows[0].ratio * common
     for (const [offset, color] of [[0, '#356989'], [floor, '#047d68']]) {
-      const py = header + mount + Math.round(offset)
+      const py = header + Math.round(mount + offset)
       marks += '<path d="M' + px + ' ' + py + 'h44 M' + (px+panel-44) + ' ' + py + 'h44" stroke="' + color + '" stroke-width="2"/>'
     }
   }
@@ -171,9 +174,11 @@ async function compare(samples, base = process.cwd()) {
 }
 
 async function run(args) {
-  if (args.length !== 2 || !/\.png$/i.test(args[1])) throw Error('node compare-supports.cjs 取点.json 对照.png')
+  const alignFloor = args[0] === '--align-floor'
+  if (alignFloor) args = args.slice(1)
+  if (args.length !== 2 || !/\.png$/i.test(args[1])) throw Error('node compare-supports.cjs [--align-floor] 取点.json 对照.png')
   const samples = JSON.parse(fs.readFileSync(args[0], 'utf8').replace(/^\uFEFF/, ''))
-  const {rows, png} = await compare(samples, path.dirname(path.resolve(args[0])))
+  const {rows, png} = await compare(samples, path.dirname(path.resolve(args[0])), {alignFloor})
   fs.writeFileSync(args[1], png, {flag: 'wx'})
   console.log(JSON.stringify({samples: rows, preview: path.resolve(args[1])}, null, 2))
 }

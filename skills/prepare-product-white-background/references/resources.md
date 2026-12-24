@@ -26,10 +26,16 @@
 | 案例 | 原始证据 | 校对资料 |
 | --- | --- | --- |
 | [S0281](d013577-s0281.md) | [黑漆木脚直立实拍](../assets/examples/S0281/supports/4594.png)和[侧光实拍](../assets/examples/S0281/supports/4596.png)核对漆面木纹，后斜图另查[扶手与靠背交接实拍](d013577-s0281.md#后斜图的扶手与靠背交接) | [黑色定稿](../assets/examples/S0281/publ/AI-WBG-Angle-Main.png)所在目录含四视图与 Detail，全色系共用 [0.21 皮纹配置](s0281-density.json)，分别使用自己的色样 |
-| [S0287](d013577-s0287.md) | `assets/examples/S0287/source/` 有 8 张按原编号命名的空椅实拍，另有[深灰布样](../assets/examples/S0287/fabric.png) | [黑漆脚主图](../assets/examples/S0287/black-legs/WBG-Angle-Main.png) 所在目录含 4 个视角和 Detail。原拍为浅木脚，黑漆为此版本专属要求 |
+| [S0285](d013577-s0285.md) | [前斜整椅](../assets/examples/S0285/source/1258.jpg)、[后斜整椅](../assets/examples/S0285/source/1250.jpg)和[正后整椅](../assets/examples/S0285/source/1252.jpg)核对遮挡与转角 | [脚部细节](../assets/examples/S0285/supports/4585.png)只核对 P280350891 的漆色、木纹和光泽 |
+| [S0287](d013577-s0287.md) | `assets/examples/S0287/source/` 有 8 张按原编号命名的空椅实拍，另有[深灰布样](../assets/examples/S0287/fabric.png) | [细节实拍 4583](../assets/examples/S0287/supports/4583.png)核对 P280350892 的黑漆和木纹。[黑漆脚主图](../assets/examples/S0287/black-legs/WBG-Angle-Main.png)仅供整组对照 |
 | [42071203](sku-42071203.md) | `assets/examples/42071203/source/` 有 13 张无人物实拍、[纹理图](../assets/examples/42071203/source/aaa.png)和[法线图](../assets/examples/42071203/source/Normal.jpeg) | [主图](../assets/examples/42071203/review/WBG-Angle-Main.png)、[侧图](../assets/examples/42071203/review/WBG-Side.png)、[PVC 试样](../assets/examples/42071203/review/PVC-V3.png)仅供复核。[12 项尺寸记录](42071203-measurements.csv)用于校样，宽深方向和带袋侧展开资料仍待核 |
 
 真人实拍和内部底面照片未随包提供。坐姿与比例必须取自当前任务的授权素材。主图、背图示例和构图检查均不依赖这些照片。
+
+## 材质与接缝
+
+- [麻布 13 色](fabric-density.md)按完整纹理名检索，随包保留对应部位的原尺寸样片。米白保留 42051272 的原有五张图，42051375 的浅灰参考供未登记的麻布使用。只把核准的原色样复制为 WBG-Material。
+- [人工缝线校对](seam-review.md)支持导出的 seam-review/v1 文件，也可直接看图。S0293 随包保留正面浅缝局部，复核裁切时不改变原接缝反差。
 
 ## 运行和验证
 

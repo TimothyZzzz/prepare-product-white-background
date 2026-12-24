@@ -1,0 +1,3190 @@
+{
+  "Fabric_麻布_fabl_Black_黑": {
+    "material": "Fabric_麻布",
+    "referenceSwatch": "fabl",
+    "color": "黑",
+    "colorEnglish": "black",
+    "referenceSet": "fabl_Black_黑",
+    "swatchSha256": "462d7d51f466ab6448e5fdf210afe5e0a833137dc43404bc6d7a050d6739d523",
+    "libraryRgb": [20,20,20],
+    "swatchMedianRgb": [20,20,20],
+    "swatchFile": "fabl_Black_黑_RGB[ 20, 20, 20]_20260629.png",
+    "baseScale": 0.34,
+    "scaleSource": "family-start",
+    "canvasPx": 1600,
+    "referenceSku": null,
+    "referenceSamplePx": 128,
+    "pitchPx": {
+      "axis": "y",
+      "byView": {
+        "WBG-Front": {
+          "seat": 2.575
+        },
+        "WBG-Side": {
+          "side": 2.581
+        }
+      }
+    },
+    "weave": {
+      "WBG-Front": {
+        "seat": {"angleDeg":0.25,"normalPx":2.567,"verticalPx":2.567}
+      },
+      "WBG-Side": {
+        "side": {"angleDeg":-0.76,"normalPx":2.581,"verticalPx":2.581}
+      }
+    },
+    "lighting": {
+      "source": "current-product-photo",
+      "transferShadows": false,
+      "regionRgb": "diagnostic-only"
+    },
+    "views": {
+      "WBG-Angle-Main": {
+        "referenceFile": "assets/examples/Fabric/samples/fabl/WBG-Angle-Main.png",
+        "sourceSha256": "eabb9f8613da35eebfd75672e4b45c0494377535bfcb812d30bc48cced1dd692",
+        "sheetPx": 640,
+        "anchor": "seat",
+        "referenceMedians": {"fineContrast":10.606,"gradient":15.4365},
+        "regions": {
+          "back": {"medianRgb":[28.5,28.5,28.5],"fineContrast":10.8048,"gradient":15.7946},
+          "side": {"medianRgb":[19,19,19],"fineContrast":6.6143,"gradient":9.4813},
+          "seat": {"medianRgb":[29,29,29],"fineContrast":10.533,"gradient":15.5237},
+          "base": {"medianRgb":[27,27,27],"fineContrast":10.8172,"gradient":15.3493},
+          "arm": {"medianRgb":[27,27,27],"fineContrast":10.8653,"gradient":15.9071},
+          "top": {"medianRgb":[33,33,33],"fineContrast":5.317,"gradient":7.6222}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":255,"sourceY":120},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":535,"sourceY":100},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":727,"sourceY":114},
+          {"x":384,"y":0,"region":"back","label":"靠背4","sourceX":299,"sourceY":356},
+          {"x":512,"y":0,"region":"back","label":"靠背5","sourceX":565,"sourceY":343},
+          {"x":0,"y":128,"region":"back","label":"靠背6","sourceX":792,"sourceY":333},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧1","sourceX":269,"sourceY":878},
+          {"x":256,"y":128,"region":"side","label":"扶手外侧2","sourceX":443,"sourceY":893},
+          {"x":384,"y":128,"region":"side","label":"扶手外侧3","sourceX":273,"sourceY":1116},
+          {"x":512,"y":128,"region":"seat","label":"坐垫前立面1","sourceX":798,"sourceY":957},
+          {"x":0,"y":256,"region":"seat","label":"坐垫前立面2","sourceX":990,"sourceY":925},
+          {"x":128,"y":256,"region":"seat","label":"坐垫前立面3","sourceX":1158,"sourceY":899},
+          {"x":256,"y":256,"region":"base","label":"底座1","sourceX":821,"sourceY":1144},
+          {"x":384,"y":256,"region":"base","label":"底座2","sourceX":1008,"sourceY":1133},
+          {"x":512,"y":256,"region":"base","label":"底座3","sourceX":1140,"sourceY":1203},
+          {"x":0,"y":384,"region":"arm","label":"扶手1","sourceX":641,"sourceY":1006},
+          {"x":128,"y":384,"region":"arm","label":"扶手2","sourceX":642,"sourceY":1256},
+          {"x":256,"y":384,"region":"top","label":"坐面1","sourceX":828,"sourceY":810}
+        ]
+      },
+      "WBG-Front": {
+        "referenceFile": "assets/examples/Fabric/samples/fabl/WBG-Front.png",
+        "sourceSha256": "a8b98ca5b038e4a2dbb4204e8c3600dff1f20bfec4eb03a662a17ee01976e818",
+        "sheetPx": 640,
+        "anchor": "seat",
+        "referenceMedians": {"fineContrast":7.8433,"gradient":11.0678},
+        "regions": {
+          "back": {"medianRgb":[27.5,27.5,27.5],"fineContrast":7.9593,"gradient":11.1868},
+          "seat": {"medianRgb":[27,27,27],"fineContrast":7.724,"gradient":10.926},
+          "base": {"medianRgb":[27,27,27],"fineContrast":7.9544,"gradient":11.1113},
+          "arm": {"medianRgb":[27,27,27],"fineContrast":8.4922,"gradient":11.87},
+          "top": {"medianRgb":[26,26,26],"fineContrast":4.4696,"gradient":6.199}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":434,"sourceY":98},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":738,"sourceY":91},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":1035,"sourceY":73},
+          {"x":384,"y":0,"region":"back","label":"靠背4","sourceX":463,"sourceY":326},
+          {"x":512,"y":0,"region":"back","label":"靠背5","sourceX":710,"sourceY":351},
+          {"x":0,"y":128,"region":"back","label":"靠背6","sourceX":1048,"sourceY":321},
+          {"x":128,"y":128,"region":"seat","label":"坐垫前立面1","sourceX":540,"sourceY":990},
+          {"x":256,"y":128,"region":"seat","label":"坐垫前立面2","sourceX":755,"sourceY":990},
+          {"x":384,"y":128,"region":"seat","label":"坐垫前立面3","sourceX":951,"sourceY":990},
+          {"x":512,"y":128,"region":"base","label":"底座1","sourceX":548,"sourceY":1204},
+          {"x":0,"y":256,"region":"base","label":"底座2","sourceX":765,"sourceY":1276},
+          {"x":128,"y":256,"region":"base","label":"底座3","sourceX":955,"sourceY":1218},
+          {"x":256,"y":256,"region":"arm","label":"扶手1","sourceX":340,"sourceY":1022},
+          {"x":384,"y":256,"region":"arm","label":"扶手2","sourceX":1141,"sourceY":1297},
+          {"x":512,"y":256,"region":"top","label":"坐面1","sourceX":552,"sourceY":836},
+          {"x":0,"y":384,"region":"top","label":"坐面2","sourceX":753,"sourceY":829},
+          {"x":128,"y":384,"region":"top","label":"坐面3","sourceX":927,"sourceY":830}
+        ]
+      },
+      "WBG-Side": {
+        "referenceFile": "assets/examples/Fabric/samples/fabl/WBG-Side.png",
+        "sourceSha256": "a9cfae00673b5a0af155d2afd86add5c11807876b6e8a55f3fe57ee404885b31",
+        "sheetPx": 384,
+        "anchor": "side",
+        "referenceMedians": {"fineContrast":9.3845,"gradient":13.1779},
+        "regions": {
+          "side": {"medianRgb":[27,27,27],"fineContrast":9.5362,"gradient":13.3545},
+          "back": {"medianRgb":[29,29,29],"fineContrast":8.8778,"gradient":12.6431}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"side","label":"扶手外侧1","sourceX":475,"sourceY":938},
+          {"x":128,"y":0,"region":"side","label":"扶手外侧2","sourceX":807,"sourceY":920},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧3","sourceX":1198,"sourceY":924},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧4","sourceX":473,"sourceY":1200},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧5","sourceX":1157,"sourceY":1180},
+          {"x":256,"y":128,"region":"side","label":"扶手外侧6","sourceX":1290,"sourceY":1270},
+          {"x":0,"y":256,"region":"back","label":"靠背1","sourceX":240,"sourceY":113},
+          {"x":128,"y":256,"region":"back","label":"靠背2","sourceX":399,"sourceY":370}
+        ]
+      },
+      "WBG-Back": {
+        "referenceFile": "assets/examples/Fabric/samples/fabl/WBG-Back.png",
+        "sourceSha256": "55d8f7026956dc584b67b01977b60e15432db66edd5acba459e13d0fe3538b7b",
+        "sheetPx": 512,
+        "anchor": "base",
+        "referenceMedians": {"fineContrast":10.0935,"gradient":14.3525},
+        "regions": {
+          "back": {"medianRgb":[19,19,19],"fineContrast":8.3091,"gradient":11.8187},
+          "side": {"medianRgb":[18,18,18],"fineContrast":6.7886,"gradient":9.5204},
+          "base": {"medianRgb":[25.5,25.5,25.5],"fineContrast":10.1337,"gradient":14.4095},
+          "upper": {"medianRgb":[26.5,26.5,26.5],"fineContrast":11.2913,"gradient":16.1171},
+          "arm": {"medianRgb":[25,25,25],"fineContrast":10.3559,"gradient":14.3647}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":851,"sourceY":337},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":1130,"sourceY":354},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":805,"sourceY":573},
+          {"x":384,"y":0,"region":"back","label":"靠背4","sourceX":1060,"sourceY":533},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧1","sourceX":125,"sourceY":877},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧2","sourceX":291,"sourceY":937},
+          {"x":256,"y":128,"region":"side","label":"扶手外侧3","sourceX":178,"sourceY":1124},
+          {"x":384,"y":128,"region":"base","label":"底座1","sourceX":726,"sourceY":863},
+          {"x":0,"y":256,"region":"base","label":"底座2","sourceX":1032,"sourceY":869},
+          {"x":128,"y":256,"region":"base","label":"底座3","sourceX":773,"sourceY":1148},
+          {"x":256,"y":256,"region":"base","label":"底座4","sourceX":1063,"sourceY":1182},
+          {"x":384,"y":256,"region":"upper","label":"上沿1","sourceX":825,"sourceY":72},
+          {"x":0,"y":384,"region":"upper","label":"上沿2","sourceX":1108,"sourceY":70},
+          {"x":128,"y":384,"region":"arm","label":"扶手1","sourceX":530,"sourceY":945},
+          {"x":256,"y":384,"region":"arm","label":"扶手2","sourceX":521,"sourceY":1194}
+        ]
+      },
+      "Detail": {
+        "referenceFile": "assets/examples/Fabric/samples/fabl/Detail.png",
+        "sourceSha256": "f55989a824e967d4ce0a4c502e8c352750f2519d811057cd7a57af07b93d5399",
+        "sheetPx": 384,
+        "anchor": "base",
+        "referenceMedians": {"fineContrast":12.8124,"gradient":18.6749},
+        "regions": {
+          "back": {"medianRgb":[24.5,24.5,24.5],"fineContrast":9.8275,"gradient":14.69},
+          "side": {"medianRgb":[25,25,25],"fineContrast":12.227,"gradient":17.8952},
+          "base": {"medianRgb":[26.5,26.5,26.5],"fineContrast":19.1561,"gradient":27.539},
+          "arm": {"medianRgb":[26,26,26],"fineContrast":13.3146,"gradient":19.4241},
+          "armfront": {"medianRgb":[26,26,26],"fineContrast":15.0364,"gradient":22.0733}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":111,"sourceY":220},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":465,"sourceY":298},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧1","sourceX":1005,"sourceY":302},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧2","sourceX":1290,"sourceY":392},
+          {"x":128,"y":128,"region":"base","label":"底座1","sourceX":914,"sourceY":932},
+          {"x":256,"y":128,"region":"base","label":"底座2","sourceX":1118,"sourceY":1239},
+          {"x":0,"y":256,"region":"arm","label":"扶手1","sourceX":1424,"sourceY":910},
+          {"x":128,"y":256,"region":"armfront","label":"扶手前端1","sourceX":603,"sourceY":1246}
+        ]
+      },
+      "WBG-Function (1)": {
+        "referenceFile": "assets/examples/Fabric/samples/fabl/WBG-Function (1).png",
+        "sourceSha256": "9135fd952bee54a6c33dac6655172db0708b7657e1fcc5d5d4b3906f620f64d3",
+        "sheetPx": 384,
+        "anchor": "side",
+        "referenceMedians": {"fineContrast":6.5241,"gradient":8.9976},
+        "regions": {
+          "side": {"medianRgb":[28,28,28],"fineContrast":6.4866,"gradient":8.9552},
+          "pocket": {"medianRgb":[26,26,26],"fineContrast":6.5615,"gradient":9.0399}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"side","label":"扶手外侧1","sourceX":570,"sourceY":861},
+          {"x":128,"y":0,"region":"side","label":"扶手外侧2","sourceX":798,"sourceY":853},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧3","sourceX":1025,"sourceY":858},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧4","sourceX":570,"sourceY":1051},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧5","sourceX":1036,"sourceY":1082},
+          {"x":256,"y":128,"region":"pocket","label":"侧袋1","sourceX":787,"sourceY":1050}
+        ]
+      },
+      "WBG-Function (2)": {
+        "referenceFile": "assets/examples/Fabric/samples/fabl/WBG-Function (2).png",
+        "sourceSha256": "de413f3a9a93ed99941334fad2becfb2733d5eeabe4db22ecc332d0edd8cc119",
+        "sheetPx": 384,
+        "anchor": "seat",
+        "referenceMedians": {"fineContrast":8.1943,"gradient":11.4537},
+        "regions": {
+          "back": {"medianRgb":[29.5,29.5,29.5],"fineContrast":8.4004,"gradient":11.6646},
+          "seat": {"medianRgb":[28,28,28],"fineContrast":8.1945,"gradient":11.4588},
+          "top": {"medianRgb":[33,33,33],"fineContrast":4.3484,"gradient":6.0117}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":75,"sourceY":549},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":228,"sourceY":544},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":120,"sourceY":816},
+          {"x":0,"y":128,"region":"back","label":"靠背4","sourceX":248,"sourceY":807},
+          {"x":128,"y":128,"region":"seat","label":"坐垫前立面1","sourceX":453,"sourceY":1393},
+          {"x":256,"y":128,"region":"seat","label":"坐垫前立面2","sourceX":703,"sourceY":1367},
+          {"x":0,"y":256,"region":"top","label":"坐面1","sourceX":488,"sourceY":1253}
+        ]
+      },
+      "AI场景图用": {
+        "referenceFile": "assets/examples/Fabric/samples/fabl/AI场景图用.png",
+        "sourceSha256": "aa88dca0343569ebd6c1fbdb07b00650e9f4fd24aabe9f59ee31b5da737251af",
+        "sheetPx": 384,
+        "anchor": "side",
+        "referenceMedians": {"fineContrast":5.7831,"gradient":7.9783},
+        "regions": {
+          "side": {"medianRgb":[27,27,27],"fineContrast":5.7605,"gradient":7.961},
+          "pocket": {"medianRgb":[25,25,25],"fineContrast":5.998,"gradient":8.2978}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"side","label":"扶手外侧1","sourceX":579,"sourceY":780},
+          {"x":128,"y":0,"region":"side","label":"扶手外侧2","sourceX":794,"sourceY":770},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧3","sourceX":1025,"sourceY":761},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧4","sourceX":567,"sourceY":955},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧5","sourceX":1015,"sourceY":997},
+          {"x":256,"y":128,"region":"pocket","label":"侧袋1","sourceX":766,"sourceY":947}
+        ]
+      }
+    }
+  },
+  "Fabric_麻布_fabu_blue_蓝": {
+    "material": "Fabric_麻布",
+    "referenceSwatch": "fabu",
+    "color": "蓝",
+    "colorEnglish": "blue",
+    "referenceSet": "fabu_blue_蓝",
+    "swatchSha256": "c26567de3276bc76aa0cab434b709b5dea5b5176ca4da99daa1695fd7fdde029",
+    "libraryRgb": [47,74,98],
+    "swatchMedianRgb": [47,74,97],
+    "swatchFile": "fabu_blue_蓝_[RGB 47-74-98]_20260415.png",
+    "baseScale": 0.34,
+    "scaleSource": "family-start",
+    "canvasPx": 1600,
+    "referenceSku": null,
+    "referenceSamplePx": 128,
+    "pitchPx": {
+      "axis": "y",
+      "byView": {
+        "WBG-Front": {
+          "seat": 2.55
+        },
+        "WBG-Side": {
+          "side": 2.581
+        }
+      }
+    },
+    "weave": {
+      "WBG-Front": {
+        "seat": {"angleDeg":0.36,"normalPx":2.561,"verticalPx":2.561}
+      },
+      "WBG-Side": {
+        "side": {"angleDeg":-0.85,"normalPx":2.58,"verticalPx":2.581}
+      }
+    },
+    "lighting": {
+      "source": "current-product-photo",
+      "transferShadows": false,
+      "regionRgb": "diagnostic-only"
+    },
+    "views": {
+      "WBG-Angle-Main": {
+        "referenceFile": "assets/examples/Fabric/samples/fabu/WBG-Angle-Main.png",
+        "sourceSha256": "66db5c57c95afef67295f93734d0e35bcc11ff25489b174f1404071ce53b4ad5",
+        "sheetPx": 640,
+        "anchor": "seat",
+        "referenceMedians": {"fineContrast":12.1178,"gradient":17.1714},
+        "regions": {
+          "back": {"medianRgb":[49.5,79.5,106.5],"fineContrast":12.2265,"gradient":17.4284},
+          "side": {"medianRgb":[34,53,70],"fineContrast":7.8806,"gradient":11.2965},
+          "seat": {"medianRgb":[48,77,104],"fineContrast":13.5145,"gradient":19.3148},
+          "base": {"medianRgb":[45,72,97],"fineContrast":12.1633,"gradient":16.9902},
+          "arm": {"medianRgb":[42,68.5,92.5],"fineContrast":9.6875,"gradient":13.4396},
+          "top": {"medianRgb":[50,83,112],"fineContrast":6.5718,"gradient":9.25}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":255,"sourceY":120},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":535,"sourceY":100},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":727,"sourceY":114},
+          {"x":384,"y":0,"region":"back","label":"靠背4","sourceX":299,"sourceY":356},
+          {"x":512,"y":0,"region":"back","label":"靠背5","sourceX":565,"sourceY":343},
+          {"x":0,"y":128,"region":"back","label":"靠背6","sourceX":792,"sourceY":333},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧1","sourceX":269,"sourceY":878},
+          {"x":256,"y":128,"region":"side","label":"扶手外侧2","sourceX":443,"sourceY":893},
+          {"x":384,"y":128,"region":"side","label":"扶手外侧3","sourceX":273,"sourceY":1116},
+          {"x":512,"y":128,"region":"seat","label":"坐垫前立面1","sourceX":798,"sourceY":957},
+          {"x":0,"y":256,"region":"seat","label":"坐垫前立面2","sourceX":990,"sourceY":925},
+          {"x":128,"y":256,"region":"seat","label":"坐垫前立面3","sourceX":1158,"sourceY":899},
+          {"x":256,"y":256,"region":"base","label":"底座1","sourceX":821,"sourceY":1144},
+          {"x":384,"y":256,"region":"base","label":"底座2","sourceX":1008,"sourceY":1133},
+          {"x":512,"y":256,"region":"base","label":"底座3","sourceX":1140,"sourceY":1203},
+          {"x":0,"y":384,"region":"arm","label":"扶手1","sourceX":641,"sourceY":1006},
+          {"x":128,"y":384,"region":"arm","label":"扶手2","sourceX":642,"sourceY":1256},
+          {"x":256,"y":384,"region":"top","label":"坐面1","sourceX":828,"sourceY":810}
+        ]
+      },
+      "WBG-Front": {
+        "referenceFile": "assets/examples/Fabric/samples/fabu/WBG-Front.png",
+        "sourceSha256": "275c3c319025e693fae1d906e68ba9d15dc9a96a087479c08e1313fd151ce712",
+        "sheetPx": 640,
+        "anchor": "seat",
+        "referenceMedians": {"fineContrast":10.6891,"gradient":14.7082},
+        "regions": {
+          "back": {"medianRgb":[51,79,104.5],"fineContrast":10.5765,"gradient":14.5641},
+          "seat": {"medianRgb":[48,74,98],"fineContrast":13.6262,"gradient":19.002},
+          "base": {"medianRgb":[45,70,93],"fineContrast":10.9439,"gradient":14.9141},
+          "arm": {"medianRgb":[44,69,92],"fineContrast":9.2078,"gradient":12.5161},
+          "top": {"medianRgb":[51,82,109],"fineContrast":7.2754,"gradient":9.8235}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":434,"sourceY":98},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":738,"sourceY":91},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":1035,"sourceY":73},
+          {"x":384,"y":0,"region":"back","label":"靠背4","sourceX":463,"sourceY":326},
+          {"x":512,"y":0,"region":"back","label":"靠背5","sourceX":710,"sourceY":351},
+          {"x":0,"y":128,"region":"back","label":"靠背6","sourceX":1048,"sourceY":321},
+          {"x":128,"y":128,"region":"seat","label":"坐垫前立面1","sourceX":540,"sourceY":990},
+          {"x":256,"y":128,"region":"seat","label":"坐垫前立面2","sourceX":755,"sourceY":990},
+          {"x":384,"y":128,"region":"seat","label":"坐垫前立面3","sourceX":951,"sourceY":990},
+          {"x":512,"y":128,"region":"base","label":"底座1","sourceX":548,"sourceY":1204},
+          {"x":0,"y":256,"region":"base","label":"底座2","sourceX":765,"sourceY":1276},
+          {"x":128,"y":256,"region":"base","label":"底座3","sourceX":955,"sourceY":1218},
+          {"x":256,"y":256,"region":"arm","label":"扶手1","sourceX":340,"sourceY":1022},
+          {"x":384,"y":256,"region":"arm","label":"扶手2","sourceX":1141,"sourceY":1297},
+          {"x":512,"y":256,"region":"top","label":"坐面1","sourceX":552,"sourceY":836},
+          {"x":0,"y":384,"region":"top","label":"坐面2","sourceX":753,"sourceY":829},
+          {"x":128,"y":384,"region":"top","label":"坐面3","sourceX":927,"sourceY":830}
+        ]
+      },
+      "WBG-Side": {
+        "referenceFile": "assets/examples/Fabric/samples/fabu/WBG-Side.png",
+        "sourceSha256": "34e23e62b76ad748f70b4d6ff605c483ea0ad0fd841bab84f550b309dff2b077",
+        "sheetPx": 384,
+        "anchor": "side",
+        "referenceMedians": {"fineContrast":13.4523,"gradient":18.5501},
+        "regions": {
+          "side": {"medianRgb":[46.5,73.5,98],"fineContrast":13.5996,"gradient":18.7987},
+          "back": {"medianRgb":[53.5,85.5,114],"fineContrast":11.2403,"gradient":15.9441}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"side","label":"扶手外侧1","sourceX":475,"sourceY":938},
+          {"x":128,"y":0,"region":"side","label":"扶手外侧2","sourceX":807,"sourceY":920},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧3","sourceX":1198,"sourceY":924},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧4","sourceX":473,"sourceY":1200},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧5","sourceX":1157,"sourceY":1180},
+          {"x":256,"y":128,"region":"side","label":"扶手外侧6","sourceX":1290,"sourceY":1270},
+          {"x":0,"y":256,"region":"back","label":"靠背1","sourceX":240,"sourceY":113},
+          {"x":128,"y":256,"region":"back","label":"靠背2","sourceX":399,"sourceY":370}
+        ]
+      },
+      "WBG-Back": {
+        "referenceFile": "assets/examples/Fabric/samples/fabu/WBG-Back.png",
+        "sourceSha256": "5458158a570051802cbd3b50d26758a28244aab62ef1627dc81c76b339148d67",
+        "sheetPx": 512,
+        "anchor": "base",
+        "referenceMedians": {"fineContrast":12.355,"gradient":17.2262},
+        "regions": {
+          "back": {"medianRgb":[34,54,72.5],"fineContrast":11.9364,"gradient":16.5708},
+          "side": {"medianRgb":[34,53,70],"fineContrast":8.7521,"gradient":12.1778},
+          "base": {"medianRgb":[44,70.5,94.5],"fineContrast":14.1113,"gradient":19.5459},
+          "upper": {"medianRgb":[44.5,71.5,96.5],"fineContrast":13.7488,"gradient":19.1181},
+          "arm": {"medianRgb":[42.5,68.5,92.5],"fineContrast":12.3489,"gradient":17.0416}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":851,"sourceY":337},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":1130,"sourceY":354},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":805,"sourceY":573},
+          {"x":384,"y":0,"region":"back","label":"靠背4","sourceX":1060,"sourceY":533},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧1","sourceX":125,"sourceY":877},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧2","sourceX":291,"sourceY":937},
+          {"x":256,"y":128,"region":"side","label":"扶手外侧3","sourceX":178,"sourceY":1124},
+          {"x":384,"y":128,"region":"base","label":"底座1","sourceX":726,"sourceY":863},
+          {"x":0,"y":256,"region":"base","label":"底座2","sourceX":1032,"sourceY":869},
+          {"x":128,"y":256,"region":"base","label":"底座3","sourceX":773,"sourceY":1148},
+          {"x":256,"y":256,"region":"base","label":"底座4","sourceX":1063,"sourceY":1182},
+          {"x":384,"y":256,"region":"upper","label":"上沿1","sourceX":825,"sourceY":72},
+          {"x":0,"y":384,"region":"upper","label":"上沿2","sourceX":1108,"sourceY":70},
+          {"x":128,"y":384,"region":"arm","label":"扶手1","sourceX":530,"sourceY":945},
+          {"x":256,"y":384,"region":"arm","label":"扶手2","sourceX":521,"sourceY":1194}
+        ]
+      },
+      "Detail": {
+        "referenceFile": "assets/examples/Fabric/samples/fabu/Detail.png",
+        "sourceSha256": "9e70f39f56ee5e97281c966dd0ba6a1f347e3f9b3f343213cf210e3b84da566b",
+        "sheetPx": 384,
+        "anchor": "base",
+        "referenceMedians": {"fineContrast":19.9241,"gradient":29.1701},
+        "regions": {
+          "back": {"medianRgb":[49,76.5,101],"fineContrast":19.2595,"gradient":28.5775},
+          "side": {"medianRgb":[44,68.75,92],"fineContrast":23.969,"gradient":34.9116},
+          "base": {"medianRgb":[44,70,93.5],"fineContrast":20.1091,"gradient":28.6936},
+          "arm": {"medianRgb":[44,69,93],"fineContrast":14.8074,"gradient":21.5104},
+          "armfront": {"medianRgb":[42,66,89],"fineContrast":20.4999,"gradient":29.6707}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":111,"sourceY":220},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":465,"sourceY":298},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧1","sourceX":1005,"sourceY":302},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧2","sourceX":1290,"sourceY":392},
+          {"x":128,"y":128,"region":"base","label":"底座1","sourceX":914,"sourceY":932},
+          {"x":256,"y":128,"region":"base","label":"底座2","sourceX":1118,"sourceY":1239},
+          {"x":0,"y":256,"region":"arm","label":"扶手1","sourceX":1424,"sourceY":910},
+          {"x":128,"y":256,"region":"armfront","label":"扶手前端1","sourceX":603,"sourceY":1246}
+        ]
+      },
+      "WBG-Function (1)": {
+        "referenceFile": "assets/examples/Fabric/samples/fabu/WBG-Function (1).png",
+        "sourceSha256": "bdd87c4d75b46d5d708118f1fb24db88e913a7cc25c0de17d53321252494abe3",
+        "sheetPx": 384,
+        "anchor": "side",
+        "referenceMedians": {"fineContrast":8.4218,"gradient":11.3047},
+        "regions": {
+          "side": {"medianRgb":[48,75,100],"fineContrast":8.4155,"gradient":11.2946},
+          "pocket": {"medianRgb":[45,71,94],"fineContrast":8.941,"gradient":12.0313}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"side","label":"扶手外侧1","sourceX":570,"sourceY":861},
+          {"x":128,"y":0,"region":"side","label":"扶手外侧2","sourceX":798,"sourceY":853},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧3","sourceX":1025,"sourceY":858},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧4","sourceX":570,"sourceY":1051},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧5","sourceX":1036,"sourceY":1082},
+          {"x":256,"y":128,"region":"pocket","label":"侧袋1","sourceX":787,"sourceY":1050}
+        ]
+      },
+      "WBG-Function (2)": {
+        "referenceFile": "assets/examples/Fabric/samples/fabu/WBG-Function (2).png",
+        "sourceSha256": "45b859673b5d197b4b6a9ff36ef8d31baba7f0b9ada3fd8070a74ed28db2ce40",
+        "sheetPx": 384,
+        "anchor": "seat",
+        "referenceMedians": {"fineContrast":10.8616,"gradient":14.7176},
+        "regions": {
+          "back": {"medianRgb":[49.5,79.5,106.5],"fineContrast":10.3082,"gradient":13.9674},
+          "seat": {"medianRgb":[48,77,103],"fineContrast":10.8729,"gradient":14.8627},
+          "top": {"medianRgb":[50,82,112],"fineContrast":5.4433,"gradient":7.3619}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":75,"sourceY":549},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":228,"sourceY":544},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":120,"sourceY":816},
+          {"x":0,"y":128,"region":"back","label":"靠背4","sourceX":248,"sourceY":807},
+          {"x":128,"y":128,"region":"seat","label":"坐垫前立面1","sourceX":453,"sourceY":1393},
+          {"x":256,"y":128,"region":"seat","label":"坐垫前立面2","sourceX":703,"sourceY":1367},
+          {"x":0,"y":256,"region":"top","label":"坐面1","sourceX":488,"sourceY":1253}
+        ]
+      },
+      "AI场景图用": {
+        "referenceFile": "assets/examples/Fabric/samples/fabu/AI场景图用.png",
+        "sourceSha256": "4b78bc7db3b1b6a2768f134d43a8d01b62df48d7421a214e9de6b91a5d73ccc4",
+        "sheetPx": 384,
+        "anchor": "side",
+        "referenceMedians": {"fineContrast":7.9301,"gradient":10.6511},
+        "regions": {
+          "side": {"medianRgb":[46,73,98],"fineContrast":7.9123,"gradient":10.6504},
+          "pocket": {"medianRgb":[45,71,94],"fineContrast":8.2351,"gradient":11.0733}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"side","label":"扶手外侧1","sourceX":579,"sourceY":780},
+          {"x":128,"y":0,"region":"side","label":"扶手外侧2","sourceX":794,"sourceY":770},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧3","sourceX":1025,"sourceY":761},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧4","sourceX":567,"sourceY":955},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧5","sourceX":1015,"sourceY":997},
+          {"x":256,"y":128,"region":"pocket","label":"侧袋1","sourceX":766,"sourceY":947}
+        ]
+      }
+    }
+  },
+  "Fabric_麻布_facr_cream_米白": {
+    "material": "Fabric_麻布",
+    "referenceSwatch": "facr",
+    "color": "米白",
+    "colorEnglish": "cream",
+    "referenceSet": "facr_cream_米白",
+    "swatchSha256": "0dd7dc38ed097c5cc4a48b0a42a91baa19853802ecaaee5213ba078a5e43b09c",
+    "libraryRgb": [218,204,178],
+    "swatchMedianRgb": [218,205,180],
+    "swatchFile": "facr_cream_米白_[RGB 218-204-178]_20260415.png",
+    "baseScale": 0.33,
+    "scaleSource": "calibrated",
+    "canvasPx": 1600,
+    "referenceSku": "42051272",
+    "referenceSamplePx": 128,
+    "pitchPx": {
+      "axis": "y",
+      "swatch": 7.853,
+      "byView": {
+        "WBG-Front": {
+          "seat": 2.535,
+          "back": 2.639
+        },
+        "WBG-Side": {
+          "side": 2.575
+        }
+      }
+    },
+    "weave": {
+      "WBG-Front": {
+        "seat": {"angleDeg":0.29,"normalPx":2.565,"verticalPx":2.565}
+      },
+      "WBG-Side": {
+        "side": {"angleDeg":-0.91,"normalPx":2.578,"verticalPx":2.579}
+      }
+    },
+    "lighting": {
+      "source": "current-product-photo",
+      "transferShadows": false,
+      "regionRgb": "diagnostic-only"
+    },
+    "views": {
+      "WBG-Angle-Main": {
+        "referenceFile": "assets/examples/Fabric/42051272/WBG-Angle-Main.png",
+        "sourceSha256": "524601a9165b1554d06e93c897846cca3b9a48b794f7cc13fef46756afb5e489",
+        "anchor": "seat",
+        "referenceMedians": {"fineContrast":2.8248,"gradient":4.0257},
+        "regions": {
+          "back": {"medianRgb":[225,213.5,190.5],"fineContrast":2.4962,"gradient":3.553},
+          "side": {"medianRgb":[185,168,140],"fineContrast":2.8167,"gradient":4.0478},
+          "seat": {"medianRgb":[221,209,186],"fineContrast":2.8822,"gradient":4.1118},
+          "base": {"medianRgb":[217,205,181],"fineContrast":3.2928,"gradient":4.708},
+          "arm": {"medianRgb":[215,202,177],"fineContrast":3.1888,"gradient":4.5185},
+          "top": {"medianRgb":[229,218,196],"fineContrast":1.0839,"gradient":1.5329}
+        },
+        "samples": [
+          {"x":255,"y":120,"region":"back","label":"靠背1"},
+          {"x":535,"y":100,"region":"back","label":"靠背2"},
+          {"x":727,"y":114,"region":"back","label":"靠背3"},
+          {"x":299,"y":356,"region":"back","label":"靠背4"},
+          {"x":565,"y":343,"region":"back","label":"靠背5"},
+          {"x":792,"y":333,"region":"back","label":"靠背6"},
+          {"x":269,"y":878,"region":"side","label":"扶手外侧1"},
+          {"x":443,"y":893,"region":"side","label":"扶手外侧2"},
+          {"x":273,"y":1116,"region":"side","label":"扶手外侧3"},
+          {"x":798,"y":957,"region":"seat","label":"坐垫前立面1"},
+          {"x":990,"y":925,"region":"seat","label":"坐垫前立面2"},
+          {"x":1158,"y":899,"region":"seat","label":"坐垫前立面3"},
+          {"x":821,"y":1144,"region":"base","label":"底座1"},
+          {"x":1008,"y":1133,"region":"base","label":"底座2"},
+          {"x":1140,"y":1203,"region":"base","label":"底座3"},
+          {"x":641,"y":1006,"region":"arm","label":"扶手1"},
+          {"x":642,"y":1256,"region":"arm","label":"扶手2"},
+          {"x":828,"y":810,"region":"top","label":"坐面1"}
+        ]
+      },
+      "WBG-Front": {
+        "referenceFile": "assets/examples/Fabric/42051272/WBG-Front.png",
+        "sourceSha256": "570526c8a66ba0a78327f9e76143cdb5252303c81161f31490ace13a7a83d32c",
+        "anchor": "seat",
+        "referenceMedians": {"fineContrast":2.3502,"gradient":3.2171},
+        "regions": {
+          "back": {"medianRgb":[223.5,212.5,189.5],"fineContrast":1.9193,"gradient":2.6444},
+          "seat": {"medianRgb":[218,206,182],"fineContrast":2.8213,"gradient":3.9284},
+          "base": {"medianRgb":[215,203,179],"fineContrast":3.0731,"gradient":4.2851},
+          "arm": {"medianRgb":[215.5,202,177.5],"fineContrast":2.6462,"gradient":3.6486},
+          "top": {"medianRgb":[229,219,196],"fineContrast":1.1008,"gradient":1.4826}
+        },
+        "samples": [
+          {"x":434,"y":98,"region":"back","label":"靠背1"},
+          {"x":738,"y":91,"region":"back","label":"靠背2"},
+          {"x":1035,"y":73,"region":"back","label":"靠背3"},
+          {"x":463,"y":326,"region":"back","label":"靠背4"},
+          {"x":710,"y":351,"region":"back","label":"靠背5"},
+          {"x":1048,"y":321,"region":"back","label":"靠背6"},
+          {"x":540,"y":990,"region":"seat","label":"坐垫前立面1"},
+          {"x":755,"y":990,"region":"seat","label":"坐垫前立面2"},
+          {"x":951,"y":990,"region":"seat","label":"坐垫前立面3"},
+          {"x":548,"y":1204,"region":"base","label":"底座1"},
+          {"x":765,"y":1276,"region":"base","label":"底座2"},
+          {"x":955,"y":1218,"region":"base","label":"底座3"},
+          {"x":340,"y":1022,"region":"arm","label":"扶手1"},
+          {"x":1141,"y":1297,"region":"arm","label":"扶手2"},
+          {"x":552,"y":836,"region":"top","label":"坐面1"},
+          {"x":753,"y":829,"region":"top","label":"坐面2"},
+          {"x":927,"y":830,"region":"top","label":"坐面3"}
+        ]
+      },
+      "WBG-Side": {
+        "referenceFile": "assets/examples/Fabric/42051272/WBG-Side.png",
+        "sourceSha256": "1232327cf7e57311f54d1aea118d49ef72882973a80a1f4efbb46ff7cfd0c751",
+        "anchor": "side",
+        "referenceMedians": {"fineContrast":3.1382,"gradient":4.3011},
+        "regions": {
+          "side": {"medianRgb":[215,202,177.5],"fineContrast":3.1925,"gradient":4.3822},
+          "back": {"medianRgb":[226.5,216.5,194.5],"fineContrast":2.0676,"gradient":2.9602}
+        },
+        "samples": [
+          {"x":475,"y":938,"region":"side","label":"扶手外侧1"},
+          {"x":807,"y":920,"region":"side","label":"扶手外侧2"},
+          {"x":1198,"y":924,"region":"side","label":"扶手外侧3"},
+          {"x":473,"y":1200,"region":"side","label":"扶手外侧4"},
+          {"x":1157,"y":1180,"region":"side","label":"扶手外侧5"},
+          {"x":1290,"y":1270,"region":"side","label":"扶手外侧6"},
+          {"x":240,"y":113,"region":"back","label":"靠背1"},
+          {"x":399,"y":370,"region":"back","label":"靠背2"}
+        ]
+      },
+      "WBG-Back": {
+        "referenceFile": "assets/examples/Fabric/42051272/WBG-Back.png",
+        "sourceSha256": "51f5fa60107205dfbadf201ba00f209082685549f14fc3ed2b870f0f89c2ac8b",
+        "anchor": "base",
+        "referenceMedians": {"fineContrast":3.1573,"gradient":4.3528},
+        "regions": {
+          "back": {"medianRgb":[189.5,173,146],"fineContrast":3.7344,"gradient":5.1473},
+          "side": {"medianRgb":[186,170,143],"fineContrast":2.7985,"gradient":3.8871},
+          "base": {"medianRgb":[213.5,200.5,175.5],"fineContrast":3.2823,"gradient":4.5379},
+          "upper": {"medianRgb":[215.5,202.5,178],"fineContrast":3.13,"gradient":4.355},
+          "arm": {"medianRgb":[215,201.5,176],"fineContrast":2.7726,"gradient":3.8331}
+        },
+        "samples": [
+          {"x":851,"y":337,"region":"back","label":"靠背1"},
+          {"x":1130,"y":354,"region":"back","label":"靠背2"},
+          {"x":805,"y":573,"region":"back","label":"靠背3"},
+          {"x":1060,"y":533,"region":"back","label":"靠背4"},
+          {"x":125,"y":877,"region":"side","label":"扶手外侧1"},
+          {"x":291,"y":937,"region":"side","label":"扶手外侧2"},
+          {"x":178,"y":1124,"region":"side","label":"扶手外侧3"},
+          {"x":726,"y":863,"region":"base","label":"底座1"},
+          {"x":1032,"y":869,"region":"base","label":"底座2"},
+          {"x":773,"y":1148,"region":"base","label":"底座3"},
+          {"x":1063,"y":1182,"region":"base","label":"底座4"},
+          {"x":825,"y":72,"region":"upper","label":"上沿1"},
+          {"x":1108,"y":70,"region":"upper","label":"上沿2"},
+          {"x":530,"y":945,"region":"arm","label":"扶手1"},
+          {"x":521,"y":1194,"region":"arm","label":"扶手2"}
+        ]
+      },
+      "Detail": {
+        "referenceFile": "assets/examples/Fabric/42051272/Detail.png",
+        "sourceSha256": "c7c0f31f3f61184ce5f2443dfb990445f87829014679a5283a6ffc64e4fb1739",
+        "anchor": "base",
+        "referenceMedians": {"fineContrast":5.9231,"gradient":8.6913},
+        "regions": {
+          "back": {"medianRgb":[219.5,207,182.5],"fineContrast":3.8705,"gradient":5.7491},
+          "side": {"medianRgb":[213.5,199.5,174.5],"fineContrast":6.448,"gradient":9.3601},
+          "base": {"medianRgb":[216,203,177.5],"fineContrast":9.04,"gradient":12.9898},
+          "arm": {"medianRgb":[218,205,181],"fineContrast":4.5661,"gradient":6.7878},
+          "armfront": {"medianRgb":[215,202,176],"fineContrast":5.504,"gradient":8.1532}
+        },
+        "samples": [
+          {"x":111,"y":220,"region":"back","label":"靠背1"},
+          {"x":465,"y":298,"region":"back","label":"靠背2"},
+          {"x":1005,"y":302,"region":"side","label":"扶手外侧1"},
+          {"x":1290,"y":392,"region":"side","label":"扶手外侧2"},
+          {"x":914,"y":932,"region":"base","label":"底座1"},
+          {"x":1118,"y":1239,"region":"base","label":"底座2"},
+          {"x":1424,"y":910,"region":"arm","label":"扶手1"},
+          {"x":603,"y":1246,"region":"armfront","label":"扶手前端1"}
+        ]
+      },
+      "WBG-Function (1)": {
+        "referenceFile": "assets/examples/Fabric/samples/facr/WBG-Function (1).png",
+        "sourceSha256": "146a1776a1da8d0e373937b17960fdaae3f2ed8d734fbf842968f59321ae3d6e",
+        "sheetPx": 384,
+        "anchor": "side",
+        "referenceMedians": {"fineContrast":1.8258,"gradient":2.4539},
+        "regions": {
+          "side": {"medianRgb":[216,203,179],"fineContrast":1.8079,"gradient":2.4272},
+          "pocket": {"medianRgb":[211,197,172],"fineContrast":2.1875,"gradient":2.9595}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"side","label":"扶手外侧1","sourceX":570,"sourceY":861},
+          {"x":128,"y":0,"region":"side","label":"扶手外侧2","sourceX":798,"sourceY":853},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧3","sourceX":1025,"sourceY":858},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧4","sourceX":570,"sourceY":1051},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧5","sourceX":1036,"sourceY":1082},
+          {"x":256,"y":128,"region":"pocket","label":"侧袋1","sourceX":787,"sourceY":1050}
+        ]
+      },
+      "WBG-Function (2)": {
+        "referenceFile": "assets/examples/Fabric/samples/facr/WBG-Function (2).png",
+        "sourceSha256": "2d0973589bbd19244b598ec67238c123b5224181f925c108be62b1cdb9e43027",
+        "sheetPx": 384,
+        "anchor": "seat",
+        "referenceMedians": {"fineContrast":2.1587,"gradient":2.9081},
+        "regions": {
+          "back": {"medianRgb":[224,212.5,189.5],"fineContrast":2.0139,"gradient":2.7239},
+          "seat": {"medianRgb":[220.5,208.5,185.5],"fineContrast":2.3281,"gradient":3.1726},
+          "top": {"medianRgb":[229,218,196],"fineContrast":0.9109,"gradient":1.2397}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":75,"sourceY":549},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":228,"sourceY":544},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":120,"sourceY":816},
+          {"x":0,"y":128,"region":"back","label":"靠背4","sourceX":248,"sourceY":807},
+          {"x":128,"y":128,"region":"seat","label":"坐垫前立面1","sourceX":453,"sourceY":1393},
+          {"x":256,"y":128,"region":"seat","label":"坐垫前立面2","sourceX":703,"sourceY":1367},
+          {"x":0,"y":256,"region":"top","label":"坐面1","sourceX":488,"sourceY":1253}
+        ]
+      },
+      "AI场景图用": {
+        "referenceFile": "assets/examples/Fabric/samples/facr/AI场景图用.png",
+        "sourceSha256": "2f5c9785f3895f351697c0b58f9c310e1adfb1a8cce40c54a08cb6a6be44bf5d",
+        "sheetPx": 384,
+        "anchor": "side",
+        "referenceMedians": {"fineContrast":1.7483,"gradient":2.3521},
+        "regions": {
+          "side": {"medianRgb":[215,202,177],"fineContrast":1.7095,"gradient":2.303},
+          "pocket": {"medianRgb":[211,197,172],"fineContrast":1.9972,"gradient":2.7011}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"side","label":"扶手外侧1","sourceX":579,"sourceY":780},
+          {"x":128,"y":0,"region":"side","label":"扶手外侧2","sourceX":794,"sourceY":770},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧3","sourceX":1025,"sourceY":761},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧4","sourceX":567,"sourceY":955},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧5","sourceX":1015,"sourceY":997},
+          {"x":256,"y":128,"region":"pocket","label":"侧袋1","sourceX":766,"sourceY":947}
+        ]
+      }
+    }
+  },
+  "Fabric_麻布_fadb_dark_brown_深棕": {
+    "material": "Fabric_麻布",
+    "referenceSwatch": "fadb",
+    "color": "深棕",
+    "colorEnglish": "dark brown",
+    "referenceSet": "fadb_dark_brown_深棕",
+    "swatchSha256": "ae997ececf1dafbd36081b04c3bedced0804965de55d04a0f4ea09c7d77f3cb5",
+    "libraryRgb": [75,63,64],
+    "swatchMedianRgb": [74,62,63],
+    "swatchFile": "fadb_dark_brown_深棕_[RGB 75-63-64]_20260415.png",
+    "baseScale": 0.34,
+    "scaleSource": "family-start",
+    "canvasPx": 1600,
+    "referenceSku": null,
+    "referenceSamplePx": 128,
+    "pitchPx": {
+      "axis": "y",
+      "byView": {
+        "WBG-Front": {
+          "seat": 2.55
+        },
+        "WBG-Side": {
+          "side": 2.581
+        }
+      }
+    },
+    "weave": {
+      "WBG-Front": {
+        "seat": {"angleDeg":0.4,"normalPx":2.561,"verticalPx":2.561}
+      },
+      "WBG-Side": {
+        "side": {"angleDeg":-0.86,"normalPx":2.58,"verticalPx":2.58}
+      }
+    },
+    "lighting": {
+      "source": "current-product-photo",
+      "transferShadows": false,
+      "regionRgb": "diagnostic-only"
+    },
+    "views": {
+      "WBG-Angle-Main": {
+        "referenceFile": "assets/examples/Fabric/samples/fadb/WBG-Angle-Main.png",
+        "sourceSha256": "532d8f214e8a531dda0d87ec71b08913983a4d8bdb7cdc217f649239b1a912c4",
+        "sheetPx": 640,
+        "anchor": "seat",
+        "referenceMedians": {"fineContrast":13.0157,"gradient":18.407},
+        "regions": {
+          "back": {"medianRgb":[78,65.5,66.5],"fineContrast":13.1192,"gradient":18.6936},
+          "side": {"medianRgb":[52,44,44],"fineContrast":8.5595,"gradient":12.2598},
+          "seat": {"medianRgb":[76,64,65],"fineContrast":14.5274,"gradient":20.7565},
+          "base": {"medianRgb":[71,59,60],"fineContrast":13.1193,"gradient":18.323},
+          "arm": {"medianRgb":[67,56.5,57],"fineContrast":10.5267,"gradient":14.5884},
+          "top": {"medianRgb":[81,68,69],"fineContrast":7.1853,"gradient":10.0909}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":255,"sourceY":120},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":535,"sourceY":100},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":727,"sourceY":114},
+          {"x":384,"y":0,"region":"back","label":"靠背4","sourceX":299,"sourceY":356},
+          {"x":512,"y":0,"region":"back","label":"靠背5","sourceX":565,"sourceY":343},
+          {"x":0,"y":128,"region":"back","label":"靠背6","sourceX":792,"sourceY":333},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧1","sourceX":269,"sourceY":878},
+          {"x":256,"y":128,"region":"side","label":"扶手外侧2","sourceX":443,"sourceY":893},
+          {"x":384,"y":128,"region":"side","label":"扶手外侧3","sourceX":273,"sourceY":1116},
+          {"x":512,"y":128,"region":"seat","label":"坐垫前立面1","sourceX":798,"sourceY":957},
+          {"x":0,"y":256,"region":"seat","label":"坐垫前立面2","sourceX":990,"sourceY":925},
+          {"x":128,"y":256,"region":"seat","label":"坐垫前立面3","sourceX":1158,"sourceY":899},
+          {"x":256,"y":256,"region":"base","label":"底座1","sourceX":821,"sourceY":1144},
+          {"x":384,"y":256,"region":"base","label":"底座2","sourceX":1008,"sourceY":1133},
+          {"x":512,"y":256,"region":"base","label":"底座3","sourceX":1140,"sourceY":1203},
+          {"x":0,"y":384,"region":"arm","label":"扶手1","sourceX":641,"sourceY":1006},
+          {"x":128,"y":384,"region":"arm","label":"扶手2","sourceX":642,"sourceY":1256},
+          {"x":256,"y":384,"region":"top","label":"坐面1","sourceX":828,"sourceY":810}
+        ]
+      },
+      "WBG-Front": {
+        "referenceFile": "assets/examples/Fabric/samples/fadb/WBG-Front.png",
+        "sourceSha256": "92ce7049eadefdef30a0c20d1079b4a03e89c0bcc72c58ccb78503f2f908bca6",
+        "sheetPx": 640,
+        "anchor": "seat",
+        "referenceMedians": {"fineContrast":11.6052,"gradient":15.9578},
+        "regions": {
+          "back": {"medianRgb":[82,68,69],"fineContrast":11.4816,"gradient":15.8154},
+          "seat": {"medianRgb":[77,64,65],"fineContrast":14.8255,"gradient":20.6241},
+          "base": {"medianRgb":[72,60,61],"fineContrast":12.0549,"gradient":16.4146},
+          "arm": {"medianRgb":[71,59,60],"fineContrast":10.0737,"gradient":13.7142},
+          "top": {"medianRgb":[84,70,71],"fineContrast":7.9992,"gradient":10.8014}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":434,"sourceY":98},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":738,"sourceY":91},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":1035,"sourceY":73},
+          {"x":384,"y":0,"region":"back","label":"靠背4","sourceX":463,"sourceY":326},
+          {"x":512,"y":0,"region":"back","label":"靠背5","sourceX":710,"sourceY":351},
+          {"x":0,"y":128,"region":"back","label":"靠背6","sourceX":1048,"sourceY":321},
+          {"x":128,"y":128,"region":"seat","label":"坐垫前立面1","sourceX":540,"sourceY":990},
+          {"x":256,"y":128,"region":"seat","label":"坐垫前立面2","sourceX":755,"sourceY":990},
+          {"x":384,"y":128,"region":"seat","label":"坐垫前立面3","sourceX":951,"sourceY":990},
+          {"x":512,"y":128,"region":"base","label":"底座1","sourceX":548,"sourceY":1204},
+          {"x":0,"y":256,"region":"base","label":"底座2","sourceX":765,"sourceY":1276},
+          {"x":128,"y":256,"region":"base","label":"底座3","sourceX":955,"sourceY":1218},
+          {"x":256,"y":256,"region":"arm","label":"扶手1","sourceX":340,"sourceY":1022},
+          {"x":384,"y":256,"region":"arm","label":"扶手2","sourceX":1141,"sourceY":1297},
+          {"x":512,"y":256,"region":"top","label":"坐面1","sourceX":552,"sourceY":836},
+          {"x":0,"y":384,"region":"top","label":"坐面2","sourceX":753,"sourceY":829},
+          {"x":128,"y":384,"region":"top","label":"坐面3","sourceX":927,"sourceY":830}
+        ]
+      },
+      "WBG-Side": {
+        "referenceFile": "assets/examples/Fabric/samples/fadb/WBG-Side.png",
+        "sourceSha256": "4a71e67bb25ae0c1ae147dc417a074beddbd3d4c3adbb5c3c64e83179c9aedee",
+        "sheetPx": 384,
+        "anchor": "side",
+        "referenceMedians": {"fineContrast":14.9572,"gradient":20.6152},
+        "regions": {
+          "side": {"medianRgb":[73.5,61,61.5],"fineContrast":15.1373,"gradient":20.9019},
+          "back": {"medianRgb":[85.5,70.5,71.5],"fineContrast":12.5067,"gradient":17.7182}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"side","label":"扶手外侧1","sourceX":475,"sourceY":938},
+          {"x":128,"y":0,"region":"side","label":"扶手外侧2","sourceX":807,"sourceY":920},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧3","sourceX":1198,"sourceY":924},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧4","sourceX":473,"sourceY":1200},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧5","sourceX":1157,"sourceY":1180},
+          {"x":256,"y":128,"region":"side","label":"扶手外侧6","sourceX":1290,"sourceY":1270},
+          {"x":0,"y":256,"region":"back","label":"靠背1","sourceX":240,"sourceY":113},
+          {"x":128,"y":256,"region":"back","label":"靠背2","sourceX":399,"sourceY":370}
+        ]
+      },
+      "WBG-Back": {
+        "referenceFile": "assets/examples/Fabric/samples/fadb/WBG-Back.png",
+        "sourceSha256": "d2966c659690ccb30ff623dcac6b7a733e414e2cd0ef406fac9e9272eb954388",
+        "sheetPx": 512,
+        "anchor": "base",
+        "referenceMedians": {"fineContrast":13.5671,"gradient":18.7555},
+        "regions": {
+          "back": {"medianRgb":[56,47,47],"fineContrast":13.0391,"gradient":18.0934},
+          "side": {"medianRgb":[55,46,46],"fineContrast":9.5889,"gradient":13.3348},
+          "base": {"medianRgb":[72.5,60.5,61],"fineContrast":15.186,"gradient":21.0223},
+          "upper": {"medianRgb":[74.5,61.5,62.5],"fineContrast":14.8202,"gradient":20.592},
+          "arm": {"medianRgb":[71,58.5,59.5],"fineContrast":13.4057,"gradient":18.4959}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":851,"sourceY":337},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":1130,"sourceY":354},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":805,"sourceY":573},
+          {"x":384,"y":0,"region":"back","label":"靠背4","sourceX":1060,"sourceY":533},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧1","sourceX":125,"sourceY":877},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧2","sourceX":291,"sourceY":937},
+          {"x":256,"y":128,"region":"side","label":"扶手外侧3","sourceX":178,"sourceY":1124},
+          {"x":384,"y":128,"region":"base","label":"底座1","sourceX":726,"sourceY":863},
+          {"x":0,"y":256,"region":"base","label":"底座2","sourceX":1032,"sourceY":869},
+          {"x":128,"y":256,"region":"base","label":"底座3","sourceX":773,"sourceY":1148},
+          {"x":256,"y":256,"region":"base","label":"底座4","sourceX":1063,"sourceY":1182},
+          {"x":384,"y":256,"region":"upper","label":"上沿1","sourceX":825,"sourceY":72},
+          {"x":0,"y":384,"region":"upper","label":"上沿2","sourceX":1108,"sourceY":70},
+          {"x":128,"y":384,"region":"arm","label":"扶手1","sourceX":530,"sourceY":945},
+          {"x":256,"y":384,"region":"arm","label":"扶手2","sourceX":521,"sourceY":1194}
+        ]
+      },
+      "Detail": {
+        "referenceFile": "assets/examples/Fabric/samples/fadb/Detail.png",
+        "sourceSha256": "6d9911686faf1f7d08e9f6dbaa4f33f1de666365446a5fd6b19e1a8f9ea6b24a",
+        "sheetPx": 384,
+        "anchor": "base",
+        "referenceMedians": {"fineContrast":21.1737,"gradient":30.9094},
+        "regions": {
+          "back": {"medianRgb":[78,66,67],"fineContrast":20.763,"gradient":30.7503},
+          "side": {"medianRgb":[71,60,60.5],"fineContrast":25.6571,"gradient":37.3295},
+          "base": {"medianRgb":[74,62,63],"fineContrast":21.1006,"gradient":30.0486},
+          "arm": {"medianRgb":[74,62,63],"fineContrast":15.6734,"gradient":22.7397},
+          "armfront": {"medianRgb":[68.5,57,58],"fineContrast":21.5421,"gradient":31.1377}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":111,"sourceY":220},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":465,"sourceY":298},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧1","sourceX":1005,"sourceY":302},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧2","sourceX":1290,"sourceY":392},
+          {"x":128,"y":128,"region":"base","label":"底座1","sourceX":914,"sourceY":932},
+          {"x":256,"y":128,"region":"base","label":"底座2","sourceX":1118,"sourceY":1239},
+          {"x":0,"y":256,"region":"arm","label":"扶手1","sourceX":1424,"sourceY":910},
+          {"x":128,"y":256,"region":"armfront","label":"扶手前端1","sourceX":603,"sourceY":1246}
+        ]
+      },
+      "WBG-Function (1)": {
+        "referenceFile": "assets/examples/Fabric/samples/fadb/WBG-Function (1).png",
+        "sourceSha256": "6fe81765e6bbff009ab8eb76dce71699b63dbdc4616e7b5c3da7caf35edb79cd",
+        "sheetPx": 384,
+        "anchor": "side",
+        "referenceMedians": {"fineContrast":9.3908,"gradient":12.5944},
+        "regions": {
+          "side": {"medianRgb":[75,62,63],"fineContrast":9.3542,"gradient":12.563},
+          "pocket": {"medianRgb":[70,59,59],"fineContrast":9.9441,"gradient":13.3724}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"side","label":"扶手外侧1","sourceX":570,"sourceY":861},
+          {"x":128,"y":0,"region":"side","label":"扶手外侧2","sourceX":798,"sourceY":853},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧3","sourceX":1025,"sourceY":858},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧4","sourceX":570,"sourceY":1051},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧5","sourceX":1036,"sourceY":1082},
+          {"x":256,"y":128,"region":"pocket","label":"侧袋1","sourceX":787,"sourceY":1050}
+        ]
+      },
+      "WBG-Function (2)": {
+        "referenceFile": "assets/examples/Fabric/samples/fadb/WBG-Function (2).png",
+        "sourceSha256": "e756b7ca28645d919fd38a55dc53e63bd8a1a055f8752aa4051c4d417e1bfaf5",
+        "sheetPx": 384,
+        "anchor": "seat",
+        "referenceMedians": {"fineContrast":11.6476,"gradient":15.8149},
+        "regions": {
+          "back": {"medianRgb":[77.5,65.5,66.5],"fineContrast":11.0907,"gradient":14.989},
+          "seat": {"medianRgb":[76,64,64.5],"fineContrast":11.6886,"gradient":15.9722},
+          "top": {"medianRgb":[81,68,69],"fineContrast":5.9671,"gradient":8.0659}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":75,"sourceY":549},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":228,"sourceY":544},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":120,"sourceY":816},
+          {"x":0,"y":128,"region":"back","label":"靠背4","sourceX":248,"sourceY":807},
+          {"x":128,"y":128,"region":"seat","label":"坐垫前立面1","sourceX":453,"sourceY":1393},
+          {"x":256,"y":128,"region":"seat","label":"坐垫前立面2","sourceX":703,"sourceY":1367},
+          {"x":0,"y":256,"region":"top","label":"坐面1","sourceX":488,"sourceY":1253}
+        ]
+      },
+      "AI场景图用": {
+        "referenceFile": "assets/examples/Fabric/samples/fadb/AI场景图用.png",
+        "sourceSha256": "4330232c4239c21bec1d79e2e27b69080168a9cad47d1edd8510504271638584",
+        "sheetPx": 384,
+        "anchor": "side",
+        "referenceMedians": {"fineContrast":8.535,"gradient":11.4537},
+        "regions": {
+          "side": {"medianRgb":[75,63,64],"fineContrast":8.5235,"gradient":11.4221},
+          "pocket": {"medianRgb":[72,61,62],"fineContrast":8.8728,"gradient":11.9337}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"side","label":"扶手外侧1","sourceX":579,"sourceY":780},
+          {"x":128,"y":0,"region":"side","label":"扶手外侧2","sourceX":794,"sourceY":770},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧3","sourceX":1025,"sourceY":761},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧4","sourceX":567,"sourceY":955},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧5","sourceX":1015,"sourceY":997},
+          {"x":256,"y":128,"region":"pocket","label":"侧袋1","sourceX":766,"sourceY":947}
+        ]
+      }
+    }
+  },
+  "Fabric_麻布_fadg_dark_grey_深灰": {
+    "material": "Fabric_麻布",
+    "referenceSwatch": "fadg",
+    "color": "深灰",
+    "colorEnglish": "dark grey",
+    "referenceSet": "fadg_dark_grey_深灰",
+    "swatchSha256": "7fe9f516615df096831831b50ea9d1153f59f29cf4136ae0acf7a63b743cf8a3",
+    "libraryRgb": [96,99,97],
+    "swatchMedianRgb": [97,100,98],
+    "swatchFile": "fadg_dark_grey_深灰_[RGB 96-99-97]_20260415.png",
+    "baseScale": 0.34,
+    "scaleSource": "family-start",
+    "canvasPx": 1600,
+    "referenceSku": null,
+    "referenceSamplePx": 128,
+    "pitchPx": {
+      "axis": "y",
+      "byView": {
+        "WBG-Front": {
+          "seat": 2.535
+        },
+        "WBG-Side": {
+          "side": 2.575
+        }
+      }
+    },
+    "weave": {
+      "WBG-Front": {
+        "seat": {"angleDeg":0.18,"normalPx":2.565,"verticalPx":2.565}
+      },
+      "WBG-Side": {
+        "side": {"angleDeg":-0.89,"normalPx":2.579,"verticalPx":2.579}
+      }
+    },
+    "lighting": {
+      "source": "current-product-photo",
+      "transferShadows": false,
+      "regionRgb": "diagnostic-only"
+    },
+    "views": {
+      "WBG-Angle-Main": {
+        "referenceFile": "assets/examples/Fabric/samples/fadg/WBG-Angle-Main.png",
+        "sourceSha256": "e25348e531e6f2379978a54c76f029ef10bf1cca0b09ed004cf19716949597bf",
+        "sheetPx": 640,
+        "anchor": "seat",
+        "referenceMedians": {"fineContrast":6.1011,"gradient":8.69},
+        "regions": {
+          "back": {"medianRgb":[102.5,105.5,103.5],"fineContrast":5.8617,"gradient":8.276},
+          "side": {"medianRgb":[67,70,68],"fineContrast":3.9599,"gradient":5.7056},
+          "seat": {"medianRgb":[99,102,100],"fineContrast":6.2822,"gradient":8.9899},
+          "base": {"medianRgb":[94,97,95],"fineContrast":6.8141,"gradient":9.7681},
+          "arm": {"medianRgb":[91.5,95,93],"fineContrast":6.3724,"gradient":9.0653},
+          "top": {"medianRgb":[106,110,108],"fineContrast":3.0277,"gradient":4.2936}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":255,"sourceY":120},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":535,"sourceY":100},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":727,"sourceY":114},
+          {"x":384,"y":0,"region":"back","label":"靠背4","sourceX":299,"sourceY":356},
+          {"x":512,"y":0,"region":"back","label":"靠背5","sourceX":565,"sourceY":343},
+          {"x":0,"y":128,"region":"back","label":"靠背6","sourceX":792,"sourceY":333},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧1","sourceX":269,"sourceY":878},
+          {"x":256,"y":128,"region":"side","label":"扶手外侧2","sourceX":443,"sourceY":893},
+          {"x":384,"y":128,"region":"side","label":"扶手外侧3","sourceX":273,"sourceY":1116},
+          {"x":512,"y":128,"region":"seat","label":"坐垫前立面1","sourceX":798,"sourceY":957},
+          {"x":0,"y":256,"region":"seat","label":"坐垫前立面2","sourceX":990,"sourceY":925},
+          {"x":128,"y":256,"region":"seat","label":"坐垫前立面3","sourceX":1158,"sourceY":899},
+          {"x":256,"y":256,"region":"base","label":"底座1","sourceX":821,"sourceY":1144},
+          {"x":384,"y":256,"region":"base","label":"底座2","sourceX":1008,"sourceY":1133},
+          {"x":512,"y":256,"region":"base","label":"底座3","sourceX":1140,"sourceY":1203},
+          {"x":0,"y":384,"region":"arm","label":"扶手1","sourceX":641,"sourceY":1006},
+          {"x":128,"y":384,"region":"arm","label":"扶手2","sourceX":642,"sourceY":1256},
+          {"x":256,"y":384,"region":"top","label":"坐面1","sourceX":828,"sourceY":810}
+        ]
+      },
+      "WBG-Front": {
+        "referenceFile": "assets/examples/Fabric/samples/fadg/WBG-Front.png",
+        "sourceSha256": "ddad23491a0572bc68f7e67657c29d81a15c6808eec670ee25e568e8ba94d1a4",
+        "sheetPx": 640,
+        "anchor": "seat",
+        "referenceMedians": {"fineContrast":5.4198,"gradient":7.4908},
+        "regions": {
+          "back": {"medianRgb":[102.5,106,104],"fineContrast":4.8606,"gradient":6.7136},
+          "seat": {"medianRgb":[97,100,98],"fineContrast":6.3193,"gradient":8.8051},
+          "base": {"medianRgb":[93,96,94],"fineContrast":6.5508,"gradient":9.1438},
+          "arm": {"medianRgb":[92,95,94],"fineContrast":5.7078,"gradient":7.8943},
+          "top": {"medianRgb":[108,111,109],"fineContrast":3.2688,"gradient":4.4269}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":434,"sourceY":98},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":738,"sourceY":91},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":1035,"sourceY":73},
+          {"x":384,"y":0,"region":"back","label":"靠背4","sourceX":463,"sourceY":326},
+          {"x":512,"y":0,"region":"back","label":"靠背5","sourceX":710,"sourceY":351},
+          {"x":0,"y":128,"region":"back","label":"靠背6","sourceX":1048,"sourceY":321},
+          {"x":128,"y":128,"region":"seat","label":"坐垫前立面1","sourceX":540,"sourceY":990},
+          {"x":256,"y":128,"region":"seat","label":"坐垫前立面2","sourceX":755,"sourceY":990},
+          {"x":384,"y":128,"region":"seat","label":"坐垫前立面3","sourceX":951,"sourceY":990},
+          {"x":512,"y":128,"region":"base","label":"底座1","sourceX":548,"sourceY":1204},
+          {"x":0,"y":256,"region":"base","label":"底座2","sourceX":765,"sourceY":1276},
+          {"x":128,"y":256,"region":"base","label":"底座3","sourceX":955,"sourceY":1218},
+          {"x":256,"y":256,"region":"arm","label":"扶手1","sourceX":340,"sourceY":1022},
+          {"x":384,"y":256,"region":"arm","label":"扶手2","sourceX":1141,"sourceY":1297},
+          {"x":512,"y":256,"region":"top","label":"坐面1","sourceX":552,"sourceY":836},
+          {"x":0,"y":384,"region":"top","label":"坐面2","sourceX":753,"sourceY":829},
+          {"x":128,"y":384,"region":"top","label":"坐面3","sourceX":927,"sourceY":830}
+        ]
+      },
+      "WBG-Side": {
+        "referenceFile": "assets/examples/Fabric/samples/fadg/WBG-Side.png",
+        "sourceSha256": "1c7e996d335259829bc544e7a4df638d6cdad1df5b69f5fd0c4a5cc6e5f8db80",
+        "sheetPx": 384,
+        "anchor": "side",
+        "referenceMedians": {"fineContrast":6.6288,"gradient":9.1073},
+        "regions": {
+          "side": {"medianRgb":[94,97,95],"fineContrast":6.7142,"gradient":9.2493},
+          "back": {"medianRgb":[110.5,114,112],"fineContrast":5.3349,"gradient":7.6204}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"side","label":"扶手外侧1","sourceX":475,"sourceY":938},
+          {"x":128,"y":0,"region":"side","label":"扶手外侧2","sourceX":807,"sourceY":920},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧3","sourceX":1198,"sourceY":924},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧4","sourceX":473,"sourceY":1200},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧5","sourceX":1157,"sourceY":1180},
+          {"x":256,"y":128,"region":"side","label":"扶手外侧6","sourceX":1290,"sourceY":1270},
+          {"x":0,"y":256,"region":"back","label":"靠背1","sourceX":240,"sourceY":113},
+          {"x":128,"y":256,"region":"back","label":"靠背2","sourceX":399,"sourceY":370}
+        ]
+      },
+      "WBG-Back": {
+        "referenceFile": "assets/examples/Fabric/samples/fadg/WBG-Back.png",
+        "sourceSha256": "031e6ee1a5caa555b70a6c6941f25fb150d0d5f49442c99c713168cae5fb192f",
+        "sheetPx": 512,
+        "anchor": "base",
+        "referenceMedians": {"fineContrast":5.7327,"gradient":7.9166},
+        "regions": {
+          "back": {"medianRgb":[72.5,75,74],"fineContrast":5.6495,"gradient":7.7969},
+          "side": {"medianRgb":[71,74,72],"fineContrast":4.1104,"gradient":5.7176},
+          "base": {"medianRgb":[93.5,96.5,94.5],"fineContrast":6.5756,"gradient":9.1116},
+          "upper": {"medianRgb":[96,99,97.5],"fineContrast":6.3997,"gradient":8.9134},
+          "arm": {"medianRgb":[94.5,97.5,95.5],"fineContrast":5.6974,"gradient":7.8985}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":851,"sourceY":337},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":1130,"sourceY":354},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":805,"sourceY":573},
+          {"x":384,"y":0,"region":"back","label":"靠背4","sourceX":1060,"sourceY":533},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧1","sourceX":125,"sourceY":877},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧2","sourceX":291,"sourceY":937},
+          {"x":256,"y":128,"region":"side","label":"扶手外侧3","sourceX":178,"sourceY":1124},
+          {"x":384,"y":128,"region":"base","label":"底座1","sourceX":726,"sourceY":863},
+          {"x":0,"y":256,"region":"base","label":"底座2","sourceX":1032,"sourceY":869},
+          {"x":128,"y":256,"region":"base","label":"底座3","sourceX":773,"sourceY":1148},
+          {"x":256,"y":256,"region":"base","label":"底座4","sourceX":1063,"sourceY":1182},
+          {"x":384,"y":256,"region":"upper","label":"上沿1","sourceX":825,"sourceY":72},
+          {"x":0,"y":384,"region":"upper","label":"上沿2","sourceX":1108,"sourceY":70},
+          {"x":128,"y":384,"region":"arm","label":"扶手1","sourceX":530,"sourceY":945},
+          {"x":256,"y":384,"region":"arm","label":"扶手2","sourceX":521,"sourceY":1194}
+        ]
+      },
+      "Detail": {
+        "referenceFile": "assets/examples/Fabric/samples/fadg/Detail.png",
+        "sourceSha256": "9a990f21c11d0f6b0f3cf17ed6509a388bbd0c281dc92027d4c7b7b18dd5fd57",
+        "sheetPx": 384,
+        "anchor": "base",
+        "referenceMedians": {"fineContrast":10.9559,"gradient":16.171},
+        "regions": {
+          "back": {"medianRgb":[100.5,104,102],"fineContrast":8.5863,"gradient":12.8398},
+          "side": {"medianRgb":[92,94.5,93],"fineContrast":11.4795,"gradient":16.7441},
+          "base": {"medianRgb":[95.5,98.5,97],"fineContrast":16.6357,"gradient":23.8956},
+          "arm": {"medianRgb":[97,100,98],"fineContrast":8.796,"gradient":13.1198},
+          "armfront": {"medianRgb":[93,96,94],"fineContrast":10.5445,"gradient":15.701}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":111,"sourceY":220},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":465,"sourceY":298},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧1","sourceX":1005,"sourceY":302},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧2","sourceX":1290,"sourceY":392},
+          {"x":128,"y":128,"region":"base","label":"底座1","sourceX":914,"sourceY":932},
+          {"x":256,"y":128,"region":"base","label":"底座2","sourceX":1118,"sourceY":1239},
+          {"x":0,"y":256,"region":"arm","label":"扶手1","sourceX":1424,"sourceY":910},
+          {"x":128,"y":256,"region":"armfront","label":"扶手前端1","sourceX":603,"sourceY":1246}
+        ]
+      },
+      "WBG-Function (1)": {
+        "referenceFile": "assets/examples/Fabric/samples/fadg/WBG-Function (1).png",
+        "sourceSha256": "e659b38f0622cedc2457b4882164723c23204b73459c4c034b4708cce85d671c",
+        "sheetPx": 384,
+        "anchor": "side",
+        "referenceMedians": {"fineContrast":3.9813,"gradient":5.374},
+        "regions": {
+          "side": {"medianRgb":[96,99,97],"fineContrast":3.981,"gradient":5.3669},
+          "pocket": {"medianRgb":[90,93,91],"fineContrast":4.3401,"gradient":5.8849}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"side","label":"扶手外侧1","sourceX":570,"sourceY":861},
+          {"x":128,"y":0,"region":"side","label":"扶手外侧2","sourceX":798,"sourceY":853},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧3","sourceX":1025,"sourceY":858},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧4","sourceX":570,"sourceY":1051},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧5","sourceX":1036,"sourceY":1082},
+          {"x":256,"y":128,"region":"pocket","label":"侧袋1","sourceX":787,"sourceY":1050}
+        ]
+      },
+      "WBG-Function (2)": {
+        "referenceFile": "assets/examples/Fabric/samples/fadg/WBG-Function (2).png",
+        "sourceSha256": "d3804e719e93b717846510bdd3553e093351b92e379c8a54740c90612a570fe3",
+        "sheetPx": 384,
+        "anchor": "seat",
+        "referenceMedians": {"fineContrast":5.0499,"gradient":6.895},
+        "regions": {
+          "back": {"medianRgb":[101.5,104.5,102.5],"fineContrast":4.8528,"gradient":6.5598},
+          "seat": {"medianRgb":[98.5,101.5,99.5],"fineContrast":5.0738,"gradient":6.9253},
+          "top": {"medianRgb":[106,110,108],"fineContrast":2.5274,"gradient":3.4427}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":75,"sourceY":549},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":228,"sourceY":544},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":120,"sourceY":816},
+          {"x":0,"y":128,"region":"back","label":"靠背4","sourceX":248,"sourceY":807},
+          {"x":128,"y":128,"region":"seat","label":"坐垫前立面1","sourceX":453,"sourceY":1393},
+          {"x":256,"y":128,"region":"seat","label":"坐垫前立面2","sourceX":703,"sourceY":1367},
+          {"x":0,"y":256,"region":"top","label":"坐面1","sourceX":488,"sourceY":1253}
+        ]
+      },
+      "AI场景图用": {
+        "referenceFile": "assets/examples/Fabric/samples/fadg/AI场景图用.png",
+        "sourceSha256": "32160a285e74df0e52d86784e354e3fc1b6215bdea8ed1804115c80c7e758a00",
+        "sheetPx": 384,
+        "anchor": "side",
+        "referenceMedians": {"fineContrast":3.6822,"gradient":4.9894},
+        "regions": {
+          "side": {"medianRgb":[95,98,96],"fineContrast":3.6493,"gradient":4.95},
+          "pocket": {"medianRgb":[90,93,92],"fineContrast":3.9786,"gradient":5.3969}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"side","label":"扶手外侧1","sourceX":579,"sourceY":780},
+          {"x":128,"y":0,"region":"side","label":"扶手外侧2","sourceX":794,"sourceY":770},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧3","sourceX":1025,"sourceY":761},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧4","sourceX":567,"sourceY":955},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧5","sourceX":1015,"sourceY":997},
+          {"x":256,"y":128,"region":"pocket","label":"侧袋1","sourceX":766,"sourceY":947}
+        ]
+      }
+    }
+  },
+  "Fabric_麻布_fadr_dark_green_深绿": {
+    "material": "Fabric_麻布",
+    "referenceSwatch": "fadr",
+    "color": "深绿",
+    "colorEnglish": "dark green",
+    "referenceSet": "fadr_dark_green_深绿",
+    "swatchSha256": "3eea02124289857d60da4e569a1ba1d5a0d0ac07a34f7bce816205dab88c9726",
+    "libraryRgb": [48,82,78],
+    "swatchMedianRgb": [47,81,77],
+    "swatchFile": "fadr_dark_green_深绿_[RGB 48-82-78]_20260415.png",
+    "baseScale": 0.34,
+    "scaleSource": "family-start",
+    "canvasPx": 1600,
+    "referenceSku": null,
+    "referenceSamplePx": 128,
+    "pitchPx": {
+      "axis": "y",
+      "byView": {
+        "WBG-Front": {
+          "seat": 2.54
+        },
+        "WBG-Side": {
+          "side": 2.575
+        }
+      }
+    },
+    "weave": {
+      "WBG-Front": {
+        "seat": {"angleDeg":0.31,"normalPx":2.562,"verticalPx":2.562}
+      },
+      "WBG-Side": {
+        "side": {"angleDeg":-0.89,"normalPx":2.579,"verticalPx":2.58}
+      }
+    },
+    "lighting": {
+      "source": "current-product-photo",
+      "transferShadows": false,
+      "regionRgb": "diagnostic-only"
+    },
+    "views": {
+      "WBG-Angle-Main": {
+        "referenceFile": "assets/examples/Fabric/samples/fadr/WBG-Angle-Main.png",
+        "sourceSha256": "5e891c5609d302802066544ae900813ddcc72e4a8a4f5ce5b9e376253e1c2ece",
+        "sheetPx": 640,
+        "anchor": "seat",
+        "referenceMedians": {"fineContrast":11.4557,"gradient":16.0586},
+        "regions": {
+          "back": {"medianRgb":[50,86.5,82.5],"fineContrast":10.9489,"gradient":15.4514},
+          "side": {"medianRgb":[33,56,54],"fineContrast":7.8813,"gradient":11.2503},
+          "seat": {"medianRgb":[48,84,80],"fineContrast":11.8193,"gradient":16.728},
+          "base": {"medianRgb":[46,81,77],"fineContrast":12.6888,"gradient":17.8947},
+          "arm": {"medianRgb":[44,77.5,73.5],"fineContrast":11.8081,"gradient":16.6165},
+          "top": {"medianRgb":[51,91,87],"fineContrast":6.3724,"gradient":8.9627}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":255,"sourceY":120},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":535,"sourceY":100},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":727,"sourceY":114},
+          {"x":384,"y":0,"region":"back","label":"靠背4","sourceX":299,"sourceY":356},
+          {"x":512,"y":0,"region":"back","label":"靠背5","sourceX":565,"sourceY":343},
+          {"x":0,"y":128,"region":"back","label":"靠背6","sourceX":792,"sourceY":333},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧1","sourceX":269,"sourceY":878},
+          {"x":256,"y":128,"region":"side","label":"扶手外侧2","sourceX":443,"sourceY":893},
+          {"x":384,"y":128,"region":"side","label":"扶手外侧3","sourceX":273,"sourceY":1116},
+          {"x":512,"y":128,"region":"seat","label":"坐垫前立面1","sourceX":798,"sourceY":957},
+          {"x":0,"y":256,"region":"seat","label":"坐垫前立面2","sourceX":990,"sourceY":925},
+          {"x":128,"y":256,"region":"seat","label":"坐垫前立面3","sourceX":1158,"sourceY":899},
+          {"x":256,"y":256,"region":"base","label":"底座1","sourceX":821,"sourceY":1144},
+          {"x":384,"y":256,"region":"base","label":"底座2","sourceX":1008,"sourceY":1133},
+          {"x":512,"y":256,"region":"base","label":"底座3","sourceX":1140,"sourceY":1203},
+          {"x":0,"y":384,"region":"arm","label":"扶手1","sourceX":641,"sourceY":1006},
+          {"x":128,"y":384,"region":"arm","label":"扶手2","sourceX":642,"sourceY":1256},
+          {"x":256,"y":384,"region":"top","label":"坐面1","sourceX":828,"sourceY":810}
+        ]
+      },
+      "WBG-Front": {
+        "referenceFile": "assets/examples/Fabric/samples/fadr/WBG-Front.png",
+        "sourceSha256": "35ed0127ee625214ebe744adc8aa22d8d3cb9d6eecd6092cb5cb7e0dd25d1ffe",
+        "sheetPx": 640,
+        "anchor": "seat",
+        "referenceMedians": {"fineContrast":10.1059,"gradient":13.822},
+        "regions": {
+          "back": {"medianRgb":[53,91,87],"fineContrast":9.2319,"gradient":12.6352},
+          "seat": {"medianRgb":[50,85,81],"fineContrast":11.7936,"gradient":16.2765},
+          "base": {"medianRgb":[48,83,79],"fineContrast":12.0508,"gradient":16.6118},
+          "arm": {"medianRgb":[47,81,77],"fineContrast":10.3182,"gradient":14.1526},
+          "top": {"medianRgb":[54,95,90],"fineContrast":6.6964,"gradient":9.0283}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":434,"sourceY":98},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":738,"sourceY":91},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":1035,"sourceY":73},
+          {"x":384,"y":0,"region":"back","label":"靠背4","sourceX":463,"sourceY":326},
+          {"x":512,"y":0,"region":"back","label":"靠背5","sourceX":710,"sourceY":351},
+          {"x":0,"y":128,"region":"back","label":"靠背6","sourceX":1048,"sourceY":321},
+          {"x":128,"y":128,"region":"seat","label":"坐垫前立面1","sourceX":540,"sourceY":990},
+          {"x":256,"y":128,"region":"seat","label":"坐垫前立面2","sourceX":755,"sourceY":990},
+          {"x":384,"y":128,"region":"seat","label":"坐垫前立面3","sourceX":951,"sourceY":990},
+          {"x":512,"y":128,"region":"base","label":"底座1","sourceX":548,"sourceY":1204},
+          {"x":0,"y":256,"region":"base","label":"底座2","sourceX":765,"sourceY":1276},
+          {"x":128,"y":256,"region":"base","label":"底座3","sourceX":955,"sourceY":1218},
+          {"x":256,"y":256,"region":"arm","label":"扶手1","sourceX":340,"sourceY":1022},
+          {"x":384,"y":256,"region":"arm","label":"扶手2","sourceX":1141,"sourceY":1297},
+          {"x":512,"y":256,"region":"top","label":"坐面1","sourceX":552,"sourceY":836},
+          {"x":0,"y":384,"region":"top","label":"坐面2","sourceX":753,"sourceY":829},
+          {"x":128,"y":384,"region":"top","label":"坐面3","sourceX":927,"sourceY":830}
+        ]
+      },
+      "WBG-Side": {
+        "referenceFile": "assets/examples/Fabric/samples/fadr/WBG-Side.png",
+        "sourceSha256": "ef071d89a0e0702cbebc64bd10436a94cd7a4281d1a71f0902b31d1ae1124ba8",
+        "sheetPx": 384,
+        "anchor": "side",
+        "referenceMedians": {"fineContrast":11.4291,"gradient":15.6395},
+        "regions": {
+          "side": {"medianRgb":[47.5,81.5,77.5],"fineContrast":11.5994,"gradient":15.898},
+          "back": {"medianRgb":[55.5,95,91],"fineContrast":10.0621,"gradient":14.223}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"side","label":"扶手外侧1","sourceX":475,"sourceY":938},
+          {"x":128,"y":0,"region":"side","label":"扶手外侧2","sourceX":807,"sourceY":920},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧3","sourceX":1198,"sourceY":924},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧4","sourceX":473,"sourceY":1200},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧5","sourceX":1157,"sourceY":1180},
+          {"x":256,"y":128,"region":"side","label":"扶手外侧6","sourceX":1290,"sourceY":1270},
+          {"x":0,"y":256,"region":"back","label":"靠背1","sourceX":240,"sourceY":113},
+          {"x":128,"y":256,"region":"back","label":"靠背2","sourceX":399,"sourceY":370}
+        ]
+      },
+      "WBG-Back": {
+        "referenceFile": "assets/examples/Fabric/samples/fadr/WBG-Back.png",
+        "sourceSha256": "15da41039bf8d7f83713f3e2c541ef91851e09b81271e336d48711d7f33f78ca",
+        "sheetPx": 512,
+        "anchor": "base",
+        "referenceMedians": {"fineContrast":10.6449,"gradient":14.68},
+        "regions": {
+          "back": {"medianRgb":[36.5,61.5,59],"fineContrast":10.4484,"gradient":14.4052},
+          "side": {"medianRgb":[36,60,58],"fineContrast":8.2288,"gradient":11.4193},
+          "base": {"medianRgb":[47,80,76.5],"fineContrast":11.7816,"gradient":16.1729},
+          "upper": {"medianRgb":[48,81.5,78.5],"fineContrast":11.3309,"gradient":15.6363},
+          "arm": {"medianRgb":[46.5,79.5,76.5],"fineContrast":10.8361,"gradient":14.9229}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":851,"sourceY":337},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":1130,"sourceY":354},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":805,"sourceY":573},
+          {"x":384,"y":0,"region":"back","label":"靠背4","sourceX":1060,"sourceY":533},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧1","sourceX":125,"sourceY":877},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧2","sourceX":291,"sourceY":937},
+          {"x":256,"y":128,"region":"side","label":"扶手外侧3","sourceX":178,"sourceY":1124},
+          {"x":384,"y":128,"region":"base","label":"底座1","sourceX":726,"sourceY":863},
+          {"x":0,"y":256,"region":"base","label":"底座2","sourceX":1032,"sourceY":869},
+          {"x":128,"y":256,"region":"base","label":"底座3","sourceX":773,"sourceY":1148},
+          {"x":256,"y":256,"region":"base","label":"底座4","sourceX":1063,"sourceY":1182},
+          {"x":384,"y":256,"region":"upper","label":"上沿1","sourceX":825,"sourceY":72},
+          {"x":0,"y":384,"region":"upper","label":"上沿2","sourceX":1108,"sourceY":70},
+          {"x":128,"y":384,"region":"arm","label":"扶手1","sourceX":530,"sourceY":945},
+          {"x":256,"y":384,"region":"arm","label":"扶手2","sourceX":521,"sourceY":1194}
+        ]
+      },
+      "Detail": {
+        "referenceFile": "assets/examples/Fabric/samples/fadr/Detail.png",
+        "sourceSha256": "b476855fa1a0944414ed3cfd1f99b1107fb7d3ed1e36d7c46405d7619de3ffc1",
+        "sheetPx": 384,
+        "anchor": "base",
+        "referenceMedians": {"fineContrast":22.1077,"gradient":31.882},
+        "regions": {
+          "back": {"medianRgb":[45,81.5,77.5],"fineContrast":18.6159,"gradient":27.3955},
+          "side": {"medianRgb":[46,77,74],"fineContrast":22.1077,"gradient":31.882},
+          "base": {"medianRgb":[46,77.5,74.5],"fineContrast":25.2912,"gradient":36.0643},
+          "arm": {"medianRgb":[48,80,77],"fineContrast":17.1231,"gradient":25.0027},
+          "armfront": {"medianRgb":[40,73,69],"fineContrast":22.3936,"gradient":32.5877}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":111,"sourceY":220},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":465,"sourceY":298},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧1","sourceX":1005,"sourceY":302},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧2","sourceX":1290,"sourceY":392},
+          {"x":128,"y":128,"region":"base","label":"底座1","sourceX":914,"sourceY":932},
+          {"x":256,"y":128,"region":"base","label":"底座2","sourceX":1118,"sourceY":1239},
+          {"x":0,"y":256,"region":"arm","label":"扶手1","sourceX":1424,"sourceY":910},
+          {"x":128,"y":256,"region":"armfront","label":"扶手前端1","sourceX":603,"sourceY":1246}
+        ]
+      },
+      "WBG-Function (1)": {
+        "referenceFile": "assets/examples/Fabric/samples/fadr/WBG-Function (1).png",
+        "sourceSha256": "fb6e15fcd4e28c3686680d8e43793692010dc40be1c1f71ad0ab09d08d14f067",
+        "sheetPx": 384,
+        "anchor": "side",
+        "referenceMedians": {"fineContrast":7.5391,"gradient":10.0839},
+        "regions": {
+          "side": {"medianRgb":[48,82,79],"fineContrast":7.5127,"gradient":10.0358},
+          "pocket": {"medianRgb":[46,78,74],"fineContrast":8.0676,"gradient":10.8369}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"side","label":"扶手外侧1","sourceX":570,"sourceY":861},
+          {"x":128,"y":0,"region":"side","label":"扶手外侧2","sourceX":798,"sourceY":853},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧3","sourceX":1025,"sourceY":858},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧4","sourceX":570,"sourceY":1051},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧5","sourceX":1036,"sourceY":1082},
+          {"x":256,"y":128,"region":"pocket","label":"侧袋1","sourceX":787,"sourceY":1050}
+        ]
+      },
+      "WBG-Function (2)": {
+        "referenceFile": "assets/examples/Fabric/samples/fadr/WBG-Function (2).png",
+        "sourceSha256": "b7c747894a271e2e668b5b60d23cd21412d196a96ff5395cfc589cbb2330a98f",
+        "sheetPx": 384,
+        "anchor": "seat",
+        "referenceMedians": {"fineContrast":9.71,"gradient":13.137},
+        "regions": {
+          "back": {"medianRgb":[49.5,86.5,82.5],"fineContrast":9.2458,"gradient":12.4916},
+          "seat": {"medianRgb":[48,84,80],"fineContrast":9.8074,"gradient":13.3139},
+          "top": {"medianRgb":[51,91,86],"fineContrast":5.3008,"gradient":7.1582}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":75,"sourceY":549},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":228,"sourceY":544},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":120,"sourceY":816},
+          {"x":0,"y":128,"region":"back","label":"靠背4","sourceX":248,"sourceY":807},
+          {"x":128,"y":128,"region":"seat","label":"坐垫前立面1","sourceX":453,"sourceY":1393},
+          {"x":256,"y":128,"region":"seat","label":"坐垫前立面2","sourceX":703,"sourceY":1367},
+          {"x":0,"y":256,"region":"top","label":"坐面1","sourceX":488,"sourceY":1253}
+        ]
+      },
+      "AI场景图用": {
+        "referenceFile": "assets/examples/Fabric/samples/fadr/AI场景图用.png",
+        "sourceSha256": "9045c51906a99f8f65cfe87dee519107a0126576a16dea4015be97f06f98508e",
+        "sheetPx": 384,
+        "anchor": "side",
+        "referenceMedians": {"fineContrast":7.4164,"gradient":9.9515},
+        "regions": {
+          "side": {"medianRgb":[47,80,77],"fineContrast":7.318,"gradient":9.8351},
+          "pocket": {"medianRgb":[45,77,74],"fineContrast":7.7328,"gradient":10.411}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"side","label":"扶手外侧1","sourceX":579,"sourceY":780},
+          {"x":128,"y":0,"region":"side","label":"扶手外侧2","sourceX":794,"sourceY":770},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧3","sourceX":1025,"sourceY":761},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧4","sourceX":567,"sourceY":955},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧5","sourceX":1015,"sourceY":997},
+          {"x":256,"y":128,"region":"pocket","label":"侧袋1","sourceX":766,"sourceY":947}
+        ]
+      }
+    }
+  },
+  "Fabric_麻布_falg_light_grey_浅灰": {
+    "material": "Fabric_麻布",
+    "referenceSwatch": "falg",
+    "color": "浅灰",
+    "colorEnglish": "light grey",
+    "referenceSet": "falg_light_grey_浅灰",
+    "swatchSha256": "0e3bec12264bde4abb71a558c3caecc5d82e460a5c9cbf7a24015a28ccae1257",
+    "libraryRgb": [140,144,146],
+    "swatchMedianRgb": [140,145,147],
+    "swatchFile": "falg_light_grey_浅灰_[RGB 140-144-146]_20260415.png",
+    "baseScale": 0.34,
+    "scaleSource": "family-start",
+    "canvasPx": 1600,
+    "referenceSku": null,
+    "referenceSamplePx": 128,
+    "pitchPx": {
+      "axis": "y",
+      "byView": {
+        "WBG-Front": {
+          "seat": 2.535
+        },
+        "WBG-Side": {
+          "side": 2.575
+        }
+      }
+    },
+    "weave": {
+      "WBG-Front": {
+        "seat": {"angleDeg":0.28,"normalPx":2.566,"verticalPx":2.566}
+      },
+      "WBG-Side": {
+        "side": {"angleDeg":-0.89,"normalPx":2.579,"verticalPx":2.579}
+      }
+    },
+    "lighting": {
+      "source": "current-product-photo",
+      "transferShadows": false,
+      "regionRgb": "diagnostic-only"
+    },
+    "views": {
+      "WBG-Angle-Main": {
+        "referenceFile": "assets/examples/Fabric/samples/falg/WBG-Angle-Main.png",
+        "sourceSha256": "9e9beb584b06ad7eb3db5351a0d2ebd35111b1bebe307395ebb12784deb5d951",
+        "sheetPx": 640,
+        "anchor": "seat",
+        "referenceMedians": {"fineContrast":4.923,"gradient":7.0066},
+        "regions": {
+          "back": {"medianRgb":[147.5,151.5,154],"fineContrast":4.6933,"gradient":6.6452},
+          "side": {"medianRgb":[102,105,107],"fineContrast":3.64,"gradient":5.2351},
+          "seat": {"medianRgb":[143,147,149],"fineContrast":5.1491,"gradient":7.3631},
+          "base": {"medianRgb":[138,142,144],"fineContrast":5.7178,"gradient":8.195},
+          "arm": {"medianRgb":[134.5,138.5,141],"fineContrast":5.41,"gradient":7.6902},
+          "top": {"medianRgb":[153,157,160],"fineContrast":2.3492,"gradient":3.3263}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":255,"sourceY":120},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":535,"sourceY":100},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":727,"sourceY":114},
+          {"x":384,"y":0,"region":"back","label":"靠背4","sourceX":299,"sourceY":356},
+          {"x":512,"y":0,"region":"back","label":"靠背5","sourceX":565,"sourceY":343},
+          {"x":0,"y":128,"region":"back","label":"靠背6","sourceX":792,"sourceY":333},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧1","sourceX":269,"sourceY":878},
+          {"x":256,"y":128,"region":"side","label":"扶手外侧2","sourceX":443,"sourceY":893},
+          {"x":384,"y":128,"region":"side","label":"扶手外侧3","sourceX":273,"sourceY":1116},
+          {"x":512,"y":128,"region":"seat","label":"坐垫前立面1","sourceX":798,"sourceY":957},
+          {"x":0,"y":256,"region":"seat","label":"坐垫前立面2","sourceX":990,"sourceY":925},
+          {"x":128,"y":256,"region":"seat","label":"坐垫前立面3","sourceX":1158,"sourceY":899},
+          {"x":256,"y":256,"region":"base","label":"底座1","sourceX":821,"sourceY":1144},
+          {"x":384,"y":256,"region":"base","label":"底座2","sourceX":1008,"sourceY":1133},
+          {"x":512,"y":256,"region":"base","label":"底座3","sourceX":1140,"sourceY":1203},
+          {"x":0,"y":384,"region":"arm","label":"扶手1","sourceX":641,"sourceY":1006},
+          {"x":128,"y":384,"region":"arm","label":"扶手2","sourceX":642,"sourceY":1256},
+          {"x":256,"y":384,"region":"top","label":"坐面1","sourceX":828,"sourceY":810}
+        ]
+      },
+      "WBG-Front": {
+        "referenceFile": "assets/examples/Fabric/samples/falg/WBG-Front.png",
+        "sourceSha256": "d776f7fc3e4eb8211765d935fdc950001e0ea97936c07bf5e45d1fda6c6daadc",
+        "sheetPx": 640,
+        "anchor": "seat",
+        "referenceMedians": {"fineContrast":4.5233,"gradient":6.2466},
+        "regions": {
+          "back": {"medianRgb":[148.5,153.5,154.5],"fineContrast":3.8522,"gradient":5.3193},
+          "seat": {"medianRgb":[141,146,147],"fineContrast":5.1744,"gradient":7.2124},
+          "base": {"medianRgb":[137,142,143],"fineContrast":5.4694,"gradient":7.6361},
+          "arm": {"medianRgb":[136,141,142],"fineContrast":4.7587,"gradient":6.5774},
+          "top": {"medianRgb":[155,161,162],"fineContrast":2.5262,"gradient":3.4124}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":434,"sourceY":98},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":738,"sourceY":91},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":1035,"sourceY":73},
+          {"x":384,"y":0,"region":"back","label":"靠背4","sourceX":463,"sourceY":326},
+          {"x":512,"y":0,"region":"back","label":"靠背5","sourceX":710,"sourceY":351},
+          {"x":0,"y":128,"region":"back","label":"靠背6","sourceX":1048,"sourceY":321},
+          {"x":128,"y":128,"region":"seat","label":"坐垫前立面1","sourceX":540,"sourceY":990},
+          {"x":256,"y":128,"region":"seat","label":"坐垫前立面2","sourceX":755,"sourceY":990},
+          {"x":384,"y":128,"region":"seat","label":"坐垫前立面3","sourceX":951,"sourceY":990},
+          {"x":512,"y":128,"region":"base","label":"底座1","sourceX":548,"sourceY":1204},
+          {"x":0,"y":256,"region":"base","label":"底座2","sourceX":765,"sourceY":1276},
+          {"x":128,"y":256,"region":"base","label":"底座3","sourceX":955,"sourceY":1218},
+          {"x":256,"y":256,"region":"arm","label":"扶手1","sourceX":340,"sourceY":1022},
+          {"x":384,"y":256,"region":"arm","label":"扶手2","sourceX":1141,"sourceY":1297},
+          {"x":512,"y":256,"region":"top","label":"坐面1","sourceX":552,"sourceY":836},
+          {"x":0,"y":384,"region":"top","label":"坐面2","sourceX":753,"sourceY":829},
+          {"x":128,"y":384,"region":"top","label":"坐面3","sourceX":927,"sourceY":830}
+        ]
+      },
+      "WBG-Side": {
+        "referenceFile": "assets/examples/Fabric/samples/falg/WBG-Side.png",
+        "sourceSha256": "90dd08ca700f215fa513d18638a9d6dddee0cf59349d53f2b789726136cf3042",
+        "sheetPx": 384,
+        "anchor": "side",
+        "referenceMedians": {"fineContrast":5.6104,"gradient":7.7022},
+        "regions": {
+          "side": {"medianRgb":[135.5,140.5,142],"fineContrast":5.7088,"gradient":7.8646},
+          "back": {"medianRgb":[155,160,162],"fineContrast":4.2446,"gradient":6.0705}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"side","label":"扶手外侧1","sourceX":475,"sourceY":938},
+          {"x":128,"y":0,"region":"side","label":"扶手外侧2","sourceX":807,"sourceY":920},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧3","sourceX":1198,"sourceY":924},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧4","sourceX":473,"sourceY":1200},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧5","sourceX":1157,"sourceY":1180},
+          {"x":256,"y":128,"region":"side","label":"扶手外侧6","sourceX":1290,"sourceY":1270},
+          {"x":0,"y":256,"region":"back","label":"靠背1","sourceX":240,"sourceY":113},
+          {"x":128,"y":256,"region":"back","label":"靠背2","sourceX":399,"sourceY":370}
+        ]
+      },
+      "WBG-Back": {
+        "referenceFile": "assets/examples/Fabric/samples/falg/WBG-Back.png",
+        "sourceSha256": "f8ac664852e258d1bd5eb203fa6d1400205f9e53504a3490208e5893696bb27d",
+        "sheetPx": 512,
+        "anchor": "base",
+        "referenceMedians": {"fineContrast":5.1853,"gradient":7.1485},
+        "regions": {
+          "back": {"medianRgb":[108,112,113],"fineContrast":5.1701,"gradient":7.1341},
+          "side": {"medianRgb":[106,110,110],"fineContrast":3.7987,"gradient":5.2856},
+          "base": {"medianRgb":[135.5,140,141.5],"fineContrast":5.6045,"gradient":7.7649},
+          "upper": {"medianRgb":[138,142.5,144],"fineContrast":5.3841,"gradient":7.5004},
+          "arm": {"medianRgb":[136.5,140.5,142.5],"fineContrast":4.8039,"gradient":6.6502}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":851,"sourceY":337},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":1130,"sourceY":354},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":805,"sourceY":573},
+          {"x":384,"y":0,"region":"back","label":"靠背4","sourceX":1060,"sourceY":533},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧1","sourceX":125,"sourceY":877},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧2","sourceX":291,"sourceY":937},
+          {"x":256,"y":128,"region":"side","label":"扶手外侧3","sourceX":178,"sourceY":1124},
+          {"x":384,"y":128,"region":"base","label":"底座1","sourceX":726,"sourceY":863},
+          {"x":0,"y":256,"region":"base","label":"底座2","sourceX":1032,"sourceY":869},
+          {"x":128,"y":256,"region":"base","label":"底座3","sourceX":773,"sourceY":1148},
+          {"x":256,"y":256,"region":"base","label":"底座4","sourceX":1063,"sourceY":1182},
+          {"x":384,"y":256,"region":"upper","label":"上沿1","sourceX":825,"sourceY":72},
+          {"x":0,"y":384,"region":"upper","label":"上沿2","sourceX":1108,"sourceY":70},
+          {"x":128,"y":384,"region":"arm","label":"扶手1","sourceX":530,"sourceY":945},
+          {"x":256,"y":384,"region":"arm","label":"扶手2","sourceX":521,"sourceY":1194}
+        ]
+      },
+      "Detail": {
+        "referenceFile": "assets/examples/Fabric/samples/falg/Detail.png",
+        "sourceSha256": "3ea552920b6ff0234c2c1b1e9fea56a4f7c7bc4a60c38947814ef58d69eef1ef",
+        "sheetPx": 384,
+        "anchor": "base",
+        "referenceMedians": {"fineContrast":9.3456,"gradient":13.6119},
+        "regions": {
+          "back": {"medianRgb":[138.5,143.5,145.5],"fineContrast":7.5537,"gradient":11.2807},
+          "side": {"medianRgb":[138.5,142.5,144.5],"fineContrast":9.3455,"gradient":13.6119},
+          "base": {"medianRgb":[141,146,148],"fineContrast":13.6532,"gradient":19.612},
+          "arm": {"medianRgb":[142,147,149],"fineContrast":7.2219,"gradient":10.7645},
+          "armfront": {"medianRgb":[128,132,135],"fineContrast":9.8358,"gradient":14.6252}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":111,"sourceY":220},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":465,"sourceY":298},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧1","sourceX":1005,"sourceY":302},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧2","sourceX":1290,"sourceY":392},
+          {"x":128,"y":128,"region":"base","label":"底座1","sourceX":914,"sourceY":932},
+          {"x":256,"y":128,"region":"base","label":"底座2","sourceX":1118,"sourceY":1239},
+          {"x":0,"y":256,"region":"arm","label":"扶手1","sourceX":1424,"sourceY":910},
+          {"x":128,"y":256,"region":"armfront","label":"扶手前端1","sourceX":603,"sourceY":1246}
+        ]
+      },
+      "WBG-Function (1)": {
+        "referenceFile": "assets/examples/Fabric/samples/falg/WBG-Function (1).png",
+        "sourceSha256": "8b5714957c9b4714c4e2ea621605b7cd13f54e593c56bfe818a1b93fdc10280d",
+        "sheetPx": 384,
+        "anchor": "side",
+        "referenceMedians": {"fineContrast":3.3974,"gradient":4.5777},
+        "regions": {
+          "side": {"medianRgb":[137,142,144],"fineContrast":3.3873,"gradient":4.5613},
+          "pocket": {"medianRgb":[130,135,137],"fineContrast":3.8171,"gradient":5.1763}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"side","label":"扶手外侧1","sourceX":570,"sourceY":861},
+          {"x":128,"y":0,"region":"side","label":"扶手外侧2","sourceX":798,"sourceY":853},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧3","sourceX":1025,"sourceY":858},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧4","sourceX":570,"sourceY":1051},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧5","sourceX":1036,"sourceY":1082},
+          {"x":256,"y":128,"region":"pocket","label":"侧袋1","sourceX":787,"sourceY":1050}
+        ]
+      },
+      "WBG-Function (2)": {
+        "referenceFile": "assets/examples/Fabric/samples/falg/WBG-Function (2).png",
+        "sourceSha256": "3a1f47ada8df39ab97ede0569340f4db27b9576d1d0ff82fd86161951e585e0d",
+        "sheetPx": 384,
+        "anchor": "seat",
+        "referenceMedians": {"fineContrast":4.1862,"gradient":5.7012},
+        "regions": {
+          "back": {"medianRgb":[146.5,150.5,152.5],"fineContrast":3.9306,"gradient":5.3369},
+          "seat": {"medianRgb":[142.5,146.5,149],"fineContrast":4.1982,"gradient":5.7424},
+          "top": {"medianRgb":[153,157,160],"fineContrast":1.9679,"gradient":2.6791}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":75,"sourceY":549},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":228,"sourceY":544},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":120,"sourceY":816},
+          {"x":0,"y":128,"region":"back","label":"靠背4","sourceX":248,"sourceY":807},
+          {"x":128,"y":128,"region":"seat","label":"坐垫前立面1","sourceX":453,"sourceY":1393},
+          {"x":256,"y":128,"region":"seat","label":"坐垫前立面2","sourceX":703,"sourceY":1367},
+          {"x":0,"y":256,"region":"top","label":"坐面1","sourceX":488,"sourceY":1253}
+        ]
+      },
+      "AI场景图用": {
+        "referenceFile": "assets/examples/Fabric/samples/falg/AI场景图用.png",
+        "sourceSha256": "77c458d78db92de5ef6acc1b625936b989c74305ef4f84d909bb5d1d01cc799b",
+        "sheetPx": 384,
+        "anchor": "side",
+        "referenceMedians": {"fineContrast":3.0472,"gradient":4.1183},
+        "regions": {
+          "side": {"medianRgb":[140,144,144],"fineContrast":2.9999,"gradient":4.0656},
+          "pocket": {"medianRgb":[135,138,139],"fineContrast":3.3456,"gradient":4.5411}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"side","label":"扶手外侧1","sourceX":579,"sourceY":780},
+          {"x":128,"y":0,"region":"side","label":"扶手外侧2","sourceX":794,"sourceY":770},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧3","sourceX":1025,"sourceY":761},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧4","sourceX":567,"sourceY":955},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧5","sourceX":1015,"sourceY":997},
+          {"x":256,"y":128,"region":"pocket","label":"侧袋1","sourceX":766,"sourceY":947}
+        ]
+      }
+    }
+  },
+  "Fabric_麻布_faly_yellow_light_浅黄": {
+    "material": "Fabric_麻布",
+    "referenceSwatch": "faly",
+    "color": "浅黄",
+    "colorEnglish": "light yellow",
+    "referenceSet": "faly_yellow_light_浅黄",
+    "swatchSha256": "6b1541c716f762c64f87fbedfeec1fb99e418358dcd5ac82185ede4d136274f1",
+    "libraryRgb": [229,198,51],
+    "swatchMedianRgb": [230,200,51],
+    "swatchFile": "faly_yellow_light_浅黄_[RGB 229-198-51]_20260415.png",
+    "baseScale": 0.34,
+    "scaleSource": "family-start",
+    "canvasPx": 1600,
+    "referenceSku": null,
+    "referenceSamplePx": 128,
+    "pitchPx": {
+      "axis": "y",
+      "byView": {
+        "WBG-Front": {
+          "seat": 2.565
+        },
+        "WBG-Side": {
+          "side": 2.581
+        }
+      }
+    },
+    "weave": {
+      "WBG-Front": {
+        "seat": {"angleDeg":0.26,"normalPx":2.571,"verticalPx":2.571}
+      },
+      "WBG-Side": {
+        "side": {"angleDeg":-0.82,"normalPx":2.578,"verticalPx":2.579}
+      }
+    },
+    "lighting": {
+      "source": "current-product-photo",
+      "transferShadows": false,
+      "regionRgb": "diagnostic-only"
+    },
+    "views": {
+      "WBG-Angle-Main": {
+        "referenceFile": "assets/examples/Fabric/samples/faly/WBG-Angle-Main.png",
+        "sourceSha256": "7f20f358761a9fb3c795fac48da5acc2fcc993f8dd260a28110da69f23bf4298",
+        "sheetPx": 640,
+        "anchor": "seat",
+        "referenceMedians": {"fineContrast":1.396,"gradient":1.9925},
+        "regions": {
+          "back": {"medianRgb":[229.5,206,55.5],"fineContrast":1.2624,"gradient":1.7959},
+          "side": {"medianRgb":[192,154,36],"fineContrast":1.7934,"gradient":2.5777},
+          "seat": {"medianRgb":[225,200,54],"fineContrast":1.387,"gradient":1.9768},
+          "base": {"medianRgb":[224,198,52],"fineContrast":1.5123,"gradient":2.1471},
+          "arm": {"medianRgb":[222,195,50],"fineContrast":1.4996,"gradient":2.1197},
+          "top": {"medianRgb":[234,212,58],"fineContrast":0.6472,"gradient":0.9278}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":255,"sourceY":120},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":535,"sourceY":100},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":727,"sourceY":114},
+          {"x":384,"y":0,"region":"back","label":"靠背4","sourceX":299,"sourceY":356},
+          {"x":512,"y":0,"region":"back","label":"靠背5","sourceX":565,"sourceY":343},
+          {"x":0,"y":128,"region":"back","label":"靠背6","sourceX":792,"sourceY":333},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧1","sourceX":269,"sourceY":878},
+          {"x":256,"y":128,"region":"side","label":"扶手外侧2","sourceX":443,"sourceY":893},
+          {"x":384,"y":128,"region":"side","label":"扶手外侧3","sourceX":273,"sourceY":1116},
+          {"x":512,"y":128,"region":"seat","label":"坐垫前立面1","sourceX":798,"sourceY":957},
+          {"x":0,"y":256,"region":"seat","label":"坐垫前立面2","sourceX":990,"sourceY":925},
+          {"x":128,"y":256,"region":"seat","label":"坐垫前立面3","sourceX":1158,"sourceY":899},
+          {"x":256,"y":256,"region":"base","label":"底座1","sourceX":821,"sourceY":1144},
+          {"x":384,"y":256,"region":"base","label":"底座2","sourceX":1008,"sourceY":1133},
+          {"x":512,"y":256,"region":"base","label":"底座3","sourceX":1140,"sourceY":1203},
+          {"x":0,"y":384,"region":"arm","label":"扶手1","sourceX":641,"sourceY":1006},
+          {"x":128,"y":384,"region":"arm","label":"扶手2","sourceX":642,"sourceY":1256},
+          {"x":256,"y":384,"region":"top","label":"坐面1","sourceX":828,"sourceY":810}
+        ]
+      },
+      "WBG-Front": {
+        "referenceFile": "assets/examples/Fabric/samples/faly/WBG-Front.png",
+        "sourceSha256": "012548ae2a7d9f222a314f1c8862d5b4a7914dacd5714375e5865779e4442100",
+        "sheetPx": 640,
+        "anchor": "seat",
+        "referenceMedians": {"fineContrast":1.2902,"gradient":1.7734},
+        "regions": {
+          "back": {"medianRgb":[231,205,55.5],"fineContrast":1.1047,"gradient":1.528},
+          "seat": {"medianRgb":[227,197,52],"fineContrast":1.523,"gradient":2.1167},
+          "base": {"medianRgb":[225,195,51],"fineContrast":1.6334,"gradient":2.2552},
+          "arm": {"medianRgb":[225,194,49.5],"fineContrast":1.4251,"gradient":1.9657},
+          "top": {"medianRgb":[236,213,57],"fineContrast":0.6449,"gradient":0.8866}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":434,"sourceY":98},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":738,"sourceY":91},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":1035,"sourceY":73},
+          {"x":384,"y":0,"region":"back","label":"靠背4","sourceX":463,"sourceY":326},
+          {"x":512,"y":0,"region":"back","label":"靠背5","sourceX":710,"sourceY":351},
+          {"x":0,"y":128,"region":"back","label":"靠背6","sourceX":1048,"sourceY":321},
+          {"x":128,"y":128,"region":"seat","label":"坐垫前立面1","sourceX":540,"sourceY":990},
+          {"x":256,"y":128,"region":"seat","label":"坐垫前立面2","sourceX":755,"sourceY":990},
+          {"x":384,"y":128,"region":"seat","label":"坐垫前立面3","sourceX":951,"sourceY":990},
+          {"x":512,"y":128,"region":"base","label":"底座1","sourceX":548,"sourceY":1204},
+          {"x":0,"y":256,"region":"base","label":"底座2","sourceX":765,"sourceY":1276},
+          {"x":128,"y":256,"region":"base","label":"底座3","sourceX":955,"sourceY":1218},
+          {"x":256,"y":256,"region":"arm","label":"扶手1","sourceX":340,"sourceY":1022},
+          {"x":384,"y":256,"region":"arm","label":"扶手2","sourceX":1141,"sourceY":1297},
+          {"x":512,"y":256,"region":"top","label":"坐面1","sourceX":552,"sourceY":836},
+          {"x":0,"y":384,"region":"top","label":"坐面2","sourceX":753,"sourceY":829},
+          {"x":128,"y":384,"region":"top","label":"坐面3","sourceX":927,"sourceY":830}
+        ]
+      },
+      "WBG-Side": {
+        "referenceFile": "assets/examples/Fabric/samples/faly/WBG-Side.png",
+        "sourceSha256": "f79fecb38e0b72b34535f6f5b1393baa2dc7514eebb432a5802e53f822fc81be",
+        "sheetPx": 384,
+        "anchor": "side",
+        "referenceMedians": {"fineContrast":1.4759,"gradient":2.0228},
+        "regions": {
+          "side": {"medianRgb":[226.5,198,55.5],"fineContrast":1.5171,"gradient":2.0881},
+          "back": {"medianRgb":[236,216.5,65.5],"fineContrast":0.9941,"gradient":1.4012}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"side","label":"扶手外侧1","sourceX":475,"sourceY":938},
+          {"x":128,"y":0,"region":"side","label":"扶手外侧2","sourceX":807,"sourceY":920},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧3","sourceX":1198,"sourceY":924},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧4","sourceX":473,"sourceY":1200},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧5","sourceX":1157,"sourceY":1180},
+          {"x":256,"y":128,"region":"side","label":"扶手外侧6","sourceX":1290,"sourceY":1270},
+          {"x":0,"y":256,"region":"back","label":"靠背1","sourceX":240,"sourceY":113},
+          {"x":128,"y":256,"region":"back","label":"靠背2","sourceX":399,"sourceY":370}
+        ]
+      },
+      "WBG-Back": {
+        "referenceFile": "assets/examples/Fabric/samples/faly/WBG-Back.png",
+        "sourceSha256": "b9cdb9f5b67914451a9f97e6ec438a27bb8afa79d58d9ec7bfa6225a26d41ef0",
+        "sheetPx": 512,
+        "anchor": "base",
+        "referenceMedians": {"fineContrast":1.6877,"gradient":2.3346},
+        "regions": {
+          "back": {"medianRgb":[197.5,161,40],"fineContrast":2.0408,"gradient":2.8311},
+          "side": {"medianRgb":[193,156,39],"fineContrast":1.7636,"gradient":2.4462},
+          "base": {"medianRgb":[221.5,194.5,52.5],"fineContrast":1.5723,"gradient":2.1685},
+          "upper": {"medianRgb":[222,196.5,54.5],"fineContrast":1.4467,"gradient":2.0041},
+          "arm": {"medianRgb":[221.5,194.5,51.5],"fineContrast":1.4692,"gradient":2.0307}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":851,"sourceY":337},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":1130,"sourceY":354},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":805,"sourceY":573},
+          {"x":384,"y":0,"region":"back","label":"靠背4","sourceX":1060,"sourceY":533},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧1","sourceX":125,"sourceY":877},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧2","sourceX":291,"sourceY":937},
+          {"x":256,"y":128,"region":"side","label":"扶手外侧3","sourceX":178,"sourceY":1124},
+          {"x":384,"y":128,"region":"base","label":"底座1","sourceX":726,"sourceY":863},
+          {"x":0,"y":256,"region":"base","label":"底座2","sourceX":1032,"sourceY":869},
+          {"x":128,"y":256,"region":"base","label":"底座3","sourceX":773,"sourceY":1148},
+          {"x":256,"y":256,"region":"base","label":"底座4","sourceX":1063,"sourceY":1182},
+          {"x":384,"y":256,"region":"upper","label":"上沿1","sourceX":825,"sourceY":72},
+          {"x":0,"y":384,"region":"upper","label":"上沿2","sourceX":1108,"sourceY":70},
+          {"x":128,"y":384,"region":"arm","label":"扶手1","sourceX":530,"sourceY":945},
+          {"x":256,"y":384,"region":"arm","label":"扶手2","sourceX":521,"sourceY":1194}
+        ]
+      },
+      "Detail": {
+        "referenceFile": "assets/examples/Fabric/samples/faly/Detail.png",
+        "sourceSha256": "4bec5efb9d02473c7dedf81860d20dd2b98b7fbb0875e7418f5c88718c3769a9",
+        "sheetPx": 384,
+        "anchor": "base",
+        "referenceMedians": {"fineContrast":2.8558,"gradient":4.1388},
+        "regions": {
+          "back": {"medianRgb":[224,199,50.5],"fineContrast":2.3596,"gradient":3.4753},
+          "side": {"medianRgb":[225,196,51],"fineContrast":3.5234,"gradient":5.1064},
+          "base": {"medianRgb":[225.5,199,52.5],"fineContrast":2.9695,"gradient":4.2525},
+          "arm": {"medianRgb":[225,198,53],"fineContrast":2.4504,"gradient":3.5454},
+          "armfront": {"medianRgb":[222,193,48],"fineContrast":2.8168,"gradient":4.1073}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":111,"sourceY":220},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":465,"sourceY":298},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧1","sourceX":1005,"sourceY":302},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧2","sourceX":1290,"sourceY":392},
+          {"x":128,"y":128,"region":"base","label":"底座1","sourceX":914,"sourceY":932},
+          {"x":256,"y":128,"region":"base","label":"底座2","sourceX":1118,"sourceY":1239},
+          {"x":0,"y":256,"region":"arm","label":"扶手1","sourceX":1424,"sourceY":910},
+          {"x":128,"y":256,"region":"armfront","label":"扶手前端1","sourceX":603,"sourceY":1246}
+        ]
+      },
+      "WBG-Function (1)": {
+        "referenceFile": "assets/examples/Fabric/samples/faly/WBG-Function (1).png",
+        "sourceSha256": "588953832c12767a1ec9f5a7344a2a131573e32319717d47a15851e631490088",
+        "sheetPx": 384,
+        "anchor": "side",
+        "referenceMedians": {"fineContrast":0.9983,"gradient":1.3594},
+        "regions": {
+          "side": {"medianRgb":[226,198,55],"fineContrast":0.9972,"gradient":1.3593},
+          "pocket": {"medianRgb":[223,192,52],"fineContrast":1.1399,"gradient":1.5606}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"side","label":"扶手外侧1","sourceX":570,"sourceY":861},
+          {"x":128,"y":0,"region":"side","label":"扶手外侧2","sourceX":798,"sourceY":853},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧3","sourceX":1025,"sourceY":858},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧4","sourceX":570,"sourceY":1051},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧5","sourceX":1036,"sourceY":1082},
+          {"x":256,"y":128,"region":"pocket","label":"侧袋1","sourceX":787,"sourceY":1050}
+        ]
+      },
+      "WBG-Function (2)": {
+        "referenceFile": "assets/examples/Fabric/samples/faly/WBG-Function (2).png",
+        "sourceSha256": "8d4acf80149244d739ff4aaf0e8b6af91ffafb133a49b6436f04db9d31ed2b9e",
+        "sheetPx": 384,
+        "anchor": "seat",
+        "referenceMedians": {"fineContrast":1.035,"gradient":1.4038},
+        "regions": {
+          "back": {"medianRgb":[229.5,205.5,56.5],"fineContrast":1.0236,"gradient":1.3918},
+          "seat": {"medianRgb":[225.5,200,54],"fineContrast":1.1268,"gradient":1.5411},
+          "top": {"medianRgb":[233,212,58],"fineContrast":0.5485,"gradient":0.7574}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":75,"sourceY":549},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":228,"sourceY":544},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":120,"sourceY":816},
+          {"x":0,"y":128,"region":"back","label":"靠背4","sourceX":248,"sourceY":807},
+          {"x":128,"y":128,"region":"seat","label":"坐垫前立面1","sourceX":453,"sourceY":1393},
+          {"x":256,"y":128,"region":"seat","label":"坐垫前立面2","sourceX":703,"sourceY":1367},
+          {"x":0,"y":256,"region":"top","label":"坐面1","sourceX":488,"sourceY":1253}
+        ]
+      },
+      "AI场景图用": {
+        "referenceFile": "assets/examples/Fabric/samples/faly/AI场景图用.png",
+        "sourceSha256": "3682c3376f341e695a4b56eac16a46e36976c15b0fea9c70cdaae0c7ce3b68b7",
+        "sheetPx": 384,
+        "anchor": "side",
+        "referenceMedians": {"fineContrast":1.0103,"gradient":1.3845},
+        "regions": {
+          "side": {"medianRgb":[225,197,50],"fineContrast":1.0078,"gradient":1.3834},
+          "pocket": {"medianRgb":[222,192,48],"fineContrast":1.1086,"gradient":1.5263}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"side","label":"扶手外侧1","sourceX":579,"sourceY":780},
+          {"x":128,"y":0,"region":"side","label":"扶手外侧2","sourceX":794,"sourceY":770},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧3","sourceX":1025,"sourceY":761},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧4","sourceX":567,"sourceY":955},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧5","sourceX":1015,"sourceY":997},
+          {"x":256,"y":128,"region":"pocket","label":"侧袋1","sourceX":766,"sourceY":947}
+        ]
+      }
+    }
+  },
+  "Fabric_麻布_fata_taupe_灰褐": {
+    "material": "Fabric_麻布",
+    "referenceSwatch": "fata",
+    "color": "灰褐",
+    "colorEnglish": "taupe",
+    "referenceSet": "fata_taupe_灰褐",
+    "swatchSha256": "3a69309e8c051d8fa1c069b4443096c8559477f1e877130f2ff978f48c08b72b",
+    "libraryRgb": [135,127,123],
+    "swatchMedianRgb": [135,128,123],
+    "swatchFile": "fata_taupe_灰褐_[RGB 135-127-123]_20260415.png",
+    "baseScale": 0.34,
+    "scaleSource": "family-start",
+    "canvasPx": 1600,
+    "referenceSku": null,
+    "referenceSamplePx": 128,
+    "pitchPx": {
+      "axis": "y",
+      "byView": {
+        "WBG-Front": {
+          "seat": 2.55
+        },
+        "WBG-Side": {
+          "side": 2.581
+        }
+      }
+    },
+    "weave": {
+      "WBG-Front": {
+        "seat": {"angleDeg":0.26,"normalPx":2.563,"verticalPx":2.563}
+      },
+      "WBG-Side": {
+        "side": {"angleDeg":-0.76,"normalPx":2.58,"verticalPx":2.58}
+      }
+    },
+    "lighting": {
+      "source": "current-product-photo",
+      "transferShadows": false,
+      "regionRgb": "diagnostic-only"
+    },
+    "views": {
+      "WBG-Angle-Main": {
+        "referenceFile": "assets/examples/Fabric/samples/fata/WBG-Angle-Main.png",
+        "sourceSha256": "a4a2cdf2a8e7d13413d8a2c669bd8beb7bc45c78296467017e50274c51dea0e6",
+        "sheetPx": 640,
+        "anchor": "seat",
+        "referenceMedians": {"fineContrast":7.1232,"gradient":10.3562},
+        "regions": {
+          "back": {"medianRgb":[141,134,130],"fineContrast":8.1013,"gradient":11.8686},
+          "side": {"medianRgb":[102,96,93],"fineContrast":4.0668,"gradient":5.8157},
+          "seat": {"medianRgb":[139,132,128],"fineContrast":8.3702,"gradient":12.4121},
+          "base": {"medianRgb":[133,126,122],"fineContrast":6.5452,"gradient":9.304},
+          "arm": {"medianRgb":[133,125.5,121.5],"fineContrast":5.4056,"gradient":7.9335},
+          "top": {"medianRgb":[157,149,144],"fineContrast":3.3612,"gradient":4.7788}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":255,"sourceY":120},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":535,"sourceY":100},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":727,"sourceY":114},
+          {"x":384,"y":0,"region":"back","label":"靠背4","sourceX":299,"sourceY":356},
+          {"x":512,"y":0,"region":"back","label":"靠背5","sourceX":565,"sourceY":343},
+          {"x":0,"y":128,"region":"back","label":"靠背6","sourceX":792,"sourceY":333},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧1","sourceX":269,"sourceY":878},
+          {"x":256,"y":128,"region":"side","label":"扶手外侧2","sourceX":443,"sourceY":893},
+          {"x":384,"y":128,"region":"side","label":"扶手外侧3","sourceX":273,"sourceY":1116},
+          {"x":512,"y":128,"region":"seat","label":"坐垫前立面1","sourceX":798,"sourceY":957},
+          {"x":0,"y":256,"region":"seat","label":"坐垫前立面2","sourceX":990,"sourceY":925},
+          {"x":128,"y":256,"region":"seat","label":"坐垫前立面3","sourceX":1158,"sourceY":899},
+          {"x":256,"y":256,"region":"base","label":"底座1","sourceX":821,"sourceY":1144},
+          {"x":384,"y":256,"region":"base","label":"底座2","sourceX":1008,"sourceY":1133},
+          {"x":512,"y":256,"region":"base","label":"底座3","sourceX":1140,"sourceY":1203},
+          {"x":0,"y":384,"region":"arm","label":"扶手1","sourceX":641,"sourceY":1006},
+          {"x":128,"y":384,"region":"arm","label":"扶手2","sourceX":642,"sourceY":1256},
+          {"x":256,"y":384,"region":"top","label":"坐面1","sourceX":828,"sourceY":810}
+        ]
+      },
+      "WBG-Front": {
+        "referenceFile": "assets/examples/Fabric/samples/fata/WBG-Front.png",
+        "sourceSha256": "f906dd23d08ae5332ba77b8aa2b571d723d3d8a3186d86a1ffb59b8faf2d044f",
+        "sheetPx": 640,
+        "anchor": "seat",
+        "referenceMedians": {"fineContrast":6.5589,"gradient":9.2732},
+        "regions": {
+          "back": {"medianRgb":[140,132,128],"fineContrast":6.8989,"gradient":9.7127},
+          "seat": {"medianRgb":[136,129,125],"fineContrast":7.4375,"gradient":10.5341},
+          "base": {"medianRgb":[134,126,122],"fineContrast":4.8304,"gradient":6.6117},
+          "arm": {"medianRgb":[132.5,125,121],"fineContrast":4.7422,"gradient":6.555},
+          "top": {"medianRgb":[141,133,129],"fineContrast":3.5199,"gradient":4.798}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":434,"sourceY":98},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":738,"sourceY":91},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":1035,"sourceY":73},
+          {"x":384,"y":0,"region":"back","label":"靠背4","sourceX":463,"sourceY":326},
+          {"x":512,"y":0,"region":"back","label":"靠背5","sourceX":710,"sourceY":351},
+          {"x":0,"y":128,"region":"back","label":"靠背6","sourceX":1048,"sourceY":321},
+          {"x":128,"y":128,"region":"seat","label":"坐垫前立面1","sourceX":540,"sourceY":990},
+          {"x":256,"y":128,"region":"seat","label":"坐垫前立面2","sourceX":755,"sourceY":990},
+          {"x":384,"y":128,"region":"seat","label":"坐垫前立面3","sourceX":951,"sourceY":990},
+          {"x":512,"y":128,"region":"base","label":"底座1","sourceX":548,"sourceY":1204},
+          {"x":0,"y":256,"region":"base","label":"底座2","sourceX":765,"sourceY":1276},
+          {"x":128,"y":256,"region":"base","label":"底座3","sourceX":955,"sourceY":1218},
+          {"x":256,"y":256,"region":"arm","label":"扶手1","sourceX":340,"sourceY":1022},
+          {"x":384,"y":256,"region":"arm","label":"扶手2","sourceX":1141,"sourceY":1297},
+          {"x":512,"y":256,"region":"top","label":"坐面1","sourceX":552,"sourceY":836},
+          {"x":0,"y":384,"region":"top","label":"坐面2","sourceX":753,"sourceY":829},
+          {"x":128,"y":384,"region":"top","label":"坐面3","sourceX":927,"sourceY":830}
+        ]
+      },
+      "WBG-Side": {
+        "referenceFile": "assets/examples/Fabric/samples/fata/WBG-Side.png",
+        "sourceSha256": "d0c2a6fca5af3412accb0ee32c06a9d2ab77c6b711eb50026f0ab97eebae7112",
+        "sheetPx": 384,
+        "anchor": "side",
+        "referenceMedians": {"fineContrast":8.4964,"gradient":11.9107},
+        "regions": {
+          "side": {"medianRgb":[135,128,124],"fineContrast":8.5539,"gradient":12.0008},
+          "back": {"medianRgb":[142,134.5,130.5],"fineContrast":7.7313,"gradient":11.1922}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"side","label":"扶手外侧1","sourceX":475,"sourceY":938},
+          {"x":128,"y":0,"region":"side","label":"扶手外侧2","sourceX":807,"sourceY":920},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧3","sourceX":1198,"sourceY":924},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧4","sourceX":473,"sourceY":1200},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧5","sourceX":1157,"sourceY":1180},
+          {"x":256,"y":128,"region":"side","label":"扶手外侧6","sourceX":1290,"sourceY":1270},
+          {"x":0,"y":256,"region":"back","label":"靠背1","sourceX":240,"sourceY":113},
+          {"x":128,"y":256,"region":"back","label":"靠背2","sourceX":399,"sourceY":370}
+        ]
+      },
+      "WBG-Back": {
+        "referenceFile": "assets/examples/Fabric/samples/fata/WBG-Back.png",
+        "sourceSha256": "6f275005629111f54452c607c93e420b3254e5b832fa2851ac39968ca1cf30da",
+        "sheetPx": 512,
+        "anchor": "base",
+        "referenceMedians": {"fineContrast":7.1053,"gradient":9.8796},
+        "regions": {
+          "back": {"medianRgb":[110,104,101],"fineContrast":5.7235,"gradient":8.1746},
+          "side": {"medianRgb":[105,99,96],"fineContrast":4.2036,"gradient":5.8438},
+          "base": {"medianRgb":[134,127,124],"fineContrast":7.8419,"gradient":11.1515},
+          "upper": {"medianRgb":[135.5,128.5,125],"fineContrast":8.3124,"gradient":11.8968},
+          "arm": {"medianRgb":[134,127,123.5],"fineContrast":7.1944,"gradient":10.0089}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":851,"sourceY":337},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":1130,"sourceY":354},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":805,"sourceY":573},
+          {"x":384,"y":0,"region":"back","label":"靠背4","sourceX":1060,"sourceY":533},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧1","sourceX":125,"sourceY":877},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧2","sourceX":291,"sourceY":937},
+          {"x":256,"y":128,"region":"side","label":"扶手外侧3","sourceX":178,"sourceY":1124},
+          {"x":384,"y":128,"region":"base","label":"底座1","sourceX":726,"sourceY":863},
+          {"x":0,"y":256,"region":"base","label":"底座2","sourceX":1032,"sourceY":869},
+          {"x":128,"y":256,"region":"base","label":"底座3","sourceX":773,"sourceY":1148},
+          {"x":256,"y":256,"region":"base","label":"底座4","sourceX":1063,"sourceY":1182},
+          {"x":384,"y":256,"region":"upper","label":"上沿1","sourceX":825,"sourceY":72},
+          {"x":0,"y":384,"region":"upper","label":"上沿2","sourceX":1108,"sourceY":70},
+          {"x":128,"y":384,"region":"arm","label":"扶手1","sourceX":530,"sourceY":945},
+          {"x":256,"y":384,"region":"arm","label":"扶手2","sourceX":521,"sourceY":1194}
+        ]
+      },
+      "Detail": {
+        "referenceFile": "assets/examples/Fabric/samples/fata/Detail.png",
+        "sourceSha256": "929728be43c45244a40e869925a0012ac2ce72e5506795281b7bc941039fa67d",
+        "sheetPx": 384,
+        "anchor": "base",
+        "referenceMedians": {"fineContrast":10.2269,"gradient":14.9389},
+        "regions": {
+          "back": {"medianRgb":[134,126,122],"fineContrast":8.7866,"gradient":13.2995},
+          "side": {"medianRgb":[130.5,123.5,119.5],"fineContrast":10.7727,"gradient":15.7439},
+          "base": {"medianRgb":[125,118.5,115],"fineContrast":12.6061,"gradient":18.1437},
+          "arm": {"medianRgb":[123,116,113],"fineContrast":8.0408,"gradient":11.8293},
+          "armfront": {"medianRgb":[128,121,118],"fineContrast":9.6856,"gradient":14.1855}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":111,"sourceY":220},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":465,"sourceY":298},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧1","sourceX":1005,"sourceY":302},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧2","sourceX":1290,"sourceY":392},
+          {"x":128,"y":128,"region":"base","label":"底座1","sourceX":914,"sourceY":932},
+          {"x":256,"y":128,"region":"base","label":"底座2","sourceX":1118,"sourceY":1239},
+          {"x":0,"y":256,"region":"arm","label":"扶手1","sourceX":1424,"sourceY":910},
+          {"x":128,"y":256,"region":"armfront","label":"扶手前端1","sourceX":603,"sourceY":1246}
+        ]
+      },
+      "WBG-Function (1)": {
+        "referenceFile": "assets/examples/Fabric/samples/fata/WBG-Function (1).png",
+        "sourceSha256": "f3f14ecf6958976b427bd6869b2990b0e98eee6dc29acd091c300705ff78aea0",
+        "sheetPx": 384,
+        "anchor": "side",
+        "referenceMedians": {"fineContrast":5.0909,"gradient":6.9834},
+        "regions": {
+          "side": {"medianRgb":[136,128,125],"fineContrast":5.0409,"gradient":6.9202},
+          "pocket": {"medianRgb":[130,123,119],"fineContrast":5.141,"gradient":7.0466}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"side","label":"扶手外侧1","sourceX":570,"sourceY":861},
+          {"x":128,"y":0,"region":"side","label":"扶手外侧2","sourceX":798,"sourceY":853},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧3","sourceX":1025,"sourceY":858},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧4","sourceX":570,"sourceY":1051},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧5","sourceX":1036,"sourceY":1082},
+          {"x":256,"y":128,"region":"pocket","label":"侧袋1","sourceX":787,"sourceY":1050}
+        ]
+      },
+      "WBG-Function (2)": {
+        "referenceFile": "assets/examples/Fabric/samples/fata/WBG-Function (2).png",
+        "sourceSha256": "3027d3646876f55443039d80d3fb2ca37e24053c0eff72a3d60a69443cbd13cf",
+        "sheetPx": 384,
+        "anchor": "seat",
+        "referenceMedians": {"fineContrast":5.9696,"gradient":8.4056},
+        "regions": {
+          "back": {"medianRgb":[142,134,130.5],"fineContrast":6.0423,"gradient":8.415},
+          "seat": {"medianRgb":[139,131.5,128],"fineContrast":6.0572,"gradient":8.5245},
+          "top": {"medianRgb":[157,148,144],"fineContrast":2.7104,"gradient":3.7}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":75,"sourceY":549},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":228,"sourceY":544},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":120,"sourceY":816},
+          {"x":0,"y":128,"region":"back","label":"靠背4","sourceX":248,"sourceY":807},
+          {"x":128,"y":128,"region":"seat","label":"坐垫前立面1","sourceX":453,"sourceY":1393},
+          {"x":256,"y":128,"region":"seat","label":"坐垫前立面2","sourceX":703,"sourceY":1367},
+          {"x":0,"y":256,"region":"top","label":"坐面1","sourceX":488,"sourceY":1253}
+        ]
+      },
+      "AI场景图用": {
+        "referenceFile": "assets/examples/Fabric/samples/fata/AI场景图用.png",
+        "sourceSha256": "4d2fc851a3134024886dc04660e5ed91faa386ae91d29c0cc963489220a94c3c",
+        "sheetPx": 384,
+        "anchor": "side",
+        "referenceMedians": {"fineContrast":4.0127,"gradient":5.4572},
+        "regions": {
+          "side": {"medianRgb":[134,126,123],"fineContrast":3.9871,"gradient":5.4166},
+          "pocket": {"medianRgb":[129,122,118],"fineContrast":4.0443,"gradient":5.5057}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"side","label":"扶手外侧1","sourceX":579,"sourceY":780},
+          {"x":128,"y":0,"region":"side","label":"扶手外侧2","sourceX":794,"sourceY":770},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧3","sourceX":1025,"sourceY":761},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧4","sourceX":567,"sourceY":955},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧5","sourceX":1015,"sourceY":997},
+          {"x":256,"y":128,"region":"pocket","label":"侧袋1","sourceX":766,"sourceY":947}
+        ]
+      }
+    }
+  },
+  "Fabric_麻布_fawh_white_白": {
+    "material": "Fabric_麻布",
+    "referenceSwatch": "fawh",
+    "color": "白",
+    "colorEnglish": "white",
+    "referenceSet": "fawh_white_白",
+    "aliases": [
+      "Fabric_麻布_fawh_white_白(电竞椅)"
+    ],
+    "swatchSha256": "50c45ccdedceb5ab93cf43d0c018c963024414f11c0076dedaa80e22005908d6",
+    "libraryRgb": [243,244,244],
+    "swatchMedianRgb": [243,243,243],
+    "swatchFile": "fawh_white_白(电竞椅)_[RGB 243-244-244]_20260415.png",
+    "baseScale": 0.34,
+    "scaleSource": "family-start",
+    "canvasPx": 1600,
+    "referenceSku": null,
+    "referenceSamplePx": 128,
+    "pitchPx": {
+      "axis": "y",
+      "byView": {
+        "WBG-Front": {
+          "seat": 2.565
+        },
+        "WBG-Side": {
+          "side": 2.581
+        }
+      }
+    },
+    "weave": {
+      "WBG-Front": {
+        "seat": {"angleDeg":0.28,"normalPx":2.566,"verticalPx":2.566}
+      },
+      "WBG-Side": {
+        "side": {"angleDeg":-0.82,"normalPx":2.579,"verticalPx":2.58}
+      }
+    },
+    "lighting": {
+      "source": "current-product-photo",
+      "transferShadows": false,
+      "regionRgb": "diagnostic-only"
+    },
+    "views": {
+      "WBG-Angle-Main": {
+        "referenceFile": "assets/examples/Fabric/samples/fawh/WBG-Angle-Main.png",
+        "sourceSha256": "abe8bce80601f9539e4c801509a34111f409c717322a256a16dfd02284faf41d",
+        "sheetPx": 640,
+        "anchor": "seat",
+        "referenceMedians": {"fineContrast":0.788,"gradient":1.1136},
+        "regions": {
+          "back": {"medianRgb":[232.5,232.5,232.5],"fineContrast":0.6697,"gradient":0.9485},
+          "side": {"medianRgb":[200,201,201],"fineContrast":1.2189,"gradient":1.7475},
+          "seat": {"medianRgb":[229,229,229],"fineContrast":0.765,"gradient":1.0822},
+          "base": {"medianRgb":[227,228,228],"fineContrast":0.8457,"gradient":1.1874},
+          "arm": {"medianRgb":[226,226,226],"fineContrast":0.8652,"gradient":1.2143},
+          "top": {"medianRgb":[236,236,236],"fineContrast":0.3424,"gradient":0.4921}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":255,"sourceY":120},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":535,"sourceY":100},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":727,"sourceY":114},
+          {"x":384,"y":0,"region":"back","label":"靠背4","sourceX":299,"sourceY":356},
+          {"x":512,"y":0,"region":"back","label":"靠背5","sourceX":565,"sourceY":343},
+          {"x":0,"y":128,"region":"back","label":"靠背6","sourceX":792,"sourceY":333},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧1","sourceX":269,"sourceY":878},
+          {"x":256,"y":128,"region":"side","label":"扶手外侧2","sourceX":443,"sourceY":893},
+          {"x":384,"y":128,"region":"side","label":"扶手外侧3","sourceX":273,"sourceY":1116},
+          {"x":512,"y":128,"region":"seat","label":"坐垫前立面1","sourceX":798,"sourceY":957},
+          {"x":0,"y":256,"region":"seat","label":"坐垫前立面2","sourceX":990,"sourceY":925},
+          {"x":128,"y":256,"region":"seat","label":"坐垫前立面3","sourceX":1158,"sourceY":899},
+          {"x":256,"y":256,"region":"base","label":"底座1","sourceX":821,"sourceY":1144},
+          {"x":384,"y":256,"region":"base","label":"底座2","sourceX":1008,"sourceY":1133},
+          {"x":512,"y":256,"region":"base","label":"底座3","sourceX":1140,"sourceY":1203},
+          {"x":0,"y":384,"region":"arm","label":"扶手1","sourceX":641,"sourceY":1006},
+          {"x":128,"y":384,"region":"arm","label":"扶手2","sourceX":642,"sourceY":1256},
+          {"x":256,"y":384,"region":"top","label":"坐面1","sourceX":828,"sourceY":810}
+        ]
+      },
+      "WBG-Front": {
+        "referenceFile": "assets/examples/Fabric/samples/fawh/WBG-Front.png",
+        "sourceSha256": "fc2e1daa3daec0da4153935e283d4a0a6efcd55fc31977ac0a194a6ffa495964",
+        "sheetPx": 640,
+        "anchor": "seat",
+        "referenceMedians": {"fineContrast":0.6683,"gradient":0.9186},
+        "regions": {
+          "back": {"medianRgb":[232.5,232.5,232.5],"fineContrast":0.6032,"gradient":0.8348},
+          "seat": {"medianRgb":[228,228,228],"fineContrast":0.8087,"gradient":1.1202},
+          "base": {"medianRgb":[227,227,227],"fineContrast":0.8558,"gradient":1.1781},
+          "arm": {"medianRgb":[226.5,226.5,226.5],"fineContrast":0.79,"gradient":1.0871},
+          "top": {"medianRgb":[237,237,237],"fineContrast":0.3522,"gradient":0.4911}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":434,"sourceY":98},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":738,"sourceY":91},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":1035,"sourceY":73},
+          {"x":384,"y":0,"region":"back","label":"靠背4","sourceX":463,"sourceY":326},
+          {"x":512,"y":0,"region":"back","label":"靠背5","sourceX":710,"sourceY":351},
+          {"x":0,"y":128,"region":"back","label":"靠背6","sourceX":1048,"sourceY":321},
+          {"x":128,"y":128,"region":"seat","label":"坐垫前立面1","sourceX":540,"sourceY":990},
+          {"x":256,"y":128,"region":"seat","label":"坐垫前立面2","sourceX":755,"sourceY":990},
+          {"x":384,"y":128,"region":"seat","label":"坐垫前立面3","sourceX":951,"sourceY":990},
+          {"x":512,"y":128,"region":"base","label":"底座1","sourceX":548,"sourceY":1204},
+          {"x":0,"y":256,"region":"base","label":"底座2","sourceX":765,"sourceY":1276},
+          {"x":128,"y":256,"region":"base","label":"底座3","sourceX":955,"sourceY":1218},
+          {"x":256,"y":256,"region":"arm","label":"扶手1","sourceX":340,"sourceY":1022},
+          {"x":384,"y":256,"region":"arm","label":"扶手2","sourceX":1141,"sourceY":1297},
+          {"x":512,"y":256,"region":"top","label":"坐面1","sourceX":552,"sourceY":836},
+          {"x":0,"y":384,"region":"top","label":"坐面2","sourceX":753,"sourceY":829},
+          {"x":128,"y":384,"region":"top","label":"坐面3","sourceX":927,"sourceY":830}
+        ]
+      },
+      "WBG-Side": {
+        "referenceFile": "assets/examples/Fabric/samples/fawh/WBG-Side.png",
+        "sourceSha256": "8447ac0b0566022e690d8e22df046a82910a2ab674b9483b2040076459c9dd27",
+        "sheetPx": 384,
+        "anchor": "side",
+        "referenceMedians": {"fineContrast":0.8585,"gradient":1.1769},
+        "regions": {
+          "side": {"medianRgb":[225,225,225],"fineContrast":0.8806,"gradient":1.2107},
+          "back": {"medianRgb":[235,235,235],"fineContrast":0.5791,"gradient":0.8221}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"side","label":"扶手外侧1","sourceX":475,"sourceY":938},
+          {"x":128,"y":0,"region":"side","label":"扶手外侧2","sourceX":807,"sourceY":920},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧3","sourceX":1198,"sourceY":924},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧4","sourceX":473,"sourceY":1200},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧5","sourceX":1157,"sourceY":1180},
+          {"x":256,"y":128,"region":"side","label":"扶手外侧6","sourceX":1290,"sourceY":1270},
+          {"x":0,"y":256,"region":"back","label":"靠背1","sourceX":240,"sourceY":113},
+          {"x":128,"y":256,"region":"back","label":"靠背2","sourceX":399,"sourceY":370}
+        ]
+      },
+      "WBG-Back": {
+        "referenceFile": "assets/examples/Fabric/samples/fawh/WBG-Back.png",
+        "sourceSha256": "99a7e13a68ea2f3c64f159ad13caf025668b9d1ff6ddd53c5eb5140e07c1e815",
+        "sheetPx": 512,
+        "anchor": "base",
+        "referenceMedians": {"fineContrast":0.9639,"gradient":1.3256},
+        "regions": {
+          "back": {"medianRgb":[204,204,204],"fineContrast":1.3454,"gradient":1.8548},
+          "side": {"medianRgb":[200,201,201],"fineContrast":1.2087,"gradient":1.687},
+          "base": {"medianRgb":[224.5,225,225],"fineContrast":0.8927,"gradient":1.2266},
+          "upper": {"medianRgb":[225,225.5,225.5],"fineContrast":0.8574,"gradient":1.1814},
+          "arm": {"medianRgb":[224.5,225,225],"fineContrast":0.8737,"gradient":1.1995}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":851,"sourceY":337},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":1130,"sourceY":354},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":805,"sourceY":573},
+          {"x":384,"y":0,"region":"back","label":"靠背4","sourceX":1060,"sourceY":533},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧1","sourceX":125,"sourceY":877},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧2","sourceX":291,"sourceY":937},
+          {"x":256,"y":128,"region":"side","label":"扶手外侧3","sourceX":178,"sourceY":1124},
+          {"x":384,"y":128,"region":"base","label":"底座1","sourceX":726,"sourceY":863},
+          {"x":0,"y":256,"region":"base","label":"底座2","sourceX":1032,"sourceY":869},
+          {"x":128,"y":256,"region":"base","label":"底座3","sourceX":773,"sourceY":1148},
+          {"x":256,"y":256,"region":"base","label":"底座4","sourceX":1063,"sourceY":1182},
+          {"x":384,"y":256,"region":"upper","label":"上沿1","sourceX":825,"sourceY":72},
+          {"x":0,"y":384,"region":"upper","label":"上沿2","sourceX":1108,"sourceY":70},
+          {"x":128,"y":384,"region":"arm","label":"扶手1","sourceX":530,"sourceY":945},
+          {"x":256,"y":384,"region":"arm","label":"扶手2","sourceX":521,"sourceY":1194}
+        ]
+      },
+      "Detail": {
+        "referenceFile": "assets/examples/Fabric/samples/fawh/Detail.png",
+        "sourceSha256": "81ed02d768341604a1bc495ddf965ea1a6a49ebf7a869400fe86602b512ce111",
+        "sheetPx": 384,
+        "anchor": "base",
+        "referenceMedians": {"fineContrast":1.4674,"gradient":2.1107},
+        "regions": {
+          "back": {"medianRgb":[228,229,229],"fineContrast":1.2052,"gradient":1.7611},
+          "side": {"medianRgb":[225,225.5,225.5],"fineContrast":1.7461,"gradient":2.5006},
+          "base": {"medianRgb":[226.5,227,227],"fineContrast":1.6094,"gradient":2.2804},
+          "arm": {"medianRgb":[226,227,227],"fineContrast":1.2722,"gradient":1.827},
+          "armfront": {"medianRgb":[220,221,221],"fineContrast":1.3742,"gradient":1.9862}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":111,"sourceY":220},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":465,"sourceY":298},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧1","sourceX":1005,"sourceY":302},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧2","sourceX":1290,"sourceY":392},
+          {"x":128,"y":128,"region":"base","label":"底座1","sourceX":914,"sourceY":932},
+          {"x":256,"y":128,"region":"base","label":"底座2","sourceX":1118,"sourceY":1239},
+          {"x":0,"y":256,"region":"arm","label":"扶手1","sourceX":1424,"sourceY":910},
+          {"x":128,"y":256,"region":"armfront","label":"扶手前端1","sourceX":603,"sourceY":1246}
+        ]
+      },
+      "WBG-Function (1)": {
+        "referenceFile": "assets/examples/Fabric/samples/fawh/WBG-Function (1).png",
+        "sourceSha256": "8584d2f15e1a0e39aea14eb10d8d1108d71e4ecfd8a2fd5d2580ba8af0606315",
+        "sheetPx": 384,
+        "anchor": "side",
+        "referenceMedians": {"fineContrast":0.6017,"gradient":0.8187},
+        "regions": {
+          "side": {"medianRgb":[225,225,225],"fineContrast":0.5975,"gradient":0.814},
+          "pocket": {"medianRgb":[222,222,222],"fineContrast":0.6916,"gradient":0.9419}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"side","label":"扶手外侧1","sourceX":570,"sourceY":861},
+          {"x":128,"y":0,"region":"side","label":"扶手外侧2","sourceX":798,"sourceY":853},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧3","sourceX":1025,"sourceY":858},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧4","sourceX":570,"sourceY":1051},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧5","sourceX":1036,"sourceY":1082},
+          {"x":256,"y":128,"region":"pocket","label":"侧袋1","sourceX":787,"sourceY":1050}
+        ]
+      },
+      "WBG-Function (2)": {
+        "referenceFile": "assets/examples/Fabric/samples/fawh/WBG-Function (2).png",
+        "sourceSha256": "fffea0b129441e1dfcfa5218b3b5d48d26858551de95f94cea31f190e8c7ad80",
+        "sheetPx": 384,
+        "anchor": "seat",
+        "referenceMedians": {"fineContrast":0.5508,"gradient":0.746},
+        "regions": {
+          "back": {"medianRgb":[232,232,232],"fineContrast":0.5487,"gradient":0.7454},
+          "seat": {"medianRgb":[228.5,228.5,228.5],"fineContrast":0.6374,"gradient":0.8697},
+          "top": {"medianRgb":[236,236,236],"fineContrast":0.2967,"gradient":0.4157}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":75,"sourceY":549},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":228,"sourceY":544},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":120,"sourceY":816},
+          {"x":0,"y":128,"region":"back","label":"靠背4","sourceX":248,"sourceY":807},
+          {"x":128,"y":128,"region":"seat","label":"坐垫前立面1","sourceX":453,"sourceY":1393},
+          {"x":256,"y":128,"region":"seat","label":"坐垫前立面2","sourceX":703,"sourceY":1367},
+          {"x":0,"y":256,"region":"top","label":"坐面1","sourceX":488,"sourceY":1253}
+        ]
+      },
+      "AI场景图用": {
+        "referenceFile": "assets/examples/Fabric/samples/fawh/AI场景图用.png",
+        "sourceSha256": "8ab20d43b5cf5a6a7ad24b83732da9fc0201e355ccc81d2c18b081ca76c40426",
+        "sheetPx": 384,
+        "anchor": "side",
+        "referenceMedians": {"fineContrast":0.5988,"gradient":0.8124},
+        "regions": {
+          "side": {"medianRgb":[225,225,225],"fineContrast":0.5904,"gradient":0.8022},
+          "pocket": {"medianRgb":[222,223,223],"fineContrast":0.6615,"gradient":0.8996}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"side","label":"扶手外侧1","sourceX":579,"sourceY":780},
+          {"x":128,"y":0,"region":"side","label":"扶手外侧2","sourceX":794,"sourceY":770},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧3","sourceX":1025,"sourceY":761},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧4","sourceX":567,"sourceY":955},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧5","sourceX":1015,"sourceY":997},
+          {"x":256,"y":128,"region":"pocket","label":"侧袋1","sourceX":766,"sourceY":947}
+        ]
+      }
+    }
+  },
+  "Fabric_麻布_fawi_wine red_酒红": {
+    "material": "Fabric_麻布",
+    "referenceSwatch": "fawi",
+    "color": "酒红",
+    "colorEnglish": "wine red",
+    "referenceSet": "fawi_wine red_酒红",
+    "swatchSha256": "f65b58d3cfa512185cb8e4b75babd9d66006dcde8d135499c8d255eb19da70b2",
+    "libraryRgb": [129,64,74],
+    "swatchMedianRgb": [127,63,73],
+    "swatchFile": "fawi_wine red_酒红_[RGB 129-64-74]_20260415.png",
+    "baseScale": 0.34,
+    "scaleSource": "family-start",
+    "canvasPx": 1600,
+    "referenceSku": null,
+    "referenceSamplePx": 128,
+    "pitchPx": {
+      "axis": "y",
+      "byView": {
+        "WBG-Front": {
+          "seat": 2.545
+        },
+        "WBG-Side": {
+          "side": 2.575
+        }
+      }
+    },
+    "weave": {
+      "WBG-Front": {
+        "seat": {"angleDeg":0.36,"normalPx":2.56,"verticalPx":2.56}
+      },
+      "WBG-Side": {
+        "side": {"angleDeg":-0.87,"normalPx":2.579,"verticalPx":2.579}
+      }
+    },
+    "lighting": {
+      "source": "current-product-photo",
+      "transferShadows": false,
+      "regionRgb": "diagnostic-only"
+    },
+    "views": {
+      "WBG-Angle-Main": {
+        "referenceFile": "assets/examples/Fabric/samples/fawi/WBG-Angle-Main.png",
+        "sourceSha256": "fb86b499429bdd87eeea513466eb31df1f31b7abc15dced82c193873ac84f7d2",
+        "sheetPx": 640,
+        "anchor": "seat",
+        "referenceMedians": {"fineContrast":13.6703,"gradient":19.1728},
+        "regions": {
+          "back": {"medianRgb":[140.5,68,79],"fineContrast":13.077,"gradient":18.4108},
+          "side": {"medianRgb":[93,46,52],"fineContrast":9.7884,"gradient":13.9664},
+          "seat": {"medianRgb":[137,67,78],"fineContrast":14.0769,"gradient":19.9089},
+          "base": {"medianRgb":[132,65,75],"fineContrast":15.1706,"gradient":21.3268},
+          "arm": {"medianRgb":[127.5,61.5,71],"fineContrast":14.0727,"gradient":19.7813},
+          "top": {"medianRgb":[149,73,84],"fineContrast":7.6395,"gradient":10.7376}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":255,"sourceY":120},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":535,"sourceY":100},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":727,"sourceY":114},
+          {"x":384,"y":0,"region":"back","label":"靠背4","sourceX":299,"sourceY":356},
+          {"x":512,"y":0,"region":"back","label":"靠背5","sourceX":565,"sourceY":343},
+          {"x":0,"y":128,"region":"back","label":"靠背6","sourceX":792,"sourceY":333},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧1","sourceX":269,"sourceY":878},
+          {"x":256,"y":128,"region":"side","label":"扶手外侧2","sourceX":443,"sourceY":893},
+          {"x":384,"y":128,"region":"side","label":"扶手外侧3","sourceX":273,"sourceY":1116},
+          {"x":512,"y":128,"region":"seat","label":"坐垫前立面1","sourceX":798,"sourceY":957},
+          {"x":0,"y":256,"region":"seat","label":"坐垫前立面2","sourceX":990,"sourceY":925},
+          {"x":128,"y":256,"region":"seat","label":"坐垫前立面3","sourceX":1158,"sourceY":899},
+          {"x":256,"y":256,"region":"base","label":"底座1","sourceX":821,"sourceY":1144},
+          {"x":384,"y":256,"region":"base","label":"底座2","sourceX":1008,"sourceY":1133},
+          {"x":512,"y":256,"region":"base","label":"底座3","sourceX":1140,"sourceY":1203},
+          {"x":0,"y":384,"region":"arm","label":"扶手1","sourceX":641,"sourceY":1006},
+          {"x":128,"y":384,"region":"arm","label":"扶手2","sourceX":642,"sourceY":1256},
+          {"x":256,"y":384,"region":"top","label":"坐面1","sourceX":828,"sourceY":810}
+        ]
+      },
+      "WBG-Front": {
+        "referenceFile": "assets/examples/Fabric/samples/fawi/WBG-Front.png",
+        "sourceSha256": "3cf34623fa9f20fce854deac653aaf767b7690edeee243947aed3d7dd67c4530",
+        "sheetPx": 640,
+        "anchor": "seat",
+        "referenceMedians": {"fineContrast":12.5779,"gradient":17.215},
+        "regions": {
+          "back": {"medianRgb":[141.5,71.5,82],"fineContrast":11.4728,"gradient":15.6821},
+          "seat": {"medianRgb":[133,67,77],"fineContrast":14.5667,"gradient":20.1018},
+          "base": {"medianRgb":[129,65,74],"fineContrast":15.0572,"gradient":20.686},
+          "arm": {"medianRgb":[127,63.5,73],"fineContrast":12.7471,"gradient":17.4913},
+          "top": {"medianRgb":[150,75,86],"fineContrast":8.231,"gradient":11.0987}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":434,"sourceY":98},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":738,"sourceY":91},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":1035,"sourceY":73},
+          {"x":384,"y":0,"region":"back","label":"靠背4","sourceX":463,"sourceY":326},
+          {"x":512,"y":0,"region":"back","label":"靠背5","sourceX":710,"sourceY":351},
+          {"x":0,"y":128,"region":"back","label":"靠背6","sourceX":1048,"sourceY":321},
+          {"x":128,"y":128,"region":"seat","label":"坐垫前立面1","sourceX":540,"sourceY":990},
+          {"x":256,"y":128,"region":"seat","label":"坐垫前立面2","sourceX":755,"sourceY":990},
+          {"x":384,"y":128,"region":"seat","label":"坐垫前立面3","sourceX":951,"sourceY":990},
+          {"x":512,"y":128,"region":"base","label":"底座1","sourceX":548,"sourceY":1204},
+          {"x":0,"y":256,"region":"base","label":"底座2","sourceX":765,"sourceY":1276},
+          {"x":128,"y":256,"region":"base","label":"底座3","sourceX":955,"sourceY":1218},
+          {"x":256,"y":256,"region":"arm","label":"扶手1","sourceX":340,"sourceY":1022},
+          {"x":384,"y":256,"region":"arm","label":"扶手2","sourceX":1141,"sourceY":1297},
+          {"x":512,"y":256,"region":"top","label":"坐面1","sourceX":552,"sourceY":836},
+          {"x":0,"y":384,"region":"top","label":"坐面2","sourceX":753,"sourceY":829},
+          {"x":128,"y":384,"region":"top","label":"坐面3","sourceX":927,"sourceY":830}
+        ]
+      },
+      "WBG-Side": {
+        "referenceFile": "assets/examples/Fabric/samples/fawi/WBG-Side.png",
+        "sourceSha256": "c845cf13a39680897d4e99fec793e9de51600c942476d332728910dd052dd04f",
+        "sheetPx": 384,
+        "anchor": "side",
+        "referenceMedians": {"fineContrast":14.0581,"gradient":19.239},
+        "regions": {
+          "side": {"medianRgb":[129.5,65,74],"fineContrast":14.2847,"gradient":19.5857},
+          "back": {"medianRgb":[150.5,75.5,86],"fineContrast":12.4206,"gradient":17.5113}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"side","label":"扶手外侧1","sourceX":475,"sourceY":938},
+          {"x":128,"y":0,"region":"side","label":"扶手外侧2","sourceX":807,"sourceY":920},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧3","sourceX":1198,"sourceY":924},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧4","sourceX":473,"sourceY":1200},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧5","sourceX":1157,"sourceY":1180},
+          {"x":256,"y":128,"region":"side","label":"扶手外侧6","sourceX":1290,"sourceY":1270},
+          {"x":0,"y":256,"region":"back","label":"靠背1","sourceX":240,"sourceY":113},
+          {"x":128,"y":256,"region":"back","label":"靠背2","sourceX":399,"sourceY":370}
+        ]
+      },
+      "WBG-Back": {
+        "referenceFile": "assets/examples/Fabric/samples/fawi/WBG-Back.png",
+        "sourceSha256": "f88ad2eee5da763751559e8816bd839a4347b42ab22521a79b95b3f49b2902b6",
+        "sheetPx": 512,
+        "anchor": "base",
+        "referenceMedians": {"fineContrast":13.3244,"gradient":18.3769},
+        "regions": {
+          "back": {"medianRgb":[99,50,57],"fineContrast":13.116,"gradient":18.1007},
+          "side": {"medianRgb":[96,49,56],"fineContrast":10.631,"gradient":14.7385},
+          "base": {"medianRgb":[128.5,64.5,73.5],"fineContrast":14.526,"gradient":19.9344},
+          "upper": {"medianRgb":[130.5,65.5,74.5],"fineContrast":14.0736,"gradient":19.3884},
+          "arm": {"medianRgb":[128,63.5,72.5],"fineContrast":13.4615,"gradient":18.5185}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":851,"sourceY":337},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":1130,"sourceY":354},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":805,"sourceY":573},
+          {"x":384,"y":0,"region":"back","label":"靠背4","sourceX":1060,"sourceY":533},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧1","sourceX":125,"sourceY":877},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧2","sourceX":291,"sourceY":937},
+          {"x":256,"y":128,"region":"side","label":"扶手外侧3","sourceX":178,"sourceY":1124},
+          {"x":384,"y":128,"region":"base","label":"底座1","sourceX":726,"sourceY":863},
+          {"x":0,"y":256,"region":"base","label":"底座2","sourceX":1032,"sourceY":869},
+          {"x":128,"y":256,"region":"base","label":"底座3","sourceX":773,"sourceY":1148},
+          {"x":256,"y":256,"region":"base","label":"底座4","sourceX":1063,"sourceY":1182},
+          {"x":384,"y":256,"region":"upper","label":"上沿1","sourceX":825,"sourceY":72},
+          {"x":0,"y":384,"region":"upper","label":"上沿2","sourceX":1108,"sourceY":70},
+          {"x":128,"y":384,"region":"arm","label":"扶手1","sourceX":530,"sourceY":945},
+          {"x":256,"y":384,"region":"arm","label":"扶手2","sourceX":521,"sourceY":1194}
+        ]
+      },
+      "Detail": {
+        "referenceFile": "assets/examples/Fabric/samples/fawi/Detail.png",
+        "sourceSha256": "7c96ac5a59c0050a33a47cefbcc384483a62fcb1c2658fcc4a9f7c94e29d66a7",
+        "sheetPx": 384,
+        "anchor": "base",
+        "referenceMedians": {"fineContrast":27.1163,"gradient":39.1728},
+        "regions": {
+          "back": {"medianRgb":[130.5,66,75.5],"fineContrast":21.4308,"gradient":31.4647},
+          "side": {"medianRgb":[117.5,58,66],"fineContrast":28.6795,"gradient":41.2553},
+          "base": {"medianRgb":[123.5,61,69.5],"fineContrast":29.6577,"gradient":42.1881},
+          "arm": {"medianRgb":[128,64,73],"fineContrast":21.745,"gradient":31.6138},
+          "armfront": {"medianRgb":[119,59,68],"fineContrast":25.8206,"gradient":37.4053}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":111,"sourceY":220},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":465,"sourceY":298},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧1","sourceX":1005,"sourceY":302},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧2","sourceX":1290,"sourceY":392},
+          {"x":128,"y":128,"region":"base","label":"底座1","sourceX":914,"sourceY":932},
+          {"x":256,"y":128,"region":"base","label":"底座2","sourceX":1118,"sourceY":1239},
+          {"x":0,"y":256,"region":"arm","label":"扶手1","sourceX":1424,"sourceY":910},
+          {"x":128,"y":256,"region":"armfront","label":"扶手前端1","sourceX":603,"sourceY":1246}
+        ]
+      },
+      "WBG-Function (1)": {
+        "referenceFile": "assets/examples/Fabric/samples/fawi/WBG-Function (1).png",
+        "sourceSha256": "6c47ad5e119c0d6a5c01bfd4439e9d30d3ffdf55b98dc96a4eb9cc2637214854",
+        "sheetPx": 384,
+        "anchor": "side",
+        "referenceMedians": {"fineContrast":9.4355,"gradient":12.6027},
+        "regions": {
+          "side": {"medianRgb":[131,66,76],"fineContrast":9.4293,"gradient":12.5882},
+          "pocket": {"medianRgb":[124,63,72],"fineContrast":10.0061,"gradient":13.4079}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"side","label":"扶手外侧1","sourceX":570,"sourceY":861},
+          {"x":128,"y":0,"region":"side","label":"扶手外侧2","sourceX":798,"sourceY":853},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧3","sourceX":1025,"sourceY":858},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧4","sourceX":570,"sourceY":1051},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧5","sourceX":1036,"sourceY":1082},
+          {"x":256,"y":128,"region":"pocket","label":"侧袋1","sourceX":787,"sourceY":1050}
+        ]
+      },
+      "WBG-Function (2)": {
+        "referenceFile": "assets/examples/Fabric/samples/fawi/WBG-Function (2).png",
+        "sourceSha256": "197f51e54b4ed83e50295236e11a016d11ef34d64fb0bc3b2a094e1b58b979bc",
+        "sheetPx": 384,
+        "anchor": "seat",
+        "referenceMedians": {"fineContrast":11.6138,"gradient":15.6969},
+        "regions": {
+          "back": {"medianRgb":[140.5,68.5,79.5],"fineContrast":11.0804,"gradient":14.9334},
+          "seat": {"medianRgb":[137,66.5,77],"fineContrast":11.6905,"gradient":15.8708},
+          "top": {"medianRgb":[148,73,84],"fineContrast":6.3429,"gradient":8.5657}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":75,"sourceY":549},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":228,"sourceY":544},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":120,"sourceY":816},
+          {"x":0,"y":128,"region":"back","label":"靠背4","sourceX":248,"sourceY":807},
+          {"x":128,"y":128,"region":"seat","label":"坐垫前立面1","sourceX":453,"sourceY":1393},
+          {"x":256,"y":128,"region":"seat","label":"坐垫前立面2","sourceX":703,"sourceY":1367},
+          {"x":0,"y":256,"region":"top","label":"坐面1","sourceX":488,"sourceY":1253}
+        ]
+      },
+      "AI场景图用": {
+        "referenceFile": "assets/examples/Fabric/samples/fawi/AI场景图用.png",
+        "sourceSha256": "99d02e63083cb071e77431bc37d682607692c49ebfb625c4f59bcd0329a31cbc",
+        "sheetPx": 384,
+        "anchor": "side",
+        "referenceMedians": {"fineContrast":9.304,"gradient":12.4618},
+        "regions": {
+          "side": {"medianRgb":[126,63,72],"fineContrast":9.2294,"gradient":12.3799},
+          "pocket": {"medianRgb":[122,62,70],"fineContrast":9.6867,"gradient":13.0055}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"side","label":"扶手外侧1","sourceX":579,"sourceY":780},
+          {"x":128,"y":0,"region":"side","label":"扶手外侧2","sourceX":794,"sourceY":770},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧3","sourceX":1025,"sourceY":761},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧4","sourceX":567,"sourceY":955},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧5","sourceX":1015,"sourceY":997},
+          {"x":256,"y":128,"region":"pocket","label":"侧袋1","sourceX":766,"sourceY":947}
+        ]
+      }
+    }
+  },
+  "Fabric_麻布_fajb_jeans_blue_牛仔蓝": {
+    "material": "Fabric_麻布",
+    "referenceSwatch": "fajb",
+    "color": "牛仔蓝",
+    "colorEnglish": "jeans blue",
+    "referenceSet": "fajb_jeans_blue_牛仔蓝",
+    "swatchSha256": "62c2ce9e4227d0c021288bd81108ada9ab0c9209c6e8b36163c5120ad7090b2c",
+    "libraryRgb": [125,131,163],
+    "swatchMedianRgb": [120,126,160],
+    "swatchFile": "fajb_jeans_blue_牛仔蓝_RGB[ 125, 131, 163]_20260629.png",
+    "baseScale": 0.34,
+    "scaleSource": "family-start",
+    "canvasPx": 1600,
+    "referenceSku": null,
+    "referenceSamplePx": 128,
+    "pitchPx": {
+      "axis": "y",
+      "byView": {
+        "WBG-Front": {
+          "seat": 3.176
+        },
+        "WBG-Side": {
+          "side": 3.192
+        }
+      }
+    },
+    "weave": {
+      "WBG-Front": {
+        "seat": {"angleDeg":43.16,"normalPx":2.32,"verticalPx":3.18}
+      },
+      "WBG-Side": {
+        "side": {"angleDeg":43.38,"normalPx":2.308,"verticalPx":3.175}
+      }
+    },
+    "lighting": {
+      "source": "current-product-photo",
+      "transferShadows": false,
+      "regionRgb": "diagnostic-only"
+    },
+    "views": {
+      "WBG-Angle-Main": {
+        "referenceFile": "assets/examples/Fabric/samples/fajb/WBG-Angle-Main.png",
+        "sourceSha256": "aa6ff17e6c43d3ca57b6d1a2df6e3d0b3bafbd1cf8abf0f50aa3b9160dfa86cb",
+        "sheetPx": 640,
+        "anchor": "seat",
+        "referenceMedians": {"fineContrast":4.7995,"gradient":6.9321},
+        "regions": {
+          "back": {"medianRgb":[123.5,130.5,165.5],"fineContrast":4.6796,"gradient":6.7635},
+          "side": {"medianRgb":[83,88,115],"fineContrast":4.2126,"gradient":6.0128},
+          "seat": {"medianRgb":[122,129,162],"fineContrast":5.0297,"gradient":7.2849},
+          "base": {"medianRgb":[116,123,157],"fineContrast":5.2624,"gradient":7.5456},
+          "arm": {"medianRgb":[115,122,155],"fineContrast":5.0718,"gradient":7.3999},
+          "top": {"medianRgb":[134,141,175],"fineContrast":2.9355,"gradient":4.1583}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":255,"sourceY":120},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":535,"sourceY":100},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":727,"sourceY":114},
+          {"x":384,"y":0,"region":"back","label":"靠背4","sourceX":299,"sourceY":356},
+          {"x":512,"y":0,"region":"back","label":"靠背5","sourceX":565,"sourceY":343},
+          {"x":0,"y":128,"region":"back","label":"靠背6","sourceX":792,"sourceY":333},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧1","sourceX":269,"sourceY":878},
+          {"x":256,"y":128,"region":"side","label":"扶手外侧2","sourceX":443,"sourceY":893},
+          {"x":384,"y":128,"region":"side","label":"扶手外侧3","sourceX":273,"sourceY":1116},
+          {"x":512,"y":128,"region":"seat","label":"坐垫前立面1","sourceX":798,"sourceY":957},
+          {"x":0,"y":256,"region":"seat","label":"坐垫前立面2","sourceX":990,"sourceY":925},
+          {"x":128,"y":256,"region":"seat","label":"坐垫前立面3","sourceX":1158,"sourceY":899},
+          {"x":256,"y":256,"region":"base","label":"底座1","sourceX":821,"sourceY":1144},
+          {"x":384,"y":256,"region":"base","label":"底座2","sourceX":1008,"sourceY":1133},
+          {"x":512,"y":256,"region":"base","label":"底座3","sourceX":1140,"sourceY":1203},
+          {"x":0,"y":384,"region":"arm","label":"扶手1","sourceX":641,"sourceY":1006},
+          {"x":128,"y":384,"region":"arm","label":"扶手2","sourceX":642,"sourceY":1256},
+          {"x":256,"y":384,"region":"top","label":"坐面1","sourceX":828,"sourceY":810}
+        ]
+      },
+      "WBG-Front": {
+        "referenceFile": "assets/examples/Fabric/samples/fajb/WBG-Front.png",
+        "sourceSha256": "f0699ef75203d3ab9f93f3c277574fd4fe29e4dadc42a79b95f7085e99399c97",
+        "sheetPx": 640,
+        "anchor": "seat",
+        "referenceMedians": {"fineContrast":4.7368,"gradient":6.6724},
+        "regions": {
+          "back": {"medianRgb":[123.5,131.5,165.5],"fineContrast":4.2574,"gradient":5.9881},
+          "seat": {"medianRgb":[118,126,158],"fineContrast":5.2317,"gradient":7.3703},
+          "base": {"medianRgb":[115,123,155],"fineContrast":5.4252,"gradient":7.6431},
+          "arm": {"medianRgb":[113.5,121,154],"fineContrast":4.8928,"gradient":6.9558},
+          "top": {"medianRgb":[135,143,178],"fineContrast":3.1173,"gradient":4.2914}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":434,"sourceY":98},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":738,"sourceY":91},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":1035,"sourceY":73},
+          {"x":384,"y":0,"region":"back","label":"靠背4","sourceX":463,"sourceY":326},
+          {"x":512,"y":0,"region":"back","label":"靠背5","sourceX":710,"sourceY":351},
+          {"x":0,"y":128,"region":"back","label":"靠背6","sourceX":1048,"sourceY":321},
+          {"x":128,"y":128,"region":"seat","label":"坐垫前立面1","sourceX":540,"sourceY":990},
+          {"x":256,"y":128,"region":"seat","label":"坐垫前立面2","sourceX":755,"sourceY":990},
+          {"x":384,"y":128,"region":"seat","label":"坐垫前立面3","sourceX":951,"sourceY":990},
+          {"x":512,"y":128,"region":"base","label":"底座1","sourceX":548,"sourceY":1204},
+          {"x":0,"y":256,"region":"base","label":"底座2","sourceX":765,"sourceY":1276},
+          {"x":128,"y":256,"region":"base","label":"底座3","sourceX":955,"sourceY":1218},
+          {"x":256,"y":256,"region":"arm","label":"扶手1","sourceX":340,"sourceY":1022},
+          {"x":384,"y":256,"region":"arm","label":"扶手2","sourceX":1141,"sourceY":1297},
+          {"x":512,"y":256,"region":"top","label":"坐面1","sourceX":552,"sourceY":836},
+          {"x":0,"y":384,"region":"top","label":"坐面2","sourceX":753,"sourceY":829},
+          {"x":128,"y":384,"region":"top","label":"坐面3","sourceX":927,"sourceY":830}
+        ]
+      },
+      "WBG-Side": {
+        "referenceFile": "assets/examples/Fabric/samples/fajb/WBG-Side.png",
+        "sourceSha256": "9e953692cddf58e0a27668cee9996a07806ccf9daa4936c00653cd291adfcbe5",
+        "sheetPx": 384,
+        "anchor": "side",
+        "referenceMedians": {"fineContrast":5.3458,"gradient":7.5719},
+        "regions": {
+          "side": {"medianRgb":[107.5,113.5,144.5],"fineContrast":5.4121,"gradient":7.6279},
+          "back": {"medianRgb":[123.5,131,164.5],"fineContrast":4.6274,"gradient":6.4914}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"side","label":"扶手外侧1","sourceX":475,"sourceY":938},
+          {"x":128,"y":0,"region":"side","label":"扶手外侧2","sourceX":807,"sourceY":920},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧3","sourceX":1198,"sourceY":924},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧4","sourceX":473,"sourceY":1200},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧5","sourceX":1157,"sourceY":1180},
+          {"x":256,"y":128,"region":"side","label":"扶手外侧6","sourceX":1290,"sourceY":1270},
+          {"x":0,"y":256,"region":"back","label":"靠背1","sourceX":240,"sourceY":113},
+          {"x":128,"y":256,"region":"back","label":"靠背2","sourceX":399,"sourceY":370}
+        ]
+      },
+      "WBG-Back": {
+        "referenceFile": "assets/examples/Fabric/samples/fajb/WBG-Back.png",
+        "sourceSha256": "a485826974d3f7d1a95e6addbe5141ef6a8d91d53a46377b34515800775279b7",
+        "sheetPx": 512,
+        "anchor": "base",
+        "referenceMedians": {"fineContrast":5.2121,"gradient":7.354},
+        "regions": {
+          "back": {"medianRgb":[86,91,119],"fineContrast":5.8222,"gradient":8.2628},
+          "side": {"medianRgb":[82,87,114],"fineContrast":4.4295,"gradient":6.1912},
+          "base": {"medianRgb":[114.5,121,154.5],"fineContrast":5.3602,"gradient":7.5685},
+          "upper": {"medianRgb":[114,121,154],"fineContrast":5.0804,"gradient":7.2018},
+          "arm": {"medianRgb":[116,122.5,155.5],"fineContrast":5.0169,"gradient":7.0319}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":851,"sourceY":337},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":1130,"sourceY":354},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":805,"sourceY":573},
+          {"x":384,"y":0,"region":"back","label":"靠背4","sourceX":1060,"sourceY":533},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧1","sourceX":125,"sourceY":877},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧2","sourceX":291,"sourceY":937},
+          {"x":256,"y":128,"region":"side","label":"扶手外侧3","sourceX":178,"sourceY":1124},
+          {"x":384,"y":128,"region":"base","label":"底座1","sourceX":726,"sourceY":863},
+          {"x":0,"y":256,"region":"base","label":"底座2","sourceX":1032,"sourceY":869},
+          {"x":128,"y":256,"region":"base","label":"底座3","sourceX":773,"sourceY":1148},
+          {"x":256,"y":256,"region":"base","label":"底座4","sourceX":1063,"sourceY":1182},
+          {"x":384,"y":256,"region":"upper","label":"上沿1","sourceX":825,"sourceY":72},
+          {"x":0,"y":384,"region":"upper","label":"上沿2","sourceX":1108,"sourceY":70},
+          {"x":128,"y":384,"region":"arm","label":"扶手1","sourceX":530,"sourceY":945},
+          {"x":256,"y":384,"region":"arm","label":"扶手2","sourceX":521,"sourceY":1194}
+        ]
+      },
+      "Detail": {
+        "referenceFile": "assets/examples/Fabric/samples/fajb/Detail.png",
+        "sourceSha256": "7a8f87d1a4fe08550cbfe99c5ddbc58877422602d3fefc5f190c395acbece5eb",
+        "sheetPx": 384,
+        "anchor": "base",
+        "referenceMedians": {"fineContrast":7.958,"gradient":11.4343},
+        "regions": {
+          "back": {"medianRgb":[121,127.5,161.5],"fineContrast":6.1334,"gradient":9.137},
+          "side": {"medianRgb":[113.5,120,153.5],"fineContrast":8.4864,"gradient":12.0276},
+          "base": {"medianRgb":[117,123,154],"fineContrast":9.4211,"gradient":12.9003},
+          "arm": {"medianRgb":[117,123,154],"fineContrast":5.8496,"gradient":8.4395},
+          "armfront": {"medianRgb":[117,123,155],"fineContrast":7.5161,"gradient":10.9614}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":111,"sourceY":220},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":465,"sourceY":298},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧1","sourceX":1005,"sourceY":302},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧2","sourceX":1290,"sourceY":392},
+          {"x":128,"y":128,"region":"base","label":"底座1","sourceX":914,"sourceY":932},
+          {"x":256,"y":128,"region":"base","label":"底座2","sourceX":1118,"sourceY":1239},
+          {"x":0,"y":256,"region":"arm","label":"扶手1","sourceX":1424,"sourceY":910},
+          {"x":128,"y":256,"region":"armfront","label":"扶手前端1","sourceX":603,"sourceY":1246}
+        ]
+      },
+      "WBG-Function (1)": {
+        "referenceFile": "assets/examples/Fabric/samples/fajb/WBG-Function (1).png",
+        "sourceSha256": "72058ed7f003d2bf78fe8eaa814bc0a6d782a17e68ff0889cfb586bb2e32239e",
+        "sheetPx": 384,
+        "anchor": "side",
+        "referenceMedians": {"fineContrast":3.7959,"gradient":5.0898},
+        "regions": {
+          "side": {"medianRgb":[113,119,151],"fineContrast":3.7853,"gradient":5.0865},
+          "pocket": {"medianRgb":[106,112,143],"fineContrast":3.9028,"gradient":5.2784}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"side","label":"扶手外侧1","sourceX":570,"sourceY":861},
+          {"x":128,"y":0,"region":"side","label":"扶手外侧2","sourceX":798,"sourceY":853},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧3","sourceX":1025,"sourceY":858},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧4","sourceX":570,"sourceY":1051},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧5","sourceX":1036,"sourceY":1082},
+          {"x":256,"y":128,"region":"pocket","label":"侧袋1","sourceX":787,"sourceY":1050}
+        ]
+      },
+      "WBG-Function (2)": {
+        "referenceFile": "assets/examples/Fabric/samples/fajb/WBG-Function (2).png",
+        "sourceSha256": "bc6ceb57e9d7fed3da0c3b93af399b096247122d1c0d7d9d91cd164b18840784",
+        "sheetPx": 384,
+        "anchor": "seat",
+        "referenceMedians": {"fineContrast":3.7832,"gradient":5.2145},
+        "regions": {
+          "back": {"medianRgb":[124,131.5,165.5],"fineContrast":3.7344,"gradient":5.143},
+          "seat": {"medianRgb":[121,128,161.5],"fineContrast":3.9743,"gradient":5.5248},
+          "top": {"medianRgb":[134,141,175],"fineContrast":2.4605,"gradient":3.3608}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":75,"sourceY":549},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":228,"sourceY":544},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":120,"sourceY":816},
+          {"x":0,"y":128,"region":"back","label":"靠背4","sourceX":248,"sourceY":807},
+          {"x":128,"y":128,"region":"seat","label":"坐垫前立面1","sourceX":453,"sourceY":1393},
+          {"x":256,"y":128,"region":"seat","label":"坐垫前立面2","sourceX":703,"sourceY":1367},
+          {"x":0,"y":256,"region":"top","label":"坐面1","sourceX":488,"sourceY":1253}
+        ]
+      },
+      "AI场景图用": {
+        "referenceFile": "assets/examples/Fabric/samples/fajb/AI场景图用.png",
+        "sourceSha256": "1637a0005b59a426169d12f5813a9c500d9b4dcb17de153af8ada430e76490e7",
+        "sheetPx": 384,
+        "anchor": "side",
+        "referenceMedians": {"fineContrast":4.1272,"gradient":5.5663},
+        "regions": {
+          "side": {"medianRgb":[113,119,151],"fineContrast":4.1163,"gradient":5.5587},
+          "pocket": {"medianRgb":[108,114,144],"fineContrast":4.2394,"gradient":5.7455}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"side","label":"扶手外侧1","sourceX":579,"sourceY":780},
+          {"x":128,"y":0,"region":"side","label":"扶手外侧2","sourceX":794,"sourceY":770},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧3","sourceX":1025,"sourceY":761},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧4","sourceX":567,"sourceY":955},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧5","sourceX":1015,"sourceY":997},
+          {"x":256,"y":128,"region":"pocket","label":"侧袋1","sourceX":766,"sourceY":947}
+        ]
+      }
+    }
+  },
+  "Fabric_麻布_fapi_pink_粉": {
+    "material": "Fabric_麻布",
+    "referenceSwatch": "fapi",
+    "color": "粉",
+    "colorEnglish": "pink",
+    "referenceSet": "fapi_pink_粉",
+    "aliases": [
+      "Fabric_麻布_fapi_pink_粉(儿童)"
+    ],
+    "swatchSha256": "0e1e287f4bbe9efa097e164e374b942b070ce3c321f13412879599f8d4302bdb",
+    "libraryRgb": [224,153,183],
+    "swatchMedianRgb": [235,163,192],
+    "swatchFile": "fapi_pink_粉(儿童)_[RGB 224-153-183]_20260415.png",
+    "baseScale": 0.34,
+    "scaleSource": "family-start",
+    "canvasPx": 1600,
+    "referenceSku": null,
+    "referenceSamplePx": 128,
+    "pitchPx": {
+      "axis": "y",
+      "byView": {
+        "WBG-Front": {
+          "seat": 3.176
+        },
+        "WBG-Side": {
+          "side": 3.184
+        }
+      }
+    },
+    "weave": {
+      "WBG-Front": {
+        "seat": {"angleDeg":43.15,"normalPx":2.319,"verticalPx":3.179}
+      },
+      "WBG-Side": {
+        "side": {"angleDeg":43.4,"normalPx":2.309,"verticalPx":3.178}
+      }
+    },
+    "lighting": {
+      "source": "current-product-photo",
+      "transferShadows": false,
+      "regionRgb": "diagnostic-only"
+    },
+    "views": {
+      "WBG-Angle-Main": {
+        "referenceFile": "assets/examples/Fabric/samples/fapi/WBG-Angle-Main.png",
+        "sourceSha256": "7a64439afbf45741dae40ba6f9d24955a548015515213f4b462b47186dd00f24",
+        "sheetPx": 640,
+        "anchor": "seat",
+        "referenceMedians": {"fineContrast":4.0803,"gradient":5.9704},
+        "regions": {
+          "back": {"medianRgb":[237.5,175.5,202.5],"fineContrast":3.7782,"gradient":5.5117},
+          "side": {"medianRgb":[206,120,146],"fineContrast":2.8206,"gradient":4.0878},
+          "seat": {"medianRgb":[234,171,198],"fineContrast":4.3343,"gradient":6.3523},
+          "base": {"medianRgb":[233,166,194],"fineContrast":4.657,"gradient":6.7492},
+          "arm": {"medianRgb":[232,162,190],"fineContrast":4.6466,"gradient":6.886},
+          "top": {"medianRgb":[241,184,210],"fineContrast":1.662,"gradient":2.3959}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":255,"sourceY":120},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":535,"sourceY":100},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":727,"sourceY":114},
+          {"x":384,"y":0,"region":"back","label":"靠背4","sourceX":299,"sourceY":356},
+          {"x":512,"y":0,"region":"back","label":"靠背5","sourceX":565,"sourceY":343},
+          {"x":0,"y":128,"region":"back","label":"靠背6","sourceX":792,"sourceY":333},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧1","sourceX":269,"sourceY":878},
+          {"x":256,"y":128,"region":"side","label":"扶手外侧2","sourceX":443,"sourceY":893},
+          {"x":384,"y":128,"region":"side","label":"扶手外侧3","sourceX":273,"sourceY":1116},
+          {"x":512,"y":128,"region":"seat","label":"坐垫前立面1","sourceX":798,"sourceY":957},
+          {"x":0,"y":256,"region":"seat","label":"坐垫前立面2","sourceX":990,"sourceY":925},
+          {"x":128,"y":256,"region":"seat","label":"坐垫前立面3","sourceX":1158,"sourceY":899},
+          {"x":256,"y":256,"region":"base","label":"底座1","sourceX":821,"sourceY":1144},
+          {"x":384,"y":256,"region":"base","label":"底座2","sourceX":1008,"sourceY":1133},
+          {"x":512,"y":256,"region":"base","label":"底座3","sourceX":1140,"sourceY":1203},
+          {"x":0,"y":384,"region":"arm","label":"扶手1","sourceX":641,"sourceY":1006},
+          {"x":128,"y":384,"region":"arm","label":"扶手2","sourceX":642,"sourceY":1256},
+          {"x":256,"y":384,"region":"top","label":"坐面1","sourceX":828,"sourceY":810}
+        ]
+      },
+      "WBG-Front": {
+        "referenceFile": "assets/examples/Fabric/samples/fapi/WBG-Front.png",
+        "sourceSha256": "139f0a79bd0fc31913810c2f8f8252e7d6051530272a21f95baf1eedc4b7c843",
+        "sheetPx": 640,
+        "anchor": "seat",
+        "referenceMedians": {"fineContrast":3.8741,"gradient":5.5268},
+        "regions": {
+          "back": {"medianRgb":[237,173.5,201.5],"fineContrast":3.2152,"gradient":4.5282},
+          "seat": {"medianRgb":[233,166,194],"fineContrast":4.4661,"gradient":6.3392},
+          "base": {"medianRgb":[232,162,190],"fineContrast":4.8083,"gradient":6.832},
+          "arm": {"medianRgb":[232,162,190.5],"fineContrast":4.1117,"gradient":5.9316},
+          "top": {"medianRgb":[241,185,211],"fineContrast":1.7347,"gradient":2.3999}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":434,"sourceY":98},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":738,"sourceY":91},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":1035,"sourceY":73},
+          {"x":384,"y":0,"region":"back","label":"靠背4","sourceX":463,"sourceY":326},
+          {"x":512,"y":0,"region":"back","label":"靠背5","sourceX":710,"sourceY":351},
+          {"x":0,"y":128,"region":"back","label":"靠背6","sourceX":1048,"sourceY":321},
+          {"x":128,"y":128,"region":"seat","label":"坐垫前立面1","sourceX":540,"sourceY":990},
+          {"x":256,"y":128,"region":"seat","label":"坐垫前立面2","sourceX":755,"sourceY":990},
+          {"x":384,"y":128,"region":"seat","label":"坐垫前立面3","sourceX":951,"sourceY":990},
+          {"x":512,"y":128,"region":"base","label":"底座1","sourceX":548,"sourceY":1204},
+          {"x":0,"y":256,"region":"base","label":"底座2","sourceX":765,"sourceY":1276},
+          {"x":128,"y":256,"region":"base","label":"底座3","sourceX":955,"sourceY":1218},
+          {"x":256,"y":256,"region":"arm","label":"扶手1","sourceX":340,"sourceY":1022},
+          {"x":384,"y":256,"region":"arm","label":"扶手2","sourceX":1141,"sourceY":1297},
+          {"x":512,"y":256,"region":"top","label":"坐面1","sourceX":552,"sourceY":836},
+          {"x":0,"y":384,"region":"top","label":"坐面2","sourceX":753,"sourceY":829},
+          {"x":128,"y":384,"region":"top","label":"坐面3","sourceX":927,"sourceY":830}
+        ]
+      },
+      "WBG-Side": {
+        "referenceFile": "assets/examples/Fabric/samples/fapi/WBG-Side.png",
+        "sourceSha256": "4efb609b24ef7d74d4218372f1ce9114174598f9ec1d03662dc6f3969db13cf0",
+        "sheetPx": 384,
+        "anchor": "side",
+        "referenceMedians": {"fineContrast":4.2964,"gradient":6.099},
+        "regions": {
+          "side": {"medianRgb":[229,162,191],"fineContrast":4.3178,"gradient":6.1549},
+          "back": {"medianRgb":[239,186,211.5],"fineContrast":2.9274,"gradient":4.153}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"side","label":"扶手外侧1","sourceX":475,"sourceY":938},
+          {"x":128,"y":0,"region":"side","label":"扶手外侧2","sourceX":807,"sourceY":920},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧3","sourceX":1198,"sourceY":924},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧4","sourceX":473,"sourceY":1200},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧5","sourceX":1157,"sourceY":1180},
+          {"x":256,"y":128,"region":"side","label":"扶手外侧6","sourceX":1290,"sourceY":1270},
+          {"x":0,"y":256,"region":"back","label":"靠背1","sourceX":240,"sourceY":113},
+          {"x":128,"y":256,"region":"back","label":"靠背2","sourceX":399,"sourceY":370}
+        ]
+      },
+      "WBG-Back": {
+        "referenceFile": "assets/examples/Fabric/samples/fapi/WBG-Back.png",
+        "sourceSha256": "cd7c646676bfd1c3a51f174d5ed27a94bd81b81914ed4e2377205fbba9240310",
+        "sheetPx": 512,
+        "anchor": "base",
+        "referenceMedians": {"fineContrast":4.2227,"gradient":6.0728},
+        "regions": {
+          "back": {"medianRgb":[209.5,124,151],"fineContrast":4.8636,"gradient":6.9879},
+          "side": {"medianRgb":[206,120,147],"fineContrast":3.0616,"gradient":4.3285},
+          "base": {"medianRgb":[231,159.5,188.5],"fineContrast":4.3556,"gradient":6.2226},
+          "upper": {"medianRgb":[231,161.5,189.5],"fineContrast":4.1101,"gradient":5.9008},
+          "arm": {"medianRgb":[231,159.5,188],"fineContrast":4.039,"gradient":5.7158}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":851,"sourceY":337},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":1130,"sourceY":354},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":805,"sourceY":573},
+          {"x":384,"y":0,"region":"back","label":"靠背4","sourceX":1060,"sourceY":533},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧1","sourceX":125,"sourceY":877},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧2","sourceX":291,"sourceY":937},
+          {"x":256,"y":128,"region":"side","label":"扶手外侧3","sourceX":178,"sourceY":1124},
+          {"x":384,"y":128,"region":"base","label":"底座1","sourceX":726,"sourceY":863},
+          {"x":0,"y":256,"region":"base","label":"底座2","sourceX":1032,"sourceY":869},
+          {"x":128,"y":256,"region":"base","label":"底座3","sourceX":773,"sourceY":1148},
+          {"x":256,"y":256,"region":"base","label":"底座4","sourceX":1063,"sourceY":1182},
+          {"x":384,"y":256,"region":"upper","label":"上沿1","sourceX":825,"sourceY":72},
+          {"x":0,"y":384,"region":"upper","label":"上沿2","sourceX":1108,"sourceY":70},
+          {"x":128,"y":384,"region":"arm","label":"扶手1","sourceX":530,"sourceY":945},
+          {"x":256,"y":384,"region":"arm","label":"扶手2","sourceX":521,"sourceY":1194}
+        ]
+      },
+      "Detail": {
+        "referenceFile": "assets/examples/Fabric/samples/fapi/Detail.png",
+        "sourceSha256": "25ef3a91071fcd5f91bb5d582dedb5bfa1c65f30afd1b197b2490e42b445c4a5",
+        "sheetPx": 384,
+        "anchor": "base",
+        "referenceMedians": {"fineContrast":11.4511,"gradient":16.445},
+        "regions": {
+          "back": {"medianRgb":[228.5,160,190],"fineContrast":7.8122,"gradient":11.6835},
+          "side": {"medianRgb":[229.5,155,184],"fineContrast":12.8813,"gradient":18.2677},
+          "base": {"medianRgb":[231.5,158.5,188],"fineContrast":14.2855,"gradient":19.5818},
+          "arm": {"medianRgb":[232,160,189],"fineContrast":8.701,"gradient":12.598},
+          "armfront": {"medianRgb":[227,157,185],"fineContrast":10.1409,"gradient":14.783}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":111,"sourceY":220},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":465,"sourceY":298},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧1","sourceX":1005,"sourceY":302},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧2","sourceX":1290,"sourceY":392},
+          {"x":128,"y":128,"region":"base","label":"底座1","sourceX":914,"sourceY":932},
+          {"x":256,"y":128,"region":"base","label":"底座2","sourceX":1118,"sourceY":1239},
+          {"x":0,"y":256,"region":"arm","label":"扶手1","sourceX":1424,"sourceY":910},
+          {"x":128,"y":256,"region":"armfront","label":"扶手前端1","sourceX":603,"sourceY":1246}
+        ]
+      },
+      "WBG-Function (1)": {
+        "referenceFile": "assets/examples/Fabric/samples/fapi/WBG-Function (1).png",
+        "sourceSha256": "4c670cf188efb94e03a516db124446843d21c6ec9e8100abca57ea4a8fdfd28f",
+        "sheetPx": 384,
+        "anchor": "side",
+        "referenceMedians": {"fineContrast":2.8568,"gradient":3.7844},
+        "regions": {
+          "side": {"medianRgb":[229,162,191],"fineContrast":2.8552,"gradient":3.7667},
+          "pocket": {"medianRgb":[226,155,184],"fineContrast":2.9581,"gradient":3.9588}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"side","label":"扶手外侧1","sourceX":570,"sourceY":861},
+          {"x":128,"y":0,"region":"side","label":"扶手外侧2","sourceX":798,"sourceY":853},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧3","sourceX":1025,"sourceY":858},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧4","sourceX":570,"sourceY":1051},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧5","sourceX":1036,"sourceY":1082},
+          {"x":256,"y":128,"region":"pocket","label":"侧袋1","sourceX":787,"sourceY":1050}
+        ]
+      },
+      "WBG-Function (2)": {
+        "referenceFile": "assets/examples/Fabric/samples/fapi/WBG-Function (2).png",
+        "sourceSha256": "a942671a40e7ee05340273c7acebb37fe23ea4497e702d884bbe772882873303",
+        "sheetPx": 384,
+        "anchor": "seat",
+        "referenceMedians": {"fineContrast":3.0593,"gradient":4.2643},
+        "regions": {
+          "back": {"medianRgb":[237,174.5,201.5],"fineContrast":2.9365,"gradient":4.085},
+          "seat": {"medianRgb":[234.5,169.5,197],"fineContrast":3.3538,"gradient":4.7224},
+          "top": {"medianRgb":[241,184,210],"fineContrast":1.3616,"gradient":1.8766}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"back","label":"靠背1","sourceX":75,"sourceY":549},
+          {"x":128,"y":0,"region":"back","label":"靠背2","sourceX":228,"sourceY":544},
+          {"x":256,"y":0,"region":"back","label":"靠背3","sourceX":120,"sourceY":816},
+          {"x":0,"y":128,"region":"back","label":"靠背4","sourceX":248,"sourceY":807},
+          {"x":128,"y":128,"region":"seat","label":"坐垫前立面1","sourceX":453,"sourceY":1393},
+          {"x":256,"y":128,"region":"seat","label":"坐垫前立面2","sourceX":703,"sourceY":1367},
+          {"x":0,"y":256,"region":"top","label":"坐面1","sourceX":488,"sourceY":1253}
+        ]
+      },
+      "AI场景图用": {
+        "referenceFile": "assets/examples/Fabric/samples/fapi/AI场景图用.png",
+        "sourceSha256": "577050542acbef19ebbec6b4cb4e0ca4d73c88bfa7d469f5bce798b061380975",
+        "sheetPx": 384,
+        "anchor": "side",
+        "referenceMedians": {"fineContrast":2.758,"gradient":3.6756},
+        "regions": {
+          "side": {"medianRgb":[230,162,190],"fineContrast":2.7394,"gradient":3.654},
+          "pocket": {"medianRgb":[227,156,185],"fineContrast":2.8249,"gradient":3.7957}
+        },
+        "samples": [
+          {"x":0,"y":0,"region":"side","label":"扶手外侧1","sourceX":579,"sourceY":780},
+          {"x":128,"y":0,"region":"side","label":"扶手外侧2","sourceX":794,"sourceY":770},
+          {"x":256,"y":0,"region":"side","label":"扶手外侧3","sourceX":1025,"sourceY":761},
+          {"x":0,"y":128,"region":"side","label":"扶手外侧4","sourceX":567,"sourceY":955},
+          {"x":128,"y":128,"region":"side","label":"扶手外侧5","sourceX":1015,"sourceY":997},
+          {"x":256,"y":128,"region":"pocket","label":"侧袋1","sourceX":766,"sourceY":947}
+        ]
+      }
+    }
+  }
+}

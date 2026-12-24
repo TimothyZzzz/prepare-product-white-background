@@ -20,7 +20,69 @@ function fitLine(points) {
     worst:points[errors.indexOf(maxPx)]}
 }
 
+// An inclined rail hides different lengths of a round taper on the two sides.
+// The measured axis only moves the search window. Never project an edge onto it.
+function checkRoundTaper(data,info,s) {
+  const w=s.right-s.left,h=s.bottom-s.top,cx=(s.left+s.right)/2
+  const axisY=s.axisY??s.top, tilt=s.axisSlope??0
+  if (![w,h,cx,axisY,tilt].every(Number.isFinite) || !(w>=12 && h>=22 &&
+      s.top>=0 && s.bottom<=info.height && axisY>=s.top && axisY<s.bottom && info.channels>=3))
+    return review('核对圆锥脚取点、倾角及图像尺寸')
+  if (s.outline || s.ridgePoints || s.ridgeVisible || s.edgeRows)
+    return review('圆锥脚实物需左右分开取点。线稿、棱线或共用区间请另核对')
+  const first=Math.max(0,Math.floor(s.top-.32*h)), last=Math.floor(s.bottom-.10*h)
+  const scan=(y,d)=>{
+    const x0=Math.floor(cx+tilt*(y+.5-axisY))
+    const rgb=(x,c)=>data[(y*info.width+x)*info.channels+c]
+    const tone=x=>rgb(x,1)
+    const light=x=>tone(x)>218 && Math.max(rgb(x,0),tone(x),rgb(x,2))-Math.min(rgb(x,0),tone(x),rgb(x,2))<13
+    for(let n=Math.ceil(.16*w);n<=.76*w;n++) {
+      const x=x0+n*d
+      if (x<5 || x>=info.width-5 || !light(x) || Math.min(tone(x+d),tone(x+2*d))<182) continue
+      const bg=Math.max(tone(x),tone(x+d),tone(x+2*d))
+      const inner=(tone(x-3*d)+tone(x-4*d)+tone(x-5*d))/3
+      if (bg-inner<84 || inner>149) continue
+      const mid=(bg+inner)/2
+      let k=x
+      while ((x-k)*d<4 && tone(k-d)>mid) k-=d
+      if (tone(k-d)>mid || tone(k)<=mid || tone(k)-tone(k-d)<18) continue
+      // A sloped upholstered rail can be mistaken for an edge for a few rows.
+      if (Math.max(Math.abs(rgb(k,0)-rgb(k,2)),Math.abs(rgb(k-d,0)-rgb(k-d,2)))>14 && y<s.top+.28*h) continue
+      return k+.5-d*(tone(k)-mid)/(tone(k)-tone(k-d))
+    }
+    return null
+  }
+  const side=(d,range)=>{
+    if (range!==undefined && (!Array.isArray(range) || range.length!==2 ||
+        !range.every(Number.isInteger) || range[0]<first || range[0]>s.top+.28*h ||
+        range[1]>=s.bottom || range[1]-range[0]<.55*h))
+      return review('复核该侧实际遮挡终点与倒角起点')
+    const pts=[],end=range?.[1]??last
+    for(let y=first;y<=end;y++) {
+      const x=scan(y,d)
+      if (x===null) {
+        if (!pts.length && y<(range?.[0]??s.top+.28*h)) continue
+        return review('第 '+y+' 行边缘受遮挡或反差不足')
+      }
+      if (!pts.length && range && y<range[0]) return review('所选首行遗漏上口的可见直段')
+      pts.push([x,y+.5])
+    }
+    if (pts.length<Math.max(14,.55*h)) return review('可辨认的圆锥直段不足')
+    return fitLine(pts)
+  }
+  const left=side(-1,s.leftRows), right=side(1,s.rightRows)
+  const result={left,right}
+  if (left.segment && right.segment) {
+    result.widthLossPx=(left.slope-right.slope)*h
+    if (result.widthLossPx<=1 || (s.checkVertical && (left.slope<=0 || right.slope>=0)))
+      result.reason='圆锥脚的收窄方向或幅度异常'
+  }
+  result.status=!result.reason && left.status==='straight' && right.status==='straight'?'straight':'review'
+  return result
+}
+
 function checkStraightEdges(data, info, s) {
+  if (s.profile==='round-taper') return checkRoundTaper(data, info, s)
   const w = s.right-s.left, h = s.bottom-s.top, cx = (s.left+s.right)/2
   if (!(w>=12 && h>=22 && cx-.73*w>=0 && cx+.73*w<info.width &&
         s.top>=0 && s.bottom<=info.height)) return review('脚身太小或留白不足')

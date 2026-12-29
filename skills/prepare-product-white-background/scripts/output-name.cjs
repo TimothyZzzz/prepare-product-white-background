@@ -6,13 +6,30 @@ const {parseArgs} = require('node:util')
 function viewName(value) {
   if (typeof value !== 'string') return ''
   const stem = value.trim().replace(/\.(?:png|jpe?g)$/i, '').replace(/^(?:AI-)+/i, '')
+  // D1 and D2 identify roles, not positions in an old contact sheet.
+  if (/^(?:D1|Detail(?:-0?1| *\(1\))?)$/i.test(stem)) return 'Detail'
+  if (/^(?:D2|Detail(?:-0?2| *\(2\)))$/i.test(stem)) return 'Detail (2)'
   return stem === '场景图用' ? 'AI场景图用' : stem
+}
+
+function detailRole(value) {
+  const name = viewName(value)
+  return name === 'Detail' ? 'D1' : name === 'Detail (2)' ? 'D2' : null
+}
+
+// Identify actual delivery names, including paths in a material comparison manifest.
+function detailSample(row, input) {
+  return [row.file, row.view, input.view].some(v => typeof v === 'string' &&
+    (v === '细节' || v === '特写' || detailRole(v.split(/[\\/]/).pop())))
 }
 
 function outputName(value) {
   const view = viewName(value)
   if (!view || /[\\/:*?"<>|\x00-\x1f]/.test(view) || /^\.+$/.test(view))
     throw Error('请传入图型名或图片文件名，路径单独指定')
+  // Delivery spelling follows the catalog. Keep template keys and legacy input aliases stable.
+  if (view === 'Detail') return 'AI-Detail(1).png'
+  if (view === 'Detail (2)') return 'AI-Detail (2).png'
   const ext = value.trim().match(/\.(?:png|jpe?g)$/i)?.[0] || '.png'
   if (/^WBG-Material$/i.test(view)) return 'WBG-Material' + ext
   const stem = view === 'AI场景图用' ? '场景图用' : view
@@ -55,12 +72,11 @@ function outputArgs(args) {
 if (require.main === module) {
   try {
     const {sku, args} = outputArgs(process.argv.slice(2))
-    if (!args.length) throw Error('node output-name.cjs --sku 42083717 WBG-Front Detail "WBG-Function (1)"')
+    if (!args.length) throw Error('node output-name.cjs --sku 42083717 WBG-Front D1 D2 "WBG-Function (1)"')
     console.log(args.map(view => sku === undefined ? outputName(view) : deliveryPath(sku, view).relativePath).join('\n'))
   } catch (e) {
     console.error(e.message)
     process.exitCode = 1
   }
 }
-module.exports = {outputName, viewName, skuFolder, skuDirectory, deliveryPath, outputArgs}
-
+module.exports = {outputName, viewName, detailRole, detailSample, skuFolder, skuDirectory, deliveryPath, outputArgs}

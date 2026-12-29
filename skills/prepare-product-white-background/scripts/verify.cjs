@@ -49,7 +49,7 @@ function verify(){
  const {build}=require('./build-prompt.cjs')
  const {outputName}=require('./output-name.cjs')
  for(const id of ['Detail','WBG-Angle (1)','WBG-Function (2)','WBG-Size-EU','WBG-Size-US','WBG-Size-Silhouette']){
-    const n='AI-'+id+'.png'
+    const n=id==='Detail'?'AI-Detail(1).png':'AI-'+id+'.png'
     assert.equal(outputName(id),n)
     assert.equal(outputName(n),n)
  }
@@ -73,7 +73,7 @@ function verify(){
      outputFolder:'42083717',outputName:'AI-WBG-Front.png',relativePath:'42083717/AI-WBG-Front.png'
    })
    assert.equal(deliveryPath(id,'AI-WBG-Material.JPG').relativePath,'42083717/WBG-Material.JPG')
-   assert.equal(deliveryPath(id,'Detail').relativePath,'42083717/AI-Detail.png')
+   assert.equal(deliveryPath(id,'Detail').relativePath,'42083717/AI-Detail(1).png')
  }
  assert.notEqual(skuDirectory(skuRoot,'42083716'),skuDirectory(skuRoot,'42083717'))
  assert.equal(deliveryPath('000102','WBG-Function (1)').relativePath,'000102/AI-WBG-Function (1).png')
@@ -96,6 +96,7 @@ function verify(){
  const {inspect}=require('./check-frame.cjs')
  const {decodeJPEG}=require('./color-match/png-io.js')
  const base=file('references')
+ require('./verify-detail.cjs')({build,base,all,key,read,asJSON})
  for(const name of ['S0287-main','42071203-main','42071203-back']){
     const entry=asJSON('references/'+name+'.json'),result=build(entry,base)
     assert(result.ready&&result.prompt.includes('weak perspective'),name+' 未就绪 '+result.reason)
@@ -205,7 +206,7 @@ function verify(){
  assert.equal(review([probe(randomNap,{x:0,y:0})]).status,'visual-check')
  console.log('S0283 绒面取样、纵横与斜纹、相邻明暗带、无纹理及特写倍率检查通过。')
  for(const p of ['SKILL.md','references/velvet-density.md','references/generation.md'])assert(read(p).includes('0.08'))
- console.log('Velvet_绒布 '+vs.swatchCodes.length+' 色四视图、跨款匹配、0.08 比例、四格与 42060917 取样复测通过。')
+ console.log('Velvet_绒布 '+vs.swatchCodes.length+' 色四视图、跨款匹配、0.08 比例、特写与 42060917 取样复测通过。')
 
  const pink=require('./s0290-exposure.cjs')
  const referencePink=pink.reference()
@@ -304,7 +305,7 @@ function verify(){
  assert.deepEqual([boardF.width,boardF.height],[165,128])
  assert.deepEqual(require('./measure-fabric.cjs').measure().medians,specF.referenceMedians)
  for(const p of ['SKILL.md','references/fabric-density.md','references/generation.md'])assert(read(p).includes('0.34'))
- console.log('Fabric_麻布 '+specF.swatchCodes.length+' 色四视图、跨款匹配、默认 0.34 比例、四格与 42051375 取样复测通过。')
+ console.log('Fabric_麻布 '+specF.swatchCodes.length+' 色四视图、跨款匹配、默认 0.34 比例、特写与 42051375 取样复测通过。')
  require('./verify-fabric.cjs')({build,base,fixed,all,key,read,asJSON})
  const creamName='Fabric_麻布_facr_cream_米白'
  const creamRef='42051272'
@@ -391,13 +392,12 @@ function verify(){
  assert.deepEqual(Object.values(grain.swatchBySku),['publ','pucr','pubr','pugr','puwi','pure','puca','puwh'])
  assert(read('SKILL.md').includes('0.21')&&read('references/d013577-s0281.md').includes('0.21'))
  assert(read('references/prompts/single-sofa/supports.txt').includes('wood fibers'))
- assert.equal(grain.samples.filter(s=>s.view==='Detail').length,4)
+ assert.deepEqual(grain.samples.map(s=>s.view).sort(),['WBG-Angle-Main','WBG-Back','WBG-Front','WBG-Side'])
  for(const view of new Set(grain.samples.map(r=>r.view))){
     const f=s0281.reference(view)
     assert(all.has(key(f)),view+' 缺少密度参照')
     const ref=decodePNG(fs.readFileSync(f))
     assert.deepEqual([ref.width,ref.height],[1600,1600])
-    if(view==='Detail')continue
     for(const sku of Object.keys(grain.swatchBySku)){
        // Only test routing here. No images are uploaded or generated.
        const task={...fixed,model:undefined,sku,product:'S0281 routing test.',view,details:[]}
@@ -419,13 +419,23 @@ function verify(){
  for(const sku of ['S0281','s0281-puwh','D013577/S0281','42083674',42083680])assert(s0281.applies({sku}))
  assert(s0281.applies({sku:'new-variant',model:'S0281'}))
  for(const sku of ['S0216','S0287','S02810','puwh','420836741','42083681'])assert(!s0281.applies({sku}))
- const v=s0281.comparison({sku:'42083680',views:['Detail']})
- assert(v.rows.length===4 && v.rows.every(r=>r.scale===0.21 && r.densityFile===s0281.reference('Detail')))
+ assert.throws(()=>s0281.comparison({sku:'42083680',views:['Detail']}),/sourceView/)
+ assert.equal(s0281.comparison({sku:42083680}).rows.length,4)
+ for(const name of ['AI-Detail.png','AI-Detail(1).png','AI-Detail (2).png']){
+   const row={file:name,label:'扶手',x:64,y:202,sourceView:'WBG-Side',magnification:2.5}
+   const [r]=s0281.comparison({sku:42083680,rows:[row]}).rows
+   assert.equal(r.densityFile,s0281.reference('WBG-Side'))
+   assert.equal(r.scale,0.21)
+   assert.equal(r.magnification,2.5)
+   assert.equal(r.referenceX,grain.samples.find(s=>s.view==='WBG-Side').x)
+   assert.throws(()=>s0281.comparison({sku:42083680,rows:[{...row,sourceView:undefined}]}),/sourceView/)
+   assert.throws(()=>s0281.comparison({sku:42083680,rows:[{...row,magnification:undefined}]}),/magnification/)
+ }
  assert(!build({...fixed,sku:'S0281',view:'WBG-Material'},base).ready)
  const futureBack=build({...fixed,model:'S0281',sku:'new-variant',view:'AI-WBG-Back.png',details:[]},base)
  assert(futureBack.ready && futureBack.prompt.includes('S0281 rear arm junctions'))
  for(const id of [1266,1268,1270])assert(all.has('assets/examples/S0281/rear/'+id+'.png'))
- console.log('S0281 八色四视图、后斜转角与接缝、0.21 皮纹比例、四格取样和漆木纹理提示通过。')
+ console.log('S0281 八色四视图、后斜转角与接缝、0.21 皮纹比例、特写按实测倍率取样和漆木纹理提示通过。')
  // Test source roles and model routing with unaltered whole-chair photos. No generation.
  const photo85=n=>'@assets/examples/S0285/source/'+n+'.jpg'
  const details85={role:'leg-finish',legCode:'P280350891',file:'@assets/examples/S0285/supports/4585.png',

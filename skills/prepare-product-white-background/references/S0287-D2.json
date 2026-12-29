@@ -1,0 +1,35 @@
+{
+  "sku": "42083717",
+  "model": "S0287",
+  "profile": "fixed-sofa",
+  "main": "../assets/examples/S0287/source/1004.jpg",
+  "sourceView": "WBG-Angle-Main",
+  "swatchCode": "fadg",
+  "materialFamily": "Fabric_麻布",
+  "confirmed": true,
+  "view": "D2",
+  "product": "The lower corner of the dark grey woven fixed chair with satin black tapered wooden feet.",
+  "feature": "The fitted square tapered front foot and its actual cutoff below the upholstered frame.",
+  "firstFeature": "The turn of the near arm where it meets the front of the seat cushion.",
+  "camera": "Use a low front oblique close-up on the same near front corner. Show the real taper down to the sole. Avoid an upward view under the seat.",
+  "preserve": "Keep the actual vertical mounting, straight edges and ridge through the visible taper. Match the fabric above. Preserve the genuine lower edge. Keep clearance below the foot without exposing the underside.",
+  "legCode": "P280350892",
+  "changeLegFinish": true,
+  "details": [
+    {
+      "file": "../assets/examples/S0287/source/989.jpg",
+      "use": "the true relative foot width and front attachment to the rail"
+    },
+    {
+      "role": "swatch",
+      "file": "../assets/examples/S0287/fabric.png",
+      "use": "only the approved dark grey woven upholstery, with its fine weave and slight variations in thread tone"
+    },
+    {
+      "role": "leg-finish",
+      "legCode": "P280350892",
+      "file": "../assets/examples/S0287/supports/4583.png",
+      "use": "the actual black paint, understated wood grain, fine pores and sheen on the visible wood"
+    }
+  ]
+}

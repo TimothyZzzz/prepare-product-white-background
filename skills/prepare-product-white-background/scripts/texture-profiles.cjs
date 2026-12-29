@@ -5,7 +5,7 @@
 const path = require('node:path')
 const fs = require('node:fs')
 const {createHash} = require('node:crypto')
-const {viewName} = require('./output-name.cjs')
+const {viewName, detailSample, detailRole} = require('./output-name.cjs')
 const presets = require('../references/texture-profiles.json')
 const base = require('../references/fabric-density.json')
 const root = path.resolve(__dirname, '..')
@@ -90,7 +90,7 @@ function resolve(input) {
   return {textureName:name, ...profile, swatchVerification}
 }
 const shortViews = {'前斜':'WBG-Angle-Main', '主图':'WBG-Angle-Main', '前斜主图':'WBG-Angle-Main',
-  '正面':'WBG-Front', '侧面':'WBG-Side', '后面':'WBG-Back', '后斜':'WBG-Back', '背面':'WBG-Back', '细节':'Detail', '四格':'Detail'}
+  '正面':'WBG-Front', '侧面':'WBG-Side', '后面':'WBG-Back', '后斜':'WBG-Back', '背面':'WBG-Back', '细节':'Detail'}
 function matchView(profile, ...views) {
   for (const v of views) {
     if (typeof v !== 'string' || !v) continue
@@ -136,11 +136,14 @@ function instruction(spec,image,hasSwatch){
 function comparison(profile, input) {
   const size=Math.round(profile.canvasPx*profile.baseScale)
   const rows=(input.rows??[]).map(r=>{
-    const magnification=r.magnification??1
-    if(!Number.isFinite(magnification)||magnification<=0)throw Error('请核对 Detail 的实际裁切倍率')
+    const detail=detailSample(r, input)
+    if(detail && (!r.sourceView || detailRole(matchView(profile,r.sourceView))))
+      throw Error('独立特写请用 sourceView 指明对应的整件来源视图')
+    const magnification=r.magnification??(detail ? undefined : 1)
+    if(!Number.isFinite(magnification)||magnification<=0)throw Error('请核对实际局部倍率 magnification')
     if(r.sourceView&&!matchView(profile,r.sourceView))throw Error('未识别来源视图，请检查 sourceView')
     const view=select(profile,r.sourceView,r.view,r.file,input.view)
-    if(view==='Detail' && magnification!==1)throw Error('放大的四格请填写 sourceView，按原视图匹配倍率')
+    if(detailRole(view))throw Error('特写不使用旧拼版取样。请填写整件的 sourceView')
     const spec=active(profile,view)
     const region=r.region || (/坐面|座面/.test(r.label)?'top':/座垫|坐垫/.test(r.label)?'seat':
       /前框|底框|底座/.test(r.label)?'base':/扶手端面/.test(r.label)?'arm':/扶手|侧/.test(r.label)?'side':'back')
@@ -167,7 +170,7 @@ function comparison(profile, input) {
   return {...input,textureName:profile.textureName,rows,width,height,
     title:input.title||profile.color+'麻布颜色与织纹对照',
     code:input.code||[input.sku,profile.referenceSwatch,'比例 '+profile.baseScale].filter(Boolean).join(' / '),
-    note:input.note||(profile.referenceSku||profile.referenceSwatch)+' 只核对布色与细纹。光影按本款实拍，四格按实际倍率检查。'}
+    note:input.note||(profile.referenceSku||profile.referenceSwatch)+' 只核对布色与细纹。光影按本款实拍，特写按实际倍率检查。'}
 }
 function forInput(input){
   const profile=resolve(input)

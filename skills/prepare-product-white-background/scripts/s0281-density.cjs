@@ -2,7 +2,7 @@
 
 // S0281 shares one grain pitch across colorways. A PU swatch code alone is not a model ID.
 const path = require('node:path')
-const {viewName, outputName} = require('./output-name.cjs')
+const {viewName, outputName, detailRole, detailSample} = require('./output-name.cjs')
 const spec = require('../references/s0281-density.json')
 const views = new Set(spec.samples.map(s => s.view))
 
@@ -37,6 +37,8 @@ function instruction(index, hasSwatch) {
 function comparison(input) {
   if (!applies(input)) return input
   const filter = input.views?.map(viewName)
+  if ((filter?.some(detailRole) || detailRole(input.view)) && !input.rows?.length)
+    throw Error('独立特写请按实际位置填写 rows、sourceView 和 magnification')
   const rows = input.rows ?? spec.samples.filter(s => !filter || filter.includes(s.view)).map(s => ({
     file: path.join(input.folder || '.', outputName(s.view)), label: s.label, view: s.location, x: s.x, y: s.y
   }))
@@ -48,9 +50,20 @@ function comparison(input) {
     width: input.width ?? 236,
     height: input.height ?? 168,
     rows: rows.map(r => {
-      const view = viewName(r.referenceView || path.basename(r.file))
-      if (!views.has(view)) throw Error('S0281 密度对照仅适用四视图与 Detail。自定义文件名请指定 referenceView')
-      return {...r, scale: spec.baseScale, densityFile: reference(view)}
+      const detail = detailSample(r, input)
+      const supplied = r.sourceView || r.referenceView
+      const view = viewName(supplied || path.basename(r.file || ''))
+      if (!views.has(view) || (detail && !supplied))
+        throw Error('S0281 请用 sourceView 指定对应的整椅四视图之一。自定义文件名可用 referenceView')
+      const magnification = r.magnification ?? (detail ? undefined : 1)
+      if (!Number.isFinite(magnification) || magnification <= 0)
+        throw Error('请填写实际局部倍率 magnification，无法确定时按实拍目检')
+      if ((r.referenceX != null || r.referenceY != null) &&
+          ![r.referenceX, r.referenceY].every(v => Number.isInteger(v) && v >= 0))
+        throw Error('请同时指定参考取样左上角的非负整数 referenceX 和 referenceY')
+      const area = detail ? spec.samples.find(s => s.view === view) : r
+      return {...r, scale: spec.baseScale, densityFile: reference(view), referenceView: view,
+        referenceX: r.referenceX ?? area.x, referenceY: r.referenceY ?? area.y, magnification}
     })
   }
 }

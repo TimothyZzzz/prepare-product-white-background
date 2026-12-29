@@ -1,6 +1,6 @@
 # 家具电商白底图 Skill
 
-用同款实拍确认结构，用核准色样确定颜色，再按产品类型选择机位、四格和尺寸图模板。适用于固定式扶手椅、可调躺椅、单件和套组。
+用同款实拍确认结构，用核准色样确定颜色，再按产品类型选择机位、独立特写和尺寸图模板。适用于固定式扶手椅、可调躺椅、单件和套组。
 
 [下载最新安装包](https://github.com/TimothyZzzz/prepare-product-white-background/releases/latest) · [制作与验收规则](skills/prepare-product-white-background/SKILL.md) · [素材与离线工具](skills/prepare-product-white-background/references/resources.md)
 
@@ -16,7 +16,7 @@
 
 > 使用 $prepare-product-white-background 制作这款扶手椅的浅灰色白底图。先读取我提供的 SKU 和尺寸表，对照实拍核实木脚与靠背结构。使用核准的浅灰色色样，先校准主图，再制作其余适用视图，交付前检查蓝框、织纹和标注。
 
-自检和核心离线工具需要 Node.js 18 或以上版本。生成与精修图片需使用当前环境的图像编辑工具。生成材质、正面透视或支脚对照板还需要 `sharp`。包内附有四格离线排版工具。
+自检和核心离线工具需要 Node.js 18 或以上版本。生成与精修图片需使用当前环境的图像编辑工具。生成材质、正面透视或支脚对照板还需要 `sharp`。包内附有独立特写验收工具。
 
 在仓库根目录可用下列命令检查安装包、试跑固定椅主图及复测两类面料。
 
@@ -28,6 +28,12 @@ node scripts/measure-fabric.cjs
 node scripts/measure-velvet.cjs
 ```
 
+## v2026.12.29 更新
+
+- 固定式座椅的尺寸全部集中在一张整椅线稿上。移除侧面小图，核对每个端点与同值不同项，外实内虚，椅脚只标高度。
+- 细节图独立取景。D1 拍扶手和坐垫交接，D2 有独立卖点时拍底框与支撑。正式文件名依次为 `AI-Detail(1).png`、`AI-Detail (2).png`。旧名称仍可作为输入，交付检查按新名称执行。
+- 42083671 黑色亮面 PU 款按实物遮挡保留银白色铆钉，整椅与特写统一检查。
+
 ## v2026.12.24 更新
 
 - **[麻布 13 色校对](skills/prepare-product-white-background/references/fabric-density.md)**　按完整纹理名、色号或原色样匹配 104 张参考图的 1,105 个取样区。分别核对颜色、明暗、纹路方向与间距。米白 `Fabric_麻布_facr_cream_米白` 沿用 42051272 和 0.33，其余 12 色以 0.34 起步，按同色同部位实测值复核。
@@ -37,7 +43,7 @@ node scripts/measure-velvet.cjs
 
 ## v2026.12.22-r2 更新
 
-- **S0290 粉色**　仅将 [42083748 的 vlpi 绒面](skills/prepare-product-white-background/references/d013577-s0290.md)相对未提亮基准调亮 10%。以包内的正面校样为准，定稿不重复提亮。四格细节从定稿重裁。
+- **S0290 粉色**　仅将 [42083748 的 vlpi 绒面](skills/prepare-product-white-background/references/d013577-s0290.md)相对未提亮基准调亮 10%。以包内的正面校样为准，定稿不重复提亮。当前特写按下方链接中的独立取景规则制作。
 - **素色绒布**　保留 0.08 基础比例。按 [S0283 同倍率对照](skills/prepare-product-white-background/references/velvet-density.md#素色绒面的条纹检查)检查纵横明暗带、斜向刷痕和交叉纹，分别在 100% 和 200% 查看整体与细节。
 - **交付目录**　以[销售 SKU](skills/prepare-product-white-background/references/generation.md#按-sku-建文件夹)命名文件夹，保留前导零。生成图和原色样分别按 `42083748/AI-WBG-Front.png` 和 `42083748/WBG-Material.png` 保存。
 - **支脚**　检查方锥脚的安装中轴是否垂直，再逐条检查两侧轮廓和转角棱线是否笔直。保留实物上宽下窄的形状和底角。
@@ -51,7 +57,7 @@ node scripts/measure-velvet.cjs
 | [Velvet_绒布](skills/prepare-product-white-background/references/velvet-density.md) | 0.08 | 128 px | 42060917 |
 | [S0281 的 PU 包面](skills/prepare-product-white-background/references/d013577-s0281.md) | 0.21 | 336 px | 42083673 |
 
-从原色样按上表比例缩放一次。按目标 SKU 色样核对颜色和光泽，指定亮度以该 SKU 的核准校样为准。四格细节沿用定稿视图的纹理。
+从原色样按上表比例缩放一次。按目标 SKU 色样核对颜色和光泽，指定亮度以该 SKU 的核准校样为准。[独立特写](skills/prepare-product-white-background/references/detail.md)按实际放大倍率核对纹理。
 
 - [构图与支脚](skills/prepare-product-white-background/references/single-sofa.md)采用长焦弱透视，核对直装脚的中轴、可见长度、漆面木纹及后背接缝。
 - [尺寸图](skills/prepare-product-white-background/references/wbg-size.md)的外部尺寸线用实线，内部用虚线。椅脚只标竖直高度，避免标注彼此交叉，整组居中。

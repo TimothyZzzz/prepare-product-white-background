@@ -24,7 +24,8 @@ On verified square tapered feet, keep both visible outer edges and any exposed c
 
 Keep the product drawing and all dimension graphics on separate layers. Preserve the approved camera, silhouette, geometry, seams, cutouts, feet, supports and visible mechanisms. Use clean neutral grey contours with white interiors. Retain enough line work to identify the features being measured. Omit photographic textures, color fills, shadows, scenes, people, brand marks and decorative text. Do not apply a new perspective correction to an approved view.
 
-Use the view that best exposes each measurement. Match each arrow to its physical endpoints. Add a smaller secondary view only when the requested state or feature needs it.
+For fixed chairs, place every verified measurement on ONE full-chair line drawing per market. Prefer the three-quarter front view. Side and rear references are evidence only. No small side view, secondary chair, inset, detail panel or second dimension sheet. Route side-frame depth along the visible side panel. Put frame height outside, parallel to the other vertical heights, and back-cushion width above the chair. Check hidden endpoints against the side reference. Keep every distinct feature even when numbers coincide. Reflow crowded marks without dropping measurements. Verify a single outline and full coverage before release.
+For other products use the view that best exposes each measurement. Match every arrow to its physical endpoints.
 
 RECLINERS ONLY
 For the approved two-view recliner layout, use the upright WBG-Angle-Main as the large lower-left drawing. Place the fully reclined profile at the same camera angle and on the same physical side as the approved WBG-Side in the upper right, facing the approved direction. Preserve the actual wing shape, cushions, armrests, pocket, cup holders, base and footrest where present. For production, verify the open mechanism against the actual same-side reclining view.

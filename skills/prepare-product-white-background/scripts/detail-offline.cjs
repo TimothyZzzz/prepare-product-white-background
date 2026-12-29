@@ -1,76 +1,90 @@
 'use strict'
-// Offline layout for pre-oriented sRGB PNG / JPEG inputs. All pixel work is in memory.
-const fs = require('node:fs')
-const {decodeImage, encodePNG} = require('./color-match/png-io.js')
-const clamp=(v,lo,hi)=>Math.max(lo,Math.min(v,hi))
-function weights(source, length, scale) {
-  const width=Math.max(1,scale), center=(source-1)/2
-  // Use normalized separable Lanczos-3, widening the kernel on reduction.
-  function sinc(x) { return Math.abs(x)<1e-10?1:Math.sin(Math.PI*x)/(Math.PI*x) }
-  return Array.from({length},(_,i)=>{
-    const x=center+(i-(length-1)/2)*scale, taps=[]
-    let sum=0
-    for(let k=Math.ceil(x-3*width); k<=x+3*width; ++k){
-      const t=(k-x)/width,w=sinc(t)*sinc(t/3)
-      if(Math.abs(w)<1e-10)continue
-      taps.push([clamp(k,0,source-1),w])
-      sum+=w
+// Inspect originals in memory. Keep the former layout entry point safe for older callers.
+const {createHash} = require('node:crypto')
+const {inflateSync, crc32} = require('node:zlib')
+const {decodePNG} = require('./color-match/png-io.js')
+const signature = Buffer.from('89504e470d0a1a0a','hex')
+
+function layout() {
+  throw Error('四宫格已停用。请按 D1 和 D2 分别制作单张特写，再用 --check 检查成品')
+}
+
+// A gap that cuts across the entire frame in both directions separates four panels.
+// Real upholstery and white corners alone are never evidence of a contact sheet.
+function analyze({width, height, data}) {
+  const occupiedX = new Uint8Array(width), occupiedY = new Uint8Array(height)
+  const halves = [0,0,0,0]
+  let pixels = 0
+  for (let y=0, p=0; y<height; y++) for (let x=0; x<width; x++, p+=4) {
+    if (data[p] === 255 && data[p+1] === 255 && data[p+2] === 255) continue
+    occupiedX[x] = occupiedY[y] = 1
+    halves[Number(x >= width/2)+2*Number(y >= height/2)]++
+    pixels++
+  }
+  function divider(occupied) {
+    let n=0
+    for (let i=Math.floor(occupied.length*0.46); i<occupied.length*0.54; i++) {
+      n = occupied[i] ? 0 : n + 1
+      if (n >= Math.max(2,Math.floor(occupied.length*0.003))) return true
     }
-    for(const a of taps)a[1]/=sum
-    return taps
+    return false
+  }
+  const grid = halves.every(v=>v>width*height*0.001) && divider(occupiedX) && divider(occupiedY)
+  return {grid, blank: pixels === 0}
+}
+
+function gridSource(bytes) {
+  // Fast path for the old square PNG deliveries. Other formats still need visual review.
+  if (bytes.length < 33 || !bytes.subarray(0,8).equals(signature)) return false
+  const w = bytes.readUInt32BE(16), h = bytes.readUInt32BE(20)
+  if (w !== h || w < 320 || w > 3200 || bytes[28] !== 0) return false
+  return analyze(decodePNG(bytes)).grid
+}
+
+function inspect(bytes, white = []) {
+  if (bytes.length < 33 || !bytes.subarray(0,8).equals(signature) ||
+      bytes.toString('ascii',12,16) !== 'IHDR') throw Error('请提供实际 PNG 原图')
+  const problems = [], width=bytes.readUInt32BE(16), height=bytes.readUInt32BE(20)
+  if (width!==1600 || height!==1600) throw Error('画布须为 1600 × 1600 px')
+  if (bytes[24]!==8 || bytes[25]!==2) problems.push('请导出 8 位 RGB，不带透明通道')
+  let srgb=false, profile=false, ppi=null, ended=false
+  for (let i=8; i+12<=bytes.length;) {
+    const n=bytes.readUInt32BE(i), type=bytes.toString('ascii',i+4,i+8), end=i+8+n
+    if (end+4 > bytes.length) throw Error('PNG 数据不完整')
+    if (crc32 && crc32(bytes.subarray(i+4,end)) !== bytes.readUInt32BE(end))
+      throw Error('PNG 数据校验失败 '+type)
+    const b=bytes.subarray(i+8,end)
+    if (type==='sRGB' && n===1 && b[0]<=3) srgb=true
+    if (type==='iCCP') {
+      const k=b.indexOf(0)
+      if (k<1 || b[k+1]!==0) throw Error('嵌入的色彩配置无法识别')
+      const raw=inflateSync(b.subarray(k+2),{maxOutputLength:4*1024*1024})
+      profile=raw.toString('ascii',16,20)==='RGB ' && /sRGB|IEC\s*61966/i.test(raw.toString('latin1').replaceAll('\0',''))
+      if (!profile) problems.push('嵌入的 ICC 需核实为 sRGB')
+    }
+    if (type==='pHYs' && n===9 && b[8]===1)
+      ppi=[b.readUInt32BE(0),b.readUInt32BE(4)].map(v=>Math.round(v*0.0254*100)/100)
+    if (type==='tRNS') problems.push('请移除透明色设置')
+    if (type==='acTL') problems.push('请导出单帧静态图')
+    if (type==='IEND') {ended=true; break}
+    i=end+4
+  }
+  if (!ended) throw Error('PNG 缺少结束块')
+  if (!srgb && !profile) problems.push('缺少可识别的 sRGB 标记')
+  if (!ppi || ppi.some(v=>Math.abs(v-300)>0.05)) problems.push('请两轴均按 300 ppi 导出')
+  const image=decodePNG(bytes), {grid,blank}=analyze(image)
+  if (grid) problems.push('检出贯穿的白色十字间隔，疑似旧四宫格')
+  if (blank) problems.push('整张图为空白')
+  const samples = white.map(([x,y])=>{
+    if (![x,y].every(v=>Number.isInteger(v) && v>=0 && v<1600)) throw Error('背景坐标须为 0 至 1599 的整数')
+    const p=(y*width+x)*4
+    const rgb=Array.from(image.data.slice(p,p+3))
+    if (rgb.some(v=>v!==255) || image.data[p+3]!==255) problems.push('指定的背景点 '+x+','+y+' 不是纯白')
+    return {x,y,rgb}
   })
+  return {width,height,ppi,srgb:srgb||profile,grid,samples,problems,
+    pixelHash:createHash('sha256').update(image.data).digest('hex')}
 }
-function draw(buf,img,offset,geometry){
-  const {size,width:w,height:h,radius}=geometry
-  const {data,width:iw,height:ih}=img
-  const scale=Math.min(iw/w,ih/h)
-  const xs=weights(iw,w,scale),ys=weights(ih,h,scale)
-  // Limit memory to the few horizontally resampled rows needed for one output row.
-  const cache=new Map()
-  function row(y){
-    if(cache.has(y))return cache.get(y)
-    const out=new Float32Array(w*3)
-    for(let x=0;x<w;x++){
-      const i=x*3
-      for(const [u,k] of xs[x]){
-        const j=(iw*y+u)*4,alpha=data[j+3]/255
-        for(let c=0;c<3;c++)out[i+c]+=k*(243+(data[j+c]-243)*alpha)
-      }
-    }
-    cache.set(y,out)
-    return out
-  }
-  for(let y=0;y<h;y++){
-    const line=new Float32Array(w*3)
-    for(const [u,k] of ys[y]){
-      const r=row(u)
-      for(let j=0;j<line.length;j++)line[j]+=r[j]*k
-    }
-    for(const v of cache.keys())if(v<ys[y][0][0])cache.delete(v)
-    const dy=Math.max(0,radius-Math.min(y+.5,h-y-.5))
-    for(let x=0;x<w;x++){
-      const dx=Math.max(0,radius-Math.min(x+.5,w-x-.5))
-      const mix=clamp(radius+.5-Math.hypot(dx,dy),0,1)
-      const j=((y+offset[1])*size+x+offset[0])*3
-      for(let c=0;c<3;c++)buf[j+c]=Math.round(255+(clamp(line[x*3+c],0,255)-255)*mix)
-    }
-  }
-}
-function chunk(type,payload) {
-  const data=Buffer.concat([Buffer.from(type,'ascii'),payload])
-  let crc=-1
-  for(const x of data){crc^=x;for(let i=0;i<8;i++)crc=(crc>>>1)^((crc&1)?0xedb88320:0)}
-  const out=Buffer.alloc(12+payload.length)
-  out.writeUInt32BE(payload.length,0);data.copy(out,4);out.writeUInt32BE((~crc)>>>0,data.length+4)
-  return out
-}
-function layout(tiles,geometry){
-  const {positions,size}=geometry
-  if(tiles.length!==4)throw Error('请选择四张独立近景')
-  const rgb=Buffer.alloc(size*size*3,255)
-  for(const [i,tile] of tiles.entries())draw(rgb,decodeImage(fs.readFileSync(tile)),positions[i],geometry)
-  const png=encodePNG(size,size,rgb,3),ppm=Math.round(300/0.0254)
-  const d=Buffer.alloc(9);d.writeUInt32BE(ppm,0);d.writeUInt32BE(ppm,4);d[8]=1
-  return Buffer.concat([png.subarray(0,33),chunk('sRGB',Buffer.from([0])),chunk('pHYs',d),png.subarray(33)])
-}
-module.exports={layout}
+
+module.exports={inspect,gridSource,layout}
+if (require.main===module) require('./layout-sofa-detail.cjs').cli(process.argv.slice(2))

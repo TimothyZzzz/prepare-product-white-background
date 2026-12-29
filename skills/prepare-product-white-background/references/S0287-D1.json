@@ -1,0 +1,26 @@
+{
+  "sku": "42083717",
+  "model": "S0287",
+  "profile": "fixed-sofa",
+  "main": "../assets/examples/S0287/source/1004.jpg",
+  "sourceView": "WBG-Angle-Main",
+  "swatchCode": "fadg",
+  "materialFamily": "Fabric_麻布",
+  "confirmed": true,
+  "view": "D1",
+  "product": "Dark grey woven upholstered fixed armchair.",
+  "feature": "The turn of the near arm where it meets the front of the seat cushion.",
+  "camera": "Look slightly down from the front oblique side of image 1 at the nearer arm on image left. Let the cushion extend to its right.",
+  "preserve": "Keep the actual arm curve, seat thickness and original fine weave. Keep the join subtle. Exclude the feet, labels and hidden underside.",
+  "details": [
+    {
+      "file": "../assets/examples/S0287/source/989.jpg",
+      "use": "the front of the upholstered arm and the real adjoining seat contour"
+    },
+    {
+      "role": "swatch",
+      "file": "../assets/examples/S0287/fabric.png",
+      "use": "only the approved dark grey woven upholstery, with its fine weave and slight variations in thread tone"
+    }
+  ]
+}

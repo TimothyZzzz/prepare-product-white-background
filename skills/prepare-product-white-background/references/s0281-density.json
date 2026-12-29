@@ -42,34 +42,6 @@
       "location": "后斜",
       "x": 918,
       "y": 459
-    },
-    {
-      "view": "Detail",
-      "label": "座背交界",
-      "location": "左上",
-      "x": 185,
-      "y": 293
-    },
-    {
-      "view": "Detail",
-      "label": "滚边与扶手",
-      "location": "右上",
-      "x": 1241,
-      "y": 427
-    },
-    {
-      "view": "Detail",
-      "label": "靠背转角",
-      "location": "左下",
-      "x": 105,
-      "y": 1268
-    },
-    {
-      "view": "Detail",
-      "label": "钉饰与前脚",
-      "location": "右下",
-      "x": 1087,
-      "y": 1102
     }
   ]
 }

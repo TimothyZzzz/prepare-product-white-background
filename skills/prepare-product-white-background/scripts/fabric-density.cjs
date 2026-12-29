@@ -2,6 +2,7 @@
 
 // Match the material independently of the furniture model, camera and finish color.
 const path = require('node:path')
+const {detailSample} = require('./output-name.cjs')
 const named = require('./texture-profiles.cjs')
 const spec = require('../references/fabric-density.json')
 const codes = new Set(spec.swatchCodes)
@@ -46,8 +47,8 @@ function comparison(input) {
   if (calibrated) return calibrated.comparison(input)
   if (!applies(input)) return input
   const rows = (input.rows ?? []).map(r => {
-    const magnification = r.magnification ?? 1
-    if (!Number.isFinite(magnification) || magnification <= 0) throw Error('请核对 Detail 的实际裁切倍率')
+    const magnification = r.magnification ?? (detailSample(r, input) ? undefined : 1)
+    if (!Number.isFinite(magnification) || magnification <= 0) throw Error('请核对实际局部倍率 magnification')
     const region = r.region || (/座垫|坐垫|坐面|座面/.test(r.label) ? 'seat' : /前框|底框|底座/.test(r.label) ? 'base' :
       /扶手|侧/.test(r.label) ? 'side' : 'back')
     const area = spec.samples.filter(s => s.region === region)[1]

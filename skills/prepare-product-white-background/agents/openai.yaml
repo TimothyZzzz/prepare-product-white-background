@@ -1,4 +1,4 @@
 interface:
   display_name: "电商产品白底参考图"
-  short_description: "按 SKU 实拍制作和验收白底图，按纹理名核对面料颜色、明暗、纹理疏密与软包拼缝"
-  default_prompt: "使用 $prepare-product-white-background 按本款实拍和指定色样核对机位、结构、缝线和面料，先试做主图，再制作其余指定白底图并按蓝框验收。"
+  short_description: "按 SKU 实拍制作白底图和独立特写，检查机位、结构、缝线和面料"
+  default_prompt: "使用 $prepare-product-white-background 按本款实拍和指定色样制作所需图片，整椅按蓝框验收，Detail 按卖点逐张制作纯白底独立特写。"
